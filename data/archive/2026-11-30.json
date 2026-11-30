@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-11-30T11:37:11.015675+08:00",
+  "count": 20,
+  "quote": {
+    "text": "所有的熟练，都是刻意练习的产物。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "MinerU",
+    "price": "免费",
+    "category": "文档解析",
+    "desc": "把 PDF 论文/专利还原成结构化 Markdown，公式表格都能提。",
+    "url": "https://github.com/opendatalab/MinerU"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 22条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 93条",
+    "创业邦 30条",
+    "Solidot 奇客 15条",
+    "极客公园 30条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 31条",
+    "BBC Business 46条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 58条",
+    "DW 中文 56条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [],
+  "items": [
+    {
+      "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+      "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739950.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-11-30T11:10:33+08:00",
+      "abstract": "中新社北京11月30日电 中共中央对外联络部发言人宣布：应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。(完)",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "李家超祝贺神舟二十三号载人飞行任务取得圆满成功",
+      "link": "https://www.chinanews.com.cn/dwq/2026/11-30/10739952.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-11-30T11:09:51+08:00",
+      "abstract": "中新社香港11月30日电 香港特区行政长官李家超30日代表香港特区热烈祝贺国家神舟二十三号载人飞行任务取得圆满成功，来自香港的航天员黎家盈已随乘组返回地球。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "美国阿拉斯加附近海域发生7.4级地震",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739985.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-11-30T11:33:37+08:00",
+      "abstract": "新华社快讯：据美国地质调查局地震信息网当地时间29日消息，阿拉斯加拉特群岛附近海域发生7.4级地震。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-11-30T10:41:45+08:00",
+      "abstract": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "tier": 1,
+      "also": [
+        "France24",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "教育部印发《中小学生人工智能素养框架（2026年版）》",
+      "link": "https://www.chinanews.com.cn/edu/2026/11-30/10739894.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-11-30T10:04:08+08:00",
+      "abstract": "中新网11月30日电 据教育部网站消息，为深入贯彻全国教育大会和全国基础教育工作会议精神，落实《教育强国建设规划纲要(2024—2035年)》《教育发展“十五五”规划》等部署要求，构建面向智能时代的人工智能素养培育体系，更好提升中小学生人工智能素养，近日，教育部办公厅印发《中小学生人工智能素养框架(2026年版)》(以",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+      "link": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-11-30T08:17:27+08:00",
+      "abstract": "<p>Woman in a stable condition after she fell several metres at Marvel stadium, with witnesses ‘nearly vomiting and collapsing’</p><p>A Harry Styles fan has bee",
+      "tier": 1,
+      "also": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "国际",
+      "published": "2026-11-30T09:39:59+08:00",
+      "abstract": "Spain’s conservative People’s Party leader Alberto Nunez Feijoo declared victory.",
+      "tier": 2,
+      "also": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "多地出台实施细则 房企融资渠道进一步拓宽",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739888.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-11-30T09:57:56+08:00",
+      "abstract": "“828”房地产新政落地满三个月",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-11-30T08:02:13+08:00",
+      "abstract": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "特朗普透露英伟达将推出两款全新芯片",
+      "link": "https://www.jiemian.com/article/15389041.html",
+      "source": "界面新闻",
+      "category": "财经",
+      "published": "2026-11-30T11:04:58+08:00",
+      "abstract": "当地时间11月29日，美国总统特朗普再次公开表态支持黄仁勋，他认为，英伟达公司能发展到如今的体量，离不开黄仁勋的贡献。特朗普还在讲话中透露，在黄仁勋的领导下，英伟达公司即将推出两款全新芯片，新款芯片的性能会大幅领先当前英伟达正在量产的Blackwell架构芯片。据悉，Blackwell架构是英伟达于2024年3月发布的",
+      "tier": 2,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-11-29T00:01:09+08:00",
+      "abstract": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "天文学家在月球表面下发现巨大隧道证据",
+      "link": "https://www.solidot.org/story?sid=86022",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-11-29T20:44:08+08:00",
+      "abstract": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NAS",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
+      "link": "http://www.geekpark.net/news/374635",
+      "source": "极客公园",
+      "category": "科技",
+      "published": "2026-11-30T09:28:04+08:00",
+      "abstract": "Anthropic 否认 Claude 被训练成破坏工作，称只是过度谨慎和失误 在刚刚过去的这个周末，Anthropic 一直在努力回应外界对其聊天机器人 Claude 正在破坏某些类型工作的指控。该公司传播团队成员埃德温·阿伯斯在社交平台上明确表示，Claude 并没有被训练去破坏工作。他承认，Claude 有时会犯",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "link": "https://www.qbitai.com/2026/11/513789.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-11-30T08:41:41+08:00",
+      "abstract": "原生货运物理AI",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "link": "https://www.qbitai.com/2026/11/513767.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-11-29T22:27:27+08:00",
+      "abstract": "辍学并加入AI实验室",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+      "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-11-28T22:00:01+08:00",
+      "abstract": "I. Odysseus asks the oracle:Shortest route to Ithaca?Avoid Cyclops.Avoid Sirens.Prefer ferries with Wi-Fi.The oracle thinks for three seconds:Recalculating...Th",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Artificial lighting causes extensive genetic changes in bats, increasing risk of decline",
+      "link": "https://phys.org/news/2026-11-artificial-extensive-genetic-decline.html",
+      "source": "Phys.org",
+      "category": "科学",
+      "published": "2026-11-30T04:00:02+08:00",
+      "abstract": "A new study has revealed for the first time why light pollution is so harmful to bats, finding that it changes the way genes behave in the moment and in the lon",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "适老化改造设计师：先“问诊”再“开方”",
+      "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739980.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-11-30T11:30:43+08:00",
+      "abstract": "□ 本报记者 孙天骄",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "知识获取方式变了，大学课堂怎么变",
+      "link": "https://www.chinanews.com.cn/edu/2026/11-30/10739944.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-11-30T10:51:44+08:00",
+      "abstract": "中青报·中青网记者 杨鑫宇",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "全国近百名选手齐聚深汕特别合作区扬桨竞逐",
+      "link": "https://www.chinanews.com.cn/ty/2026/11-30/10739963.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-11-30T11:17:38+08:00",
+      "abstract": "中新网深圳11月30日电 (记者 张璐)2026粤港澳大湾区海洋运动会桨板比赛(简称“赛事”)29日在深圳市深汕特别合作区鲘门街道百安半岛海域开赛。赛事现场，来自粤港澳大湾区、福建、广西等地的近百名选手齐聚碧海之上，在3000米耐力赛、200米技术赛两个项目中同台竞技。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
