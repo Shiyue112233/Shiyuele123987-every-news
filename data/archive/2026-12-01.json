@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-12-01T19:04:03.820183+08:00",
+  "count": 20,
+  "quote": {
+    "text": "与其抱怨流程，不如把它改成不需要抱怨的样子。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "Zotero + Better BibTeX",
+    "price": "免费",
+    "category": "文献管理",
+    "desc": "论文刚出来先收藏，写标书时自动抽题录，省去手工整理。",
+    "url": "https://retorque.re/zotero-better-bibtex/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 26条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 95条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "极客公园 30条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 23条",
+    "BBC Business 53条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 53条",
+    "DW 中文 60条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [],
+  "items": [
+    {
+      "title": "外交部：单方面免签政策常见问题解答",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740791.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-01T18:05:50+08:00",
+      "abstract": "单方面免签政策常见问题解答",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "中方将对49国单方面免签政策延期至2028年底 名单公布",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740780.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-01T17:49:05+08:00",
+      "abstract": "关于延长单方面免签政策的通知",
+      "tier": 1,
+      "also": [
+        "东方财富",
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "12月1日起 一批国家标准将实施",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740811.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-01T18:43:18+08:00",
+      "abstract": "记者今天从国家标准委了解到，12月1日起，373项国家标准开始实施。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-01T18:46:38+08:00",
+      "abstract": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24",
+        "NPR World",
+        "The Guardian·World",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-01T18:52:20+08:00",
+      "abstract": "<p>Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months</p><p>Following a night of drone strikes on <strong>Kyiv",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24"
+      ]
+    },
+    {
+      "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
+      "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-01T17:49:16+08:00",
+      "abstract": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and P",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "BBC World",
+        "France24",
+        "NPR World",
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "个税专项附加扣除信息确认今天开始！操作教程来了",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740449.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-01T10:25:39+08:00",
+      "abstract": "2027年度个人所得税专项附加扣除信息确认从今天开始到本月31日结束。个税专项附加扣除包含哪些项目？如何进行确认操作？",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-11-30T18:17:10+08:00",
+      "abstract": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "Ars Technica"
+      ]
+    },
+    {
+      "title": "八百年甲路伞，搭上拼多多进村的快递车",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740765.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-01T17:42:59+08:00",
+      "abstract": "景德镇的瓷器，甲路的伞。这句流传已久的老话，夸的就是江西省婺源县甲路村的国家级非物质文化遗产——甲路纸伞制作技艺。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "特朗普据悉正考虑让美国政府入股英伟达",
+      "link": "https://www.jiemian.com/article/15396462.html",
+      "source": "界面新闻",
+      "category": "财经",
+      "published": "2026-12-01T18:43:42+08:00",
+      "abstract": "",
+      "tier": 2,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
+      "link": "https://www.solidot.org/story?sid=86037",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-01T15:43:23+08:00",
+      "abstract": "由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为为赶上新品节游戏开发",
+      "tier": 2,
+      "also": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "title": "The best last-minute deals to grab for Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "category": "科技",
+      "published": "2026-12-01T01:00:00+08:00",
+      "abstract": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping cover",
+      "tier": 2,
+      "also": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Tech Review",
+      "category": "科技",
+      "published": "2026-12-01T18:25:16+08:00",
+      "abstract": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run o",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "link": "https://www.qbitai.com/2026/12/514193.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-01T17:39:13+08:00",
+      "abstract": "用更少的Token，兑现更强的智能。",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "link": "https://www.qbitai.com/2026/12/514133.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-01T17:25:58+08:00",
+      "abstract": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+      "link": "https://www.nature.com/articles/s41586-026-11468-6",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-11-30T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+      "link": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-11-29T22:00:01+08:00",
+      "abstract": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from ",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "甘肃织密校园安全网：管食堂、建家校医心理干预机制",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740826.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-01T19:02:23+08:00",
+      "abstract": "中新网兰州12月1日电 (记者 闫姣)甘肃省政府新闻办1日召开甘肃省十四届人大常委会第二十八次会议有关情况介绍新闻发布会。新的《甘肃省学校安全条例》要求学校配备专(兼)职食品安全总监、食品安全员和营养健康管理人员，落实负责人陪餐与食品全流程可追溯。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "2026年下半年中小学教师资格考试（面试）将于12月5日至6日举行",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-01/10740578.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-01T14:10:32+08:00",
+      "abstract": "这周末教资面试，预祝顺利！",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "苏翊鸣谈重返“雪飞天”：期待在梦想开始的地方发挥出自己的水平",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-01/10740804.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-01T18:30:44+08:00",
+      "abstract": "中新网北京12月1日电(刘梦青)2026-2027赛季国际雪联单板及自由式滑雪大跳台世界杯北京站新闻发布会12月1日在北京首钢滑雪大跳台举行。中国单板滑雪名将苏翊鸣会上表示，期待在梦想开始的地方发挥出自己的水平。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
