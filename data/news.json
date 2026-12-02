@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-01T19:04:03.820183+08:00",
+  "generated_at": "2026-12-03T01:42:10.341512+08:00",
   "count": 20,
   "quote": {
-    "text": "与其抱怨流程，不如把它改成不需要抱怨的样子。",
-    "author": "工作手记"
+    "text": "凡值得做的事，起初都值得做得笨拙一点。",
+    "author": "G. K. 切斯特顿"
   },
   "tool": {
-    "name": "Zotero + Better BibTeX",
-    "price": "免费",
-    "category": "文献管理",
-    "desc": "论文刚出来先收藏，写标书时自动抽题录，省去手工整理。",
-    "url": "https://retorque.re/zotero-better-bibtex/"
+    "name": "LangChain / LlamaIndex",
+    "price": "开源",
+    "category": "AI 应用",
+    "desc": "把公司内部专利、文献、实验记录接进大模型做问答的常用框架。",
+    "url": "https://www.langchain.com/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
     "中新网·国际 30条",
     "中新网·财经 30条",
     "中新网·社会 30条",
-    "中新网·教育 26条",
+    "中新网·教育 30条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 95条",
+    "东方财富 93条",
     "创业邦 30条",
     "Solidot 奇客 20条",
     "极客公园 30条",
@@ -28,12 +28,12 @@
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 23条",
-    "BBC Business 53条",
+    "BBC World 33条",
+    "BBC Business 56条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 53条",
-    "DW 中文 60条",
+    "纽约时报·国际 51条",
+    "DW 中文 63条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -49,130 +49,134 @@
   "sources_failed": [],
   "items": [
     {
-      "title": "外交部：单方面免签政策常见问题解答",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740791.shtml",
+      "title": "我国拟制定标准规范人形机器人伦理设计要求",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-01T18:05:50+08:00",
-      "abstract": "单方面免签政策常见问题解答",
+      "published": "2026-12-02T23:38:23+08:00",
+      "abstract": "工业和信息化部12月2日发布公示，将公开征求《人形机器人 伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。",
       "tier": 1,
       "also": [
-        "东方财富"
-      ]
-    },
-    {
-      "title": "中方将对49国单方面免签政策延期至2028年底 名单公布",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740780.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-01T17:49:05+08:00",
-      "abstract": "关于延长单方面免签政策的通知",
-      "tier": 1,
-      "also": [
-        "东方财富",
         "界面新闻"
       ]
     },
     {
-      "title": "12月1日起 一批国家标准将实施",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740811.shtml",
+      "title": "超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741731.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-01T18:43:18+08:00",
-      "abstract": "记者今天从国家标准委了解到，12月1日起，373项国家标准开始实施。",
+      "published": "2026-12-02T23:19:56+08:00",
+      "abstract": "国家气候中心最新监测显示，当前赤道中东太平洋海温仍在高位波动，厄尔尼诺事件处于峰值期。10月，尼诺3.4区海温距平指数为3.34℃，8月至10月海温距平滑动平均值2.96℃。11月，厄尔尼诺海温指数约为3.3℃，预计12月将持续处于峰值状态。此次厄尔尼诺事件强度已超过2014年至2016年的厄尔尼诺事件，为1950年有",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "柬埔寨“高棉传统婚礼”申遗成功",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741736.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-02T23:57:16+08:00",
+      "abstract": "中新社金边12月2日电 (张安琪 杨强)当地时间12月2日，柬埔寨申报的“高棉传统婚礼”正式列入联合国教科文组织人类非物质文化遗产代表作名录。柬埔寨首相洪玛奈在贺信中表示，这是柬埔寨全民族的骄傲，也是柬文化遗产保护工作取得的又一项成就。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-01T18:46:38+08:00",
-      "abstract": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "published": "2026-12-03T01:18:34+08:00",
+      "abstract": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
       "tier": 1,
       "also": [
-        "Al Jazeera",
-        "France24",
-        "NPR World",
-        "The Guardian·World",
-        "纽约时报·国际"
+        "Al Jazeera"
       ]
     },
     {
-      "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
-      "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "title": "German embassy damaged in wave of Russian attacks on Kyiv",
+      "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
       "source": "The Guardian·World",
       "category": "国际",
-      "published": "2026-12-01T18:52:20+08:00",
-      "abstract": "<p>Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months</p><p>Following a night of drone strikes on <strong>Kyiv",
+      "published": "2026-12-03T01:12:21+08:00",
+      "abstract": "<p>Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital</p><p>A Russian drone struck near the entranc",
+      "tier": 1,
+      "also": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "我国将实施“人工智能+城市治理”行动",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741436.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-02T17:19:12+08:00",
+      "abstract": "中新网12月2日电 据住房和城乡建设部网站消息，住房城乡建设部、国家发展改革委等9部门近日联合印发《关于实施“人工智能+城市治理”行动的意见》(以下简称《意见》)。《意见》要求，到2030年建成一批“人工智能+城市治理”标志性创新工程，打造一批高水平、自主可控的“城市治理智能体”。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Israeli Extremists Attack 2 Churches in West Bank",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-02T11:35:59+08:00",
+      "abstract": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel",
       "tier": 1,
       "also": [
         "Al Jazeera",
+        "BBC World"
+      ]
+    },
+    {
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-02T17:37:40+08:00",
+      "abstract": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "tier": 1,
+      "also": [
         "France24"
       ]
     },
     {
-      "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
-      "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-      "source": "纽约时报·国际",
-      "category": "国际",
-      "published": "2026-12-01T17:49:16+08:00",
-      "abstract": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and P",
-      "tier": 1,
-      "also": [
-        "Al Jazeera",
-        "BBC World",
-        "France24",
-        "NPR World",
-        "The Guardian·World"
-      ]
-    },
-    {
-      "title": "个税专项附加扣除信息确认今天开始！操作教程来了",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740449.shtml",
-      "source": "中新网·国际",
-      "category": "国际",
-      "published": "2026-12-01T10:25:39+08:00",
-      "abstract": "2027年度个人所得税专项附加扣除信息确认从今天开始到本月31日结束。个税专项附加扣除包含哪些项目？如何进行确认操作？",
-      "tier": 1,
-      "also": [
-        "东方财富"
-      ]
-    },
-    {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "财经",
-      "published": "2026-11-30T18:17:10+08:00",
-      "abstract": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "tier": 1,
-      "also": [
-        "Al Jazeera",
-        "Ars Technica"
-      ]
-    },
-    {
-      "title": "八百年甲路伞，搭上拼多多进村的快递车",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740765.shtml",
+      "title": "四川先进材料，在供需对接中寻找产业“咬合点”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741722.shtml",
       "source": "中新网·财经",
       "category": "财经",
-      "published": "2026-12-01T17:42:59+08:00",
-      "abstract": "景德镇的瓷器，甲路的伞。这句流传已久的老话，夸的就是江西省婺源县甲路村的国家级非物质文化遗产——甲路纸伞制作技艺。",
+      "published": "2026-12-02T22:56:35+08:00",
+      "abstract": "中新网眉山12月2日电 (单鹏)四川省先进材料产业链供需对接活动2日在眉山举行。会上发布的四川省先进材料产业链供需对接清单及技术成果供需清单，合计200余个条目，藏着四川先进材料产业真实的微观图景。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "特朗普据悉正考虑让美国政府入股英伟达",
-      "link": "https://www.jiemian.com/article/15396462.html",
+      "title": "黄仁勋现身英伟达GTC大会",
+      "link": "https://www.jiemian.com/article/15402199.html",
       "source": "界面新闻",
       "category": "财经",
-      "published": "2026-12-01T18:43:42+08:00",
+      "published": "2026-12-02T23:42:22+08:00",
       "abstract": "",
       "tier": 2,
       "also": [
-        "东方财富"
+        "东方财富",
+        "极客公园",
+        "量子位"
+      ]
+    },
+    {
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-02T03:35:47+08:00",
+      "abstract": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "tier": 1,
+      "also": [
+        "The Guardian·World"
       ]
     },
     {
@@ -188,94 +192,84 @@
       ]
     },
     {
-      "title": "The best last-minute deals to grab for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
       "source": "The Verge",
       "category": "科技",
-      "published": "2026-12-01T01:00:00+08:00",
-      "abstract": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping cover",
+      "published": "2026-12-02T11:00:00+08:00",
+      "abstract": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announc",
       "tier": 2,
       "also": [
-        "Ars Technica"
+        "TechCrunch"
       ]
     },
     {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Tech Review",
-      "category": "科技",
-      "published": "2026-12-01T18:25:16+08:00",
-      "abstract": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run o",
-      "tier": 2,
-      "also": []
-    },
-    {
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "link": "https://www.qbitai.com/2026/12/514193.html",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "link": "https://www.qbitai.com/2026/12/514404.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-01T17:39:13+08:00",
-      "abstract": "用更少的Token，兑现更强的智能。",
+      "published": "2026-12-02T14:22:10+08:00",
+      "abstract": "万亿参数，2200 Token/s",
       "tier": 2,
       "also": []
     },
     {
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "link": "https://www.qbitai.com/2026/12/514133.html",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "link": "https://www.qbitai.com/2026/12/514400.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-01T17:25:58+08:00",
-      "abstract": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "published": "2026-12-02T14:04:44+08:00",
+      "abstract": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
-      "link": "https://www.nature.com/articles/s41586-026-11468-6",
+      "title": "Cracked: researchers solve the paradox of eggshells’ strength",
+      "link": "https://www.nature.com/articles/d41586-026-03931-1",
       "source": "Nature",
       "category": "科学",
-      "published": "2026-11-30T00:00:00+08:00",
+      "published": "2026-12-02T00:00:00+08:00",
       "abstract": "",
       "tier": 1,
       "also": []
     },
     {
-      "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
-      "link": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+      "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+      "link": "https://spectrum.ieee.org/ieee-president-note-december-2026",
       "source": "IEEE Spectrum",
       "category": "科学",
-      "published": "2026-11-29T22:00:01+08:00",
-      "abstract": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from ",
+      "published": "2026-12-02T03:00:01+08:00",
+      "abstract": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes.Serving as you",
       "tier": 2,
       "also": []
     },
     {
-      "title": "甘肃织密校园安全网：管食堂、建家校医心理干预机制",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740826.shtml",
+      "title": "冲破“无碱之痛”困局 读懂民族工业自强密码",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741733.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-01T19:02:23+08:00",
-      "abstract": "中新网兰州12月1日电 (记者 闫姣)甘肃省政府新闻办1日召开甘肃省十四届人大常委会第二十八次会议有关情况介绍新闻发布会。新的《甘肃省学校安全条例》要求学校配备专(兼)职食品安全总监、食品安全员和营养健康管理人员，落实负责人陪餐与食品全流程可追溯。",
+      "published": "2026-12-02T23:36:05+08:00",
+      "abstract": "红星照耀中国·风骨“老字号”｜冲破“无碱之痛”困局 读懂民族工业自强密码",
       "tier": 1,
       "also": []
     },
     {
-      "title": "2026年下半年中小学教师资格考试（面试）将于12月5日至6日举行",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-01/10740578.shtml",
+      "title": "多地创新培养模式，提升职校学生技能",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-02/10741681.shtml",
       "source": "中新网·教育",
       "category": "教育",
-      "published": "2026-12-01T14:10:32+08:00",
-      "abstract": "这周末教资面试，预祝顺利！",
+      "published": "2026-12-02T21:38:38+08:00",
+      "abstract": "多地创新培养模式，提升职校学生技能",
       "tier": 1,
       "also": []
     },
     {
-      "title": "苏翊鸣谈重返“雪飞天”：期待在梦想开始的地方发挥出自己的水平",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-01/10740804.shtml",
+      "title": "北京短池世锦赛：中国队获一银一铜 唐钱婷破世界纪录",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-02/10741732.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-01T18:30:44+08:00",
-      "abstract": "中新网北京12月1日电(刘梦青)2026-2027赛季国际雪联单板及自由式滑雪大跳台世界杯北京站新闻发布会12月1日在北京首钢滑雪大跳台举行。中国单板滑雪名将苏翊鸣会上表示，期待在梦想开始的地方发挥出自己的水平。",
+      "published": "2026-12-02T23:21:22+08:00",
+      "abstract": "中新社北京12月2日电 (记者 国璇)2026年世界短池游泳锦标赛12月2日在国家游泳中心“水立方”进入第二个比赛日，当天共诞生六项新世界纪录。中国选手徐嘉余收获男子100米仰泳铜牌，李冰洁勇夺女子800米自由泳银牌，唐钱婷在女子100米蛙泳半决赛中打破世界纪录。",
       "tier": 1,
       "also": []
     }
