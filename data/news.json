@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03T01:42:10.341512+08:00",
+  "generated_at": "2026-12-04T05:41:08.472811+08:00",
   "count": 20,
   "quote": {
-    "text": "凡值得做的事，起初都值得做得笨拙一点。",
-    "author": "G. K. 切斯特顿"
+    "text": "你不必看见整段台阶，只需迈出第一步。",
+    "author": "马丁·路德·金"
   },
   "tool": {
-    "name": "LangChain / LlamaIndex",
+    "name": "ffmpeg",
     "price": "开源",
-    "category": "AI 应用",
-    "desc": "把公司内部专利、文献、实验记录接进大模型做问答的常用框架。",
-    "url": "https://www.langchain.com/"
+    "category": "音视频",
+    "desc": "命令行万能音视频处理：切片、压缩、抽帧、转格式。",
+    "url": "https://ffmpeg.org/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
@@ -28,12 +28,12 @@
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 33条",
-    "BBC Business 56条",
+    "BBC World 38条",
+    "BBC Business 57条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 51条",
-    "DW 中文 63条",
+    "纽约时报·国际 56条",
+    "DW 中文 65条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -49,227 +49,222 @@
   "sources_failed": [],
   "items": [
     {
-      "title": "我国拟制定标准规范人形机器人伦理设计要求",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
+      "title": "流感病毒检测阳性率继续上升 转发收藏这份健康提示",
+      "link": "https://www.chinanews.com.cn/jk/2026/12-03/10742396.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-02T23:38:23+08:00",
-      "abstract": "工业和信息化部12月2日发布公示，将公开征求《人形机器人 伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。",
+      "published": "2026-12-03T23:48:14+08:00",
+      "abstract": "中国疾控中心今天(3日)发布的11月23日—11月29日全国急性呼吸道传染病哨点监测情况显示，南、北方省份流感病毒检测阳性率继续上升，全国流感活动整体处于中流行水平。全国检出流感阳性样本中，甲型H1N1亚型占比继续上升，占到73.8%，甲型H3N2占比6.4%，乙型Victoria系占比19.8%。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "超强厄尔尼诺峰值状态持续！今冬至明夏极端天气风险上升",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741731.shtml",
+      "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-02T23:19:56+08:00",
-      "abstract": "国家气候中心最新监测显示，当前赤道中东太平洋海温仍在高位波动，厄尔尼诺事件处于峰值期。10月，尼诺3.4区海温距平指数为3.34℃，8月至10月海温距平滑动平均值2.96℃。11月，厄尔尼诺海温指数约为3.3℃，预计12月将持续处于峰值状态。此次厄尔尼诺事件强度已超过2014年至2016年的厄尔尼诺事件，为1950年有",
-      "tier": 1,
-      "also": [
-        "界面新闻"
-      ]
-    },
-    {
-      "title": "柬埔寨“高棉传统婚礼”申遗成功",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741736.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-02T23:57:16+08:00",
-      "abstract": "中新社金边12月2日电 (张安琪 杨强)当地时间12月2日，柬埔寨申报的“高棉传统婚礼”正式列入联合国教科文组织人类非物质文化遗产代表作名录。柬埔寨首相洪玛奈在贺信中表示，这是柬埔寨全民族的骄傲，也是柬文化遗产保护工作取得的又一项成就。",
+      "published": "2026-12-04T00:50:58+08:00",
+      "abstract": "视频：【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧来源：中央广电总台国际在线",
       "tier": 1,
       "also": []
     },
     {
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "title": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742404.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-04T00:49:02+08:00",
+      "abstract": "江苏淮安，因水得名。碧波荡漾的洪泽湖，藏着这座城市因水而生的风物与诗意。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-03T01:18:34+08:00",
-      "abstract": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "published": "2026-12-04T05:35:35+08:00",
+      "abstract": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
       "tier": 1,
       "also": [
-        "Al Jazeera"
+        "France24",
+        "The Guardian·World"
       ]
     },
     {
-      "title": "German embassy damaged in wave of Russian attacks on Kyiv",
-      "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+      "title": "Jensen Huang Senate grilling ‘just the start’, says Schumer, after Nvidia CEO accused of compromising US national security - live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
       "source": "The Guardian·World",
       "category": "国际",
-      "published": "2026-12-03T01:12:21+08:00",
-      "abstract": "<p>Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital</p><p>A Russian drone struck near the entranc",
+      "published": "2026-12-04T05:22:59+08:00",
+      "abstract": "<p>Senate majority leader promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his ",
       "tier": 1,
       "also": [
-        "BBC World"
+        "Al Jazeera",
+        "France24"
       ]
     },
     {
-      "title": "我国将实施“人工智能+城市治理”行动",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741436.shtml",
+      "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+      "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-04T03:21:14+08:00",
+      "abstract": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "BBC World",
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "潘功胜：进一步完善人工智能企业融资支持体系",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742143.shtml",
       "source": "中新网·国际",
       "category": "国际",
-      "published": "2026-12-02T17:19:12+08:00",
-      "abstract": "中新网12月2日电 据住房和城乡建设部网站消息，住房城乡建设部、国家发展改革委等9部门近日联合印发《关于实施“人工智能+城市治理”行动的意见》(以下简称《意见》)。《意见》要求，到2030年建成一批“人工智能+城市治理”标志性创新工程，打造一批高水平、自主可控的“城市治理智能体”。",
+      "published": "2026-12-03T17:57:17+08:00",
+      "abstract": "中新社北京12月3日电 中国人民银行行长潘功胜12月3日表示，进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平。",
       "tier": 1,
       "also": [
         "东方财富"
       ]
     },
     {
-      "title": "Israeli Extremists Attack 2 Churches in West Bank",
-      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-      "source": "纽约时报·国际",
-      "category": "国际",
-      "published": "2026-12-02T11:35:59+08:00",
-      "abstract": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel",
+      "title": "中国央行将开展8000亿元买断式逆回购操作",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742241.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-03T20:26:27+08:00",
+      "abstract": "中新社北京12月3日电 中国央行12月3日宣布，将于4日以固定数量、利率招标、多重价位中标方式开展8000亿元(人民币，下同)买断式逆回购操作，期限为3个月(91天)。",
       "tier": 1,
       "also": [
-        "Al Jazeera",
-        "BBC World"
+        "东方财富"
       ]
     },
     {
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "财经",
-      "published": "2026-12-02T17:37:40+08:00",
-      "abstract": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "published": "2026-12-03T18:18:30+08:00",
+      "abstract": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
       "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-03T23:23:43+08:00",
+      "abstract": "中新网杭州12月3日电(鲍梦妮)12月3日至5日，第八届浙江国际智慧交通产业博览会在杭州举办。本届大会以“勇当开路先锋 共绘交通新篇”为主题，集中展示432项交通领域新技术、新产品、新装备，勾勒智慧交通发展新图景。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "水熊虫如何在无水条件下存活 30 年",
+      "link": "https://www.solidot.org/story?sid=86071",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-03T22:16:25+08:00",
+      "abstract": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-04T05:38:30+08:00",
+      "abstract": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-04T03:52:11+08:00",
+      "abstract": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "tier": 2,
       "also": [
         "France24"
       ]
     },
     {
-      "title": "四川先进材料，在供需对接中寻找产业“咬合点”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741722.shtml",
-      "source": "中新网·财经",
-      "category": "财经",
-      "published": "2026-12-02T22:56:35+08:00",
-      "abstract": "中新网眉山12月2日电 (单鹏)四川省先进材料产业链供需对接活动2日在眉山举行。会上发布的四川省先进材料产业链供需对接清单及技术成果供需清单，合计200余个条目，藏着四川先进材料产业真实的微观图景。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "黄仁勋现身英伟达GTC大会",
-      "link": "https://www.jiemian.com/article/15402199.html",
-      "source": "界面新闻",
-      "category": "财经",
-      "published": "2026-12-02T23:42:22+08:00",
-      "abstract": "",
-      "tier": 2,
-      "also": [
-        "东方财富",
-        "极客公园",
-        "量子位"
-      ]
-    },
-    {
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Tech",
-      "category": "科技",
-      "published": "2026-12-02T03:35:47+08:00",
-      "abstract": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
-      "tier": 1,
-      "also": [
-        "The Guardian·World"
-      ]
-    },
-    {
-      "title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
-      "link": "https://www.solidot.org/story?sid=86037",
-      "source": "Solidot 奇客",
-      "category": "科技",
-      "published": "2026-12-01T15:43:23+08:00",
-      "abstract": "由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努力处理积压的审核请求，而举办新品节前后审核问题会更严重，因为为赶上新品节游戏开发",
-      "tier": 2,
-      "also": [
-        "Ars Technica"
-      ]
-    },
-    {
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "source": "The Verge",
-      "category": "科技",
-      "published": "2026-12-02T11:00:00+08:00",
-      "abstract": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announc",
-      "tier": 2,
-      "also": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "link": "https://www.qbitai.com/2026/12/514404.html",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "link": "https://www.qbitai.com/2026/12/514545.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-02T14:22:10+08:00",
-      "abstract": "万亿参数，2200 Token/s",
+      "published": "2026-12-03T14:41:33+08:00",
+      "abstract": "AI数据行业的游戏规则变了",
       "tier": 2,
       "also": []
     },
     {
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "link": "https://www.qbitai.com/2026/12/514400.html",
+      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+      "link": "https://www.qbitai.com/2026/12/514540.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-02T14:04:44+08:00",
-      "abstract": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "published": "2026-12-03T14:05:26+08:00",
+      "abstract": "魏牌迈向全动力布局",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Cracked: researchers solve the paradox of eggshells’ strength",
-      "link": "https://www.nature.com/articles/d41586-026-03931-1",
+      "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+      "link": "https://www.nature.com/articles/s41586-026-11476-6",
       "source": "Nature",
       "category": "科学",
-      "published": "2026-12-02T00:00:00+08:00",
+      "published": "2026-12-03T00:00:00+08:00",
       "abstract": "",
       "tier": 1,
       "also": []
     },
     {
-      "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
-      "link": "https://spectrum.ieee.org/ieee-president-note-december-2026",
+      "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+      "link": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
       "source": "IEEE Spectrum",
       "category": "科学",
-      "published": "2026-12-02T03:00:01+08:00",
-      "abstract": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes.Serving as you",
+      "published": "2026-12-04T03:00:01+08:00",
+      "abstract": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes.Designed for hig",
       "tier": 2,
       "also": []
     },
     {
-      "title": "冲破“无碱之痛”困局 读懂民族工业自强密码",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741733.shtml",
+      "title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-02T23:36:05+08:00",
-      "abstract": "红星照耀中国·风骨“老字号”｜冲破“无碱之痛”困局 读懂民族工业自强密码",
+      "published": "2026-12-04T00:32:19+08:00",
+      "abstract": "12月3日，北京市西城区人民法院发布《涉互联网金融审判白皮书》，披露一起线上理财纠纷案：李先生通过手机银行认购理财产品60万元，之后因为产品设置了止损线，被强制赎回，损失了近7万元。他起诉银行索赔，理由是根本不知道“止损线”是怎么回事。他的损失银行该赔吗？",
       "tier": 1,
       "also": []
     },
     {
-      "title": "多地创新培养模式，提升职校学生技能",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-02/10741681.shtml",
+      "title": "探索延长义务教育年限、提高体育等课程比重 基础教育重磅意见发布",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-03/10742329.shtml",
       "source": "中新网·教育",
       "category": "教育",
-      "published": "2026-12-02T21:38:38+08:00",
-      "abstract": "多地创新培养模式，提升职校学生技能",
+      "published": "2026-12-03T21:58:52+08:00",
+      "abstract": "昨天(2日)，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》(以下简称《意见》)，这是新中国成立以来首个以党中央、国务院名义对基础教育改革发展作出的系统性制度安排，《意见》立足2035年建成教育强国，系统回答了新时代基础教育“办什么、怎么办、为谁办”的问题。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "北京短池世锦赛：中国队获一银一铜 唐钱婷破世界纪录",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-02/10741732.shtml",
+      "title": "成都混团世界杯：中国队拿下八连胜 王楚钦称尚未到真正硬仗",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-03/10742394.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-02T23:21:22+08:00",
-      "abstract": "中新社北京12月2日电 (记者 国璇)2026年世界短池游泳锦标赛12月2日在国家游泳中心“水立方”进入第二个比赛日，当天共诞生六项新世界纪录。中国选手徐嘉余收获男子100米仰泳铜牌，李冰洁勇夺女子800米自由泳银牌，唐钱婷在女子100米蛙泳半决赛中打破世界纪录。",
+      "published": "2026-12-03T23:55:28+08:00",
+      "abstract": "中新社成都12月3日电 (王利文)2026年成都国际乒联混合团体世界杯3日进入第五个比赛日。中国队一日双赛先后取胜：中午以8比0战胜克罗地亚队，晚间以8比2战胜新加坡队，开赛以来八战八胜，继续位居本组首位。",
       "tier": 1,
       "also": []
     }
