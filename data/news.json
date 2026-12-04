@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:41:08.472811+08:00",
+  "generated_at": "2026-12-04T19:09:45.719294+08:00",
   "count": 20,
   "quote": {
     "text": "你不必看见整段台阶，只需迈出第一步。",
@@ -20,7 +20,7 @@
     "中新网·教育 30条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 93条",
+    "东方财富 95条",
     "创业邦 30条",
     "Solidot 奇客 20条",
     "极客公园 30条",
@@ -29,11 +29,11 @@
     "ZOL 科技 100条",
     "量子位 10条",
     "BBC World 38条",
-    "BBC Business 57条",
+    "BBC Business 52条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 56条",
-    "DW 中文 65条",
+    "纽约时报·国际 57条",
+    "DW 中文 62条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -49,222 +49,225 @@
   "sources_failed": [],
   "items": [
     {
-      "title": "流感病毒检测阳性率继续上升 转发收藏这份健康提示",
-      "link": "https://www.chinanews.com.cn/jk/2026/12-03/10742396.shtml",
+      "title": "浙江舟山海域一渔船沉没致5人失联",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742938.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-03T23:48:14+08:00",
-      "abstract": "中国疾控中心今天(3日)发布的11月23日—11月29日全国急性呼吸道传染病哨点监测情况显示，南、北方省份流感病毒检测阳性率继续上升，全国流感活动整体处于中流行水平。全国检出流感阳性样本中，甲型H1N1亚型占比继续上升，占到73.8%，甲型H3N2占比6.4%，乙型Victoria系占比19.8%。",
+      "published": "2026-12-04T18:50:22+08:00",
+      "abstract": "新华社杭州12月4日电(记者许舜达、魏一骏)记者4日从浙江省有关部门获悉，12月3日23时许，浙岱渔02609船在浙江舟山海域沉没。事故发生后，当地相关部门第一时间组织派出救援力量，全力进行搜救。据初步统计，渔船上共15名人员，目前10人已被救起，剩余5人仍在全力搜救当中，事故具体原因仍在进一步调查中。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
+      "title": "马斯克旗下SpaceX宣布：计划烧毁1000颗卫星",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742932.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-04T00:50:58+08:00",
-      "abstract": "视频：【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧来源：中央广电总台国际在线",
+      "published": "2026-12-04T18:41:10+08:00",
+      "abstract": "中新网12月4日电 综合外媒3日报道，美国企业家马斯克旗下太空探索技术公司(SpaceX)宣布，计划通过指令，让其1.1万多颗“星链”互联网卫星中的约1000颗受控坠落。",
       "tier": 1,
-      "also": []
+      "also": [
+        "东方财富"
+      ]
     },
     {
-      "title": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742404.shtml",
+      "title": "国家文物局成功追索中国被盗文物",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742926.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-04T00:49:02+08:00",
-      "abstract": "江苏淮安，因水得名。碧波荡漾的洪泽湖，藏着这座城市因水而生的风物与诗意。",
+      "published": "2026-12-04T18:31:07+08:00",
+      "abstract": "中新网12月4日电 据“国家文物局”微信公众号消息，近日，国家文物局通过监测发现，巴黎邦瀚斯拍卖行将于12月10日举办的“吉赛尔·克劳斯：吉金永续”个人专场拍卖会中，第24号拍品“一对罕见的带盖礼器青铜豆”和第35号拍品“精美罕见的礼器青铜镈钟”疑似中国被盗文物。国家文物局立即联合公安部组织山东、甘肃两省文物、公安部门",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-04T17:21:24+08:00",
+      "abstract": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24",
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-04T18:47:38+08:00",
+      "abstract": "<p>UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine</p><p><strong>Sweden’s prime minis",
+      "tier": 1,
+      "also": [
+        "BBC World",
+        "France24"
+      ]
+    },
+    {
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-04T15:45:53+08:00",
+      "abstract": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+      "tier": 1,
+      "also": [
+        "BBC World",
+        "NPR World"
+      ]
+    },
+    {
+      "title": "日本大阪府突发火灾 人员伤亡情况不明",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742834.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-04T16:36:19+08:00",
+      "abstract": "中新网12月4日电 据日本广播协会(NHK)报道，当地时间4日下午，日本大阪府藤井寺市发生火灾，暂不清楚是否有人员伤亡等情况。",
       "tier": 1,
       "also": []
     },
     {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "国际",
-      "published": "2026-12-04T05:35:35+08:00",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-04T15:16:32+08:00",
       "abstract": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
       "tier": 1,
       "also": [
         "France24",
-        "The Guardian·World"
+        "The Verge"
       ]
     },
     {
-      "title": "Jensen Huang Senate grilling ‘just the start’, says Schumer, after Nvidia CEO accused of compromising US national security - live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-      "source": "The Guardian·World",
-      "category": "国际",
-      "published": "2026-12-04T05:22:59+08:00",
-      "abstract": "<p>Senate majority leader promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his ",
-      "tier": 1,
-      "also": [
-        "Al Jazeera",
-        "France24"
-      ]
-    },
-    {
-      "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-      "source": "纽约时报·国际",
-      "category": "国际",
-      "published": "2026-12-04T03:21:14+08:00",
-      "abstract": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
-      "tier": 1,
-      "also": [
-        "Al Jazeera",
-        "BBC World",
-        "The Guardian·World"
-      ]
-    },
-    {
-      "title": "潘功胜：进一步完善人工智能企业融资支持体系",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742143.shtml",
-      "source": "中新网·国际",
-      "category": "国际",
-      "published": "2026-12-03T17:57:17+08:00",
-      "abstract": "中新社北京12月3日电 中国人民银行行长潘功胜12月3日表示，进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平。",
-      "tier": 1,
-      "also": [
-        "东方财富"
-      ]
-    },
-    {
-      "title": "中国央行将开展8000亿元买断式逆回购操作",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742241.shtml",
+      "title": "中国空天信息产业加速迈向规模化应用 中外嘉宾论道产业发展新方向",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742927.shtml",
       "source": "中新网·财经",
       "category": "财经",
-      "published": "2026-12-03T20:26:27+08:00",
-      "abstract": "中新社北京12月3日电 中国央行12月3日宣布，将于4日以固定数量、利率招标、多重价位中标方式开展8000亿元(人民币，下同)买断式逆回购操作，期限为3个月(91天)。",
-      "tier": 1,
-      "also": [
-        "东方财富"
-      ]
-    },
-    {
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "财经",
-      "published": "2026-12-03T18:18:30+08:00",
-      "abstract": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "tier": 1,
-      "also": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "title": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
-      "source": "中新网·财经",
-      "category": "财经",
-      "published": "2026-12-03T23:23:43+08:00",
-      "abstract": "中新网杭州12月3日电(鲍梦妮)12月3日至5日，第八届浙江国际智慧交通产业博览会在杭州举办。本届大会以“勇当开路先锋 共绘交通新篇”为主题，集中展示432项交通领域新技术、新产品、新装备，勾勒智慧交通发展新图景。",
+      "published": "2026-12-04T18:34:14+08:00",
+      "abstract": "中新网重庆12月4日电 (记者 刘相琳)空天信息产业国际生态大会3日至4日在重庆举行。会议期间，来自国内外的专家学者及业内人士，围绕空天信息产业的发展大势、技术前沿与创新路径展开交流讨论。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "水熊虫如何在无水条件下存活 30 年",
-      "link": "https://www.solidot.org/story?sid=86071",
+      "title": "印度奥里萨邦发生假酒中毒事件，致27人死亡",
+      "link": "https://www.jiemian.com/article/15411232.html",
+      "source": "界面新闻",
+      "category": "财经",
+      "published": "2026-12-04T18:44:42+08:00",
+      "abstract": "据印度方面12月4日消息，印度东部奥里萨邦巴拉索尔地区2日发生一起假酒中毒事件，造成至少27人死亡，另有多人住院接受治疗。奥里萨邦首席部长已下令对此展开正式调查，警方目前已逮捕包括主要嫌疑人在内的8名涉案人员。据了解，事件发生于2日晚间，事发地点位于巴拉索尔地区锡穆利亚一带，大量出现相似症状的患者集中就医。医院医生表示",
+      "tier": 2,
+      "also": [
+        "中新网·滚动"
+      ]
+    },
+    {
+      "title": "世界最大野生动物通道在加州启用",
+      "link": "https://www.solidot.org/story?sid=86078",
       "source": "Solidot 奇客",
       "category": "科技",
-      "published": "2026-12-03T22:16:25+08:00",
-      "abstract": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他",
+      "published": "2026-12-04T18:17:02+08:00",
+      "abstract": "世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日均车流量约 30 万辆，经常发生与野生动物相关的车祸。这条耗资 1.14 亿美元的 Wallis Annenberg 野生动物通道全长 380 米，横跨两条公路",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "source": "Ars Technica",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Tech Review",
       "category": "科技",
-      "published": "2026-12-04T05:38:30+08:00",
-      "abstract": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "published": "2026-12-04T18:00:00+08:00",
+      "abstract": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.”",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch",
+      "title": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+      "link": "http://www.geekpark.net/news/374873",
+      "source": "极客公园",
       "category": "科技",
-      "published": "2026-12-04T03:52:11+08:00",
-      "abstract": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "published": "2026-12-04T08:48:00+08:00",
+      "abstract": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达",
       "tier": 2,
-      "also": [
-        "France24"
-      ]
+      "also": []
     },
     {
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "link": "https://www.qbitai.com/2026/12/514545.html",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "link": "https://www.qbitai.com/2026/12/515018.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-03T14:41:33+08:00",
-      "abstract": "AI数据行业的游戏规则变了",
+      "published": "2026-12-04T14:37:47+08:00",
+      "abstract": "",
       "tier": 2,
       "also": []
     },
     {
-      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-      "link": "https://www.qbitai.com/2026/12/514540.html",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "link": "https://www.qbitai.com/2026/12/514978.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-03T14:05:26+08:00",
-      "abstract": "魏牌迈向全动力布局",
+      "published": "2026-12-04T14:30:35+08:00",
+      "abstract": "全组共用一个AI同事，超丝滑！",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-      "link": "https://www.nature.com/articles/s41586-026-11476-6",
+      "title": "A rare runaway pulsar hurtles away from home",
+      "link": "https://www.nature.com/articles/d41586-026-03915-1",
       "source": "Nature",
       "category": "科学",
-      "published": "2026-12-03T00:00:00+08:00",
+      "published": "2026-12-04T00:00:00+08:00",
       "abstract": "",
       "tier": 1,
       "also": []
     },
     {
-      "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
-      "link": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
-      "source": "IEEE Spectrum",
+      "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
+      "link": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+      "source": "Phys.org",
       "category": "科学",
-      "published": "2026-12-04T03:00:01+08:00",
-      "abstract": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes.Designed for hig",
+      "published": "2026-12-04T12:19:27+08:00",
+      "abstract": "NASA's Europa Clipper buzzed Earth on Thursday on its way to Jupiter's icy moon, where an underground ocean could hold the tantalizing ingredients for life.",
       "tier": 2,
-      "also": []
+      "also": [
+        "ScienceDaily"
+      ]
     },
     {
-      "title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
+      "title": "城市更新让古城襄阳留住文化 记住乡愁",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742933.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-04T00:32:19+08:00",
-      "abstract": "12月3日，北京市西城区人民法院发布《涉互联网金融审判白皮书》，披露一起线上理财纠纷案：李先生通过手机银行认购理财产品60万元，之后因为产品设置了止损线，被强制赎回，损失了近7万元。他起诉银行索赔，理由是根本不知道“止损线”是怎么回事。他的损失银行该赔吗？",
+      "published": "2026-12-04T18:42:26+08:00",
+      "abstract": "中新网襄阳12月4日电 (张倩龙 熊丹青 付梦婕)“襄阳以持续提升群众居住品质、增强城市综合竞争力为目标，统筹推进古城保护利用、旧城更新提质、新城兴产聚人‘三区’协同发展。”湖北省襄阳市住房和城市更新局副局长周冰4日介绍。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "探索延长义务教育年限、提高体育等课程比重 基础教育重磅意见发布",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-03/10742329.shtml",
+      "title": "AI进课堂后，教师比拼什么",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-04/10742670.shtml",
       "source": "中新网·教育",
       "category": "教育",
-      "published": "2026-12-03T21:58:52+08:00",
-      "abstract": "昨天(2日)，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》(以下简称《意见》)，这是新中国成立以来首个以党中央、国务院名义对基础教育改革发展作出的系统性制度安排，《意见》立足2035年建成教育强国，系统回答了新时代基础教育“办什么、怎么办、为谁办”的问题。",
+      "published": "2026-12-04T15:06:18+08:00",
+      "abstract": "广西云-广西日报记者 罗 琦 通讯员 周仕敏 容木桂",
       "tier": 1,
       "also": []
     },
     {
-      "title": "成都混团世界杯：中国队拿下八连胜 王楚钦称尚未到真正硬仗",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-03/10742394.shtml",
+      "title": "2026年全国帆船锦标赛（OP级）深圳开锣",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-04/10742895.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-03T23:55:28+08:00",
-      "abstract": "中新社成都12月3日电 (王利文)2026年成都国际乒联混合团体世界杯3日进入第五个比赛日。中国队一日双赛先后取胜：中午以8比0战胜克罗地亚队，晚间以8比2战胜新加坡队，开赛以来八战八胜，继续位居本组首位。",
+      "published": "2026-12-04T18:09:48+08:00",
+      "abstract": "中新网深圳12月4日电 (记者 索有为)2026年全国帆船锦标赛(OP级)3日在深圳大梅沙国际水上运动中心开锣，来自13个省(区、市)的18支代表队、近百名青少年选手将在大梅沙海域迎风逐浪，比拼技艺。",
       "tier": 1,
       "also": []
     }
