@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T19:09:45.719294+08:00",
+  "generated_at": "2026-12-05T11:43:27.052918+08:00",
   "count": 20,
   "quote": {
-    "text": "你不必看见整段台阶，只需迈出第一步。",
-    "author": "马丁·路德·金"
+    "text": "真正的效率，来自提前想清楚，而不是事后跑得快。",
+    "author": "工作手记"
   },
   "tool": {
-    "name": "ffmpeg",
-    "price": "开源",
-    "category": "音视频",
-    "desc": "命令行万能音视频处理：切片、压缩、抽帧、转格式。",
-    "url": "https://ffmpeg.org/"
+    "name": "Excalidraw",
+    "price": "免费",
+    "category": "白板",
+    "desc": "手绘风白板，画技术路线和汇报草图，比 PPT 画图快很多。",
+    "url": "https://excalidraw.com/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
@@ -20,7 +20,7 @@
     "中新网·教育 30条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 95条",
+    "东方财富 93条",
     "创业邦 30条",
     "Solidot 奇客 20条",
     "极客公园 30条",
@@ -28,12 +28,12 @@
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 38条",
-    "BBC Business 52条",
+    "BBC World 37条",
+    "BBC Business 54条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 57条",
-    "DW 中文 62条",
+    "纽约时报·国际 55条",
+    "DW 中文 60条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -49,65 +49,52 @@
   "sources_failed": [],
   "items": [
     {
-      "title": "浙江舟山海域一渔船沉没致5人失联",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742938.shtml",
+      "title": "中国新型CR450动车组完成设计定型",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-04T18:50:22+08:00",
-      "abstract": "新华社杭州12月4日电(记者许舜达、魏一骏)记者4日从浙江省有关部门获悉，12月3日23时许，浙岱渔02609船在浙江舟山海域沉没。事故发生后，当地相关部门第一时间组织派出救援力量，全力进行搜救。据初步统计，渔船上共15名人员，目前10人已被救起，剩余5人仍在全力搜救当中，事故具体原因仍在进一步调查中。",
+      "published": "2026-12-05T11:36:31+08:00",
+      "abstract": "中新社北京12月5日电 (记者 刘文文)记者5日从中国国家铁路集团有限公司(国铁集团)获悉，近日，由国铁集团承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型，标志着“CR450科技创新工程”取得决定性进展，中国在世界上率先构建起时速400公里高速列车技术体系。",
+      "tier": 1,
+      "also": [
+        "东方财富",
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-05T11:24:30+08:00",
+      "abstract": "中新网12月5日电 据美联社消息以及美国司法部当地时间12月4日发布的公告，曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿因非法留存国防信息，被美国马里兰州联邦地区法院判处6个月监禁。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "马斯克旗下SpaceX宣布：计划烧毁1000颗卫星",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742932.shtml",
+      "title": "沈海高速一隧道发生事故 致22人遇难",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743206.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-04T18:41:10+08:00",
-      "abstract": "中新网12月4日电 综合外媒3日报道，美国企业家马斯克旗下太空探索技术公司(SpaceX)宣布，计划通过指令，让其1.1万多颗“星链”互联网卫星中的约1000颗受控坠落。",
-      "tier": 1,
-      "also": [
-        "东方财富"
-      ]
-    },
-    {
-      "title": "国家文物局成功追索中国被盗文物",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742926.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-04T18:31:07+08:00",
-      "abstract": "中新网12月4日电 据“国家文物局”微信公众号消息，近日，国家文物局通过监测发现，巴黎邦瀚斯拍卖行将于12月10日举办的“吉赛尔·克劳斯：吉金永续”个人专场拍卖会中，第24号拍品“一对罕见的带盖礼器青铜豆”和第35号拍品“精美罕见的礼器青铜镈钟”疑似中国被盗文物。国家文物局立即联合公安部组织山东、甘肃两省文物、公安部门",
+      "published": "2026-12-05T11:00:17+08:00",
+      "abstract": "中新网宁德12月5日电 (记者 吕巧琴 叶茂)福建省宁德福鼎市应急管理局5日发布通报称，沈海高速一隧道发生事故，导致22人遇难。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-04T17:21:24+08:00",
-      "abstract": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+      "published": "2026-12-05T11:34:13+08:00",
+      "abstract": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
       "tier": 1,
       "also": [
         "Al Jazeera",
-        "France24",
-        "The Guardian·World"
-      ]
-    },
-    {
-      "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
-      "link": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-      "source": "The Guardian·World",
-      "category": "国际",
-      "published": "2026-12-04T18:47:38+08:00",
-      "abstract": "<p>UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine</p><p><strong>Sweden’s prime minis",
-      "tier": 1,
-      "also": [
-        "BBC World",
         "France24"
       ]
     },
@@ -116,88 +103,106 @@
       "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
       "source": "纽约时报·国际",
       "category": "国际",
-      "published": "2026-12-04T15:45:53+08:00",
+      "published": "2026-12-05T11:03:13+08:00",
       "abstract": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
       "tier": 1,
       "also": [
-        "BBC World",
-        "NPR World"
+        "NPR World",
+        "The Guardian·World"
       ]
     },
     {
-      "title": "日本大阪府突发火灾 人员伤亡情况不明",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742834.shtml",
+      "title": "宁德福鼎隧道车辆着火事故已致26人死亡",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743194.shtml",
       "source": "中新网·国际",
       "category": "国际",
-      "published": "2026-12-04T16:36:19+08:00",
-      "abstract": "中新网12月4日电 据日本广播协会(NHK)报道，当地时间4日下午，日本大阪府藤井寺市发生火灾，暂不清楚是否有人员伤亡等情况。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "财经",
-      "published": "2026-12-04T15:16:32+08:00",
-      "abstract": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "published": "2026-12-05T10:31:32+08:00",
+      "abstract": "12月5日，记者从福建省宁德市相关部门获悉，福建宁德一隧道内发生车辆着火事故已致26人死亡。",
       "tier": 1,
       "also": [
-        "France24",
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+      "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-05T10:04:44+08:00",
+      "abstract": "<p>Singer, who in 1947 pleaded guilty to drugs charges, among dozens of people president has pardoned this week </p><p>Donald Trump issued a posthumous presiden",
+      "tier": 1,
+      "also": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-05T10:34:15+08:00",
+      "abstract": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "tier": 1,
+      "also": [
+        "TechCrunch",
         "The Verge"
       ]
     },
     {
-      "title": "中国空天信息产业加速迈向规模化应用 中外嘉宾论道产业发展新方向",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742927.shtml",
-      "source": "中新网·财经",
+      "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
+      "link": "https://finance.eastmoney.com/news/1355,202612053948376239.html",
+      "source": "东方财富",
       "category": "财经",
-      "published": "2026-12-04T18:34:14+08:00",
-      "abstract": "中新网重庆12月4日电 (记者 刘相琳)空天信息产业国际生态大会3日至4日在重庆举行。会议期间，来自国内外的专家学者及业内人士，围绕空天信息产业的发展大势、技术前沿与创新路径展开交流讨论。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "印度奥里萨邦发生假酒中毒事件，致27人死亡",
-      "link": "https://www.jiemian.com/article/15411232.html",
-      "source": "界面新闻",
-      "category": "财经",
-      "published": "2026-12-04T18:44:42+08:00",
-      "abstract": "据印度方面12月4日消息，印度东部奥里萨邦巴拉索尔地区2日发生一起假酒中毒事件，造成至少27人死亡，另有多人住院接受治疗。奥里萨邦首席部长已下令对此展开正式调查，警方目前已逮捕包括主要嫌疑人在内的8名涉案人员。据了解，事件发生于2日晚间，事发地点位于巴拉索尔地区锡穆利亚一带，大量出现相似症状的患者集中就医。医院医生表示",
+      "published": "2026-12-05T09:35:00+08:00",
+      "abstract": "礼来中国宣布，穆优达®（奥氟格列隆钙片）在中国正式启动商业供货。首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品。此前，奥氟格列隆于2026年11月10日作为1类新药获得国家药品监督管理局批准，适用于成人体重管理，是国内首个获批用于体",
       "tier": 2,
       "also": [
-        "中新网·滚动"
+        "界面新闻"
       ]
     },
     {
-      "title": "世界最大野生动物通道在加州启用",
-      "link": "https://www.solidot.org/story?sid=86078",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-05T10:08:26+08:00",
+      "abstract": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "tier": 1,
+      "also": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "title": "Bernie Sanders 呼吁对亿万富翁征税",
+      "link": "https://www.solidot.org/story?sid=86083",
       "source": "Solidot 奇客",
       "category": "科技",
-      "published": "2026-12-04T18:17:02+08:00",
-      "abstract": "世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日均车流量约 30 万辆，经常发生与野生动物相关的车祸。这条耗资 1.14 亿美元的 Wallis Annenberg 野生动物通道全长 380 米，横跨两条公路",
+      "published": "2026-12-05T01:06:06+08:00",
+      "abstract": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "source": "MIT Tech Review",
-      "category": "科技",
-      "published": "2026-12-04T18:00:00+08:00",
-      "abstract": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.”",
-      "tier": 2,
-      "also": []
-    },
-    {
-      "title": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
-      "link": "http://www.geekpark.net/news/374873",
+      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "link": "http://www.geekpark.net/news/374930",
       "source": "极客公园",
       "category": "科技",
-      "published": "2026-12-04T08:48:00+08:00",
-      "abstract": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达",
+      "published": "2026-12-05T08:10:10+08:00",
+      "abstract": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；",
       "tier": 2,
       "also": []
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-05T02:52:15+08:00",
+      "abstract": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "tier": 2,
+      "also": [
+        "The Verge"
+      ]
     },
     {
       "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
@@ -220,8 +225,8 @@
       "also": []
     },
     {
-      "title": "A rare runaway pulsar hurtles away from home",
-      "link": "https://www.nature.com/articles/d41586-026-03915-1",
+      "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+      "link": "https://www.nature.com/articles/s41586-026-11503-6",
       "source": "Nature",
       "category": "科学",
       "published": "2026-12-04T00:00:00+08:00",
@@ -230,44 +235,42 @@
       "also": []
     },
     {
-      "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
-      "link": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
-      "source": "Phys.org",
+      "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "IEEE Spectrum",
       "category": "科学",
-      "published": "2026-12-04T12:19:27+08:00",
-      "abstract": "NASA's Europa Clipper buzzed Earth on Thursday on its way to Jupiter's icy moon, where an underground ocean could hold the tantalizing ingredients for life.",
+      "published": "2026-12-04T22:00:01+08:00",
+      "abstract": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valui",
       "tier": 2,
-      "also": [
-        "ScienceDaily"
-      ]
+      "also": []
     },
     {
-      "title": "城市更新让古城襄阳留住文化 记住乡愁",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742933.shtml",
+      "title": "寒潮蓝色预警：江汉江淮江南等地部分地区降温可达14℃至18℃",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743220.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-04T18:42:26+08:00",
-      "abstract": "中新网襄阳12月4日电 (张倩龙 熊丹青 付梦婕)“襄阳以持续提升群众居住品质、增强城市综合竞争力为目标，统筹推进古城保护利用、旧城更新提质、新城兴产聚人‘三区’协同发展。”湖北省襄阳市住房和城市更新局副局长周冰4日介绍。",
+      "published": "2026-12-05T11:37:45+08:00",
+      "abstract": "中国天气网讯 中央气象台12月5日10时发布寒潮蓝色预警：",
       "tier": 1,
       "also": []
     },
     {
-      "title": "AI进课堂后，教师比拼什么",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-04/10742670.shtml",
+      "title": "大学生理财：如何守好“青春钱包”",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-05/10743205.shtml",
       "source": "中新网·教育",
       "category": "教育",
-      "published": "2026-12-04T15:06:18+08:00",
-      "abstract": "广西云-广西日报记者 罗 琦 通讯员 周仕敏 容木桂",
+      "published": "2026-12-05T10:55:47+08:00",
+      "abstract": "月初生活费刚到账，没过几天就花掉大半；到了月底，只能靠泡面“续命”。江西师范大学大四学生林晓回忆，刚上大学时就是如此。一次她向室友借钱应急时，对方随口问了一句：“这才月初，你的钱花哪了？”",
       "tier": 1,
       "also": []
     },
     {
-      "title": "2026年全国帆船锦标赛（OP级）深圳开锣",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-04/10742895.shtml",
+      "title": "末节发力 吉林男篮力克辽宁拿下东北德比",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-05/10743182.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-04T18:09:48+08:00",
-      "abstract": "中新网深圳12月4日电 (记者 索有为)2026年全国帆船锦标赛(OP级)3日在深圳大梅沙国际水上运动中心开锣，来自13个省(区、市)的18支代表队、近百名青少年选手将在大梅沙海域迎风逐浪，比拼技艺。",
+      "published": "2026-12-05T11:07:38+08:00",
+      "abstract": "中新网长春12月5日电 (刘栋 金乔)在4日晚进行的2026-2027赛季CBA常规赛第九轮比赛中，吉林长白山恩都里男篮主场114：106战胜辽宁本钢。吉林队半场落后，第三节完成反超，末节将领先优势扩大至两位数，守住胜局。",
       "tier": 1,
       "also": []
     }
