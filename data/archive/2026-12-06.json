@@ -1,0 +1,281 @@
+{
+  "generated_at": "2026-12-06T11:22:30.042905+08:00",
+  "count": 20,
+  "quote": {
+    "text": "研究的秘诀，是把同一个问题翻来覆去地问到它松口。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "Notion",
+    "price": "免费档",
+    "category": "协作",
+    "desc": "表格+文档+看板一体，适合做项目跟踪和团队知识沉淀。",
+    "url": "https://www.notion.so/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 30条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 88条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "极客公园 30条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 23条",
+    "BBC Business 54条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 58条",
+    "DW 中文 58条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [],
+  "items": [
+    {
+      "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-06T10:51:43+08:00",
+      "abstract": "中新网12月6日电 据国家能源局微信公众号消息，根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "安东尼奥·普切出任中国U-21国家男子足球队主教练",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-06/10743617.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-06T10:42:27+08:00",
+      "abstract": "中新网12月6日电 据中国足球协会网站消息，为进一步做好2028年洛杉矶奥运会预选赛备战工作，经中国足球协会技术委员会评估组评议，中国足球协会研究决定，聘任安东尼奥·普切(Antonio Puche)为中国U-21国家男子足球队(2005年龄段)主教练。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "中东部大范围雨雪持续 寒潮携剧烈降温来袭",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743604.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-06T10:12:17+08:00",
+      "abstract": "中国天气网讯 未来三天(12月6日至8日)，中东部大范围雨雪持续，部分地区或遭遇同期少见的强降雪和强降雨。同时，寒潮携剧烈降温自北向南影响中东部，南方多地将冷暖大逆转。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-06T06:59:01+08:00",
+      "abstract": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "tier": 1,
+      "also": [
+        "France24",
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-06T06:36:01+08:00",
+      "abstract": "<p>Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack</p><p>New York City politicians, community le",
+      "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-05T17:55:43+08:00",
+      "abstract": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip ",
+      "tier": 1,
+      "also": [
+        "BBC Business"
+      ]
+    },
+    {
+      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "国际",
+      "published": "2026-12-06T10:51:02+08:00",
+      "abstract": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
+      "tier": 2,
+      "also": [
+        "BBC World",
+        "France24",
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶",
+      "link": "https://www.jiemian.com/article/15413174.html",
+      "source": "界面新闻",
+      "category": "财经",
+      "published": "2026-12-06T10:17:20+08:00",
+      "abstract": "",
+      "tier": 2,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "“算力金属”爆发，价格大涨350%！",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-06T08:49:04+08:00",
+      "abstract": "AI算力产业链，带动“算力金属”需求。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-05T10:08:26+08:00",
+      "abstract": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "tier": 1,
+      "also": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "title": "天问二号完成首次小行星采样",
+      "link": "https://www.solidot.org/story?sid=86087",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-05T21:30:48+08:00",
+      "abstract": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。",
+      "tier": 2,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "category": "科技",
+      "published": "2026-12-05T14:49:32+08:00",
+      "abstract": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These fla",
+      "tier": 2,
+      "also": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+      "link": "http://www.geekpark.net/news/374941",
+      "source": "极客公园",
+      "category": "科技",
+      "published": "2026-12-06T08:38:58+08:00",
+      "abstract": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 O",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "link": "https://www.qbitai.com/2026/12/515552.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-05T17:22:59+08:00",
+      "abstract": "循环放进编码器，真的更有用吗？",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "link": "https://www.qbitai.com/2026/12/515539.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-05T17:19:34+08:00",
+      "abstract": "Anthropic公开历代Claude训练底牌",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "link": "https://www.nature.com/articles/d41586-026-03994-0",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-05T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "The Ups and Downs of Robot Sounds",
+      "link": "https://spectrum.ieee.org/robot-sounds",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-05T22:00:01+08:00",
+      "abstract": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "北京发布暴雪蓝色预警：大部将有降雪 平原地区积雪深度3厘米左右",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743596.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-06T09:38:09+08:00",
+      "abstract": "中国天气网讯 北京市气象台2026年12月06日09时00分发布暴雪蓝色预警信号：预计，6日傍晚至夜间北京将自西向东出现降雪，大部分地区降雪量达4毫米以上。延庆、昌平、门头沟、房山、怀柔等区以及海淀、石景山、丰台的山区降雪量可达5至10毫米。平原地区积雪深度3厘米左右，山区积雪深度4至8厘米，请注意防范。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "城区初中在校生5年增加超3成，全国高中2029年迎来入学高峰",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-06/10743602.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-06T09:56:06+08:00",
+      "abstract": "作者：林靖",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "吴宜泽晋级斯诺克英锦赛决赛 成首位00后世界第一",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-06/10743600.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-06T09:47:52+08:00",
+      "abstract": "北京时间12月6日，2026斯诺克英锦赛半决赛，吴宜泽与张安达展开十局鏖战，最终吴宜泽以6-4取胜，职业生涯首次闯入英锦赛决赛。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
