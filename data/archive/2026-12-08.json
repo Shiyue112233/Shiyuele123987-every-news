@@ -1,0 +1,288 @@
+{
+  "generated_at": "2026-12-08T15:48:36.919474+08:00",
+  "count": 20,
+  "quote": {
+    "text": "慢就是快——先把地基打好，后面每一层都省事。",
+    "author": "工程手记"
+  },
+  "tool": {
+    "name": "Cheat Engine 之外：HxD",
+    "price": "免费",
+    "category": "数据工具",
+    "desc": "十六进制编辑器，看仪器导出的二进制数据文件时用得上。",
+    "url": "https://mh-nexus.de/en/hxd/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 30条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 98条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 22条",
+    "BBC Business 51条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 56条",
+    "DW 中文 55条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [
+    "极客公园(TimeoutError: timed out)"
+  ],
+  "items": [
+    {
+      "title": "人社部等16部门印发通知部署开展服务业发展促就业行动",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744885.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-08T15:43:05+08:00",
+      "abstract": "中新网12月8日电 据人社部网站消息，日前，人力资源社会保障部等16部门印发《关于开展服务业发展促就业行动的通知》(以下简称《通知》)，坚持发展产业和促进就业同向发力，多措并举推动服务业就业质的有效提升和量的合理增长。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "新版消防产品CCC认证实施规则来了 实现全品类统一管理",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744867.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-08T15:27:53+08:00",
+      "abstract": "中新网12月8日电 据国家市场监督管理总局网站消息，为切实保障人民群众生命财产安全和公共消防安全，近日，市场监管总局(国家认监委)发布《强制性产品认证实施规则 消防产品(试行)》(以下简称新版规则)，以更细要求、更严举措规范认证实施，从源头筑牢消防产品质量安全底线。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744861.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-08T15:22:04+08:00",
+      "abstract": "12月7日，MiniMax开源MiniMax M4依赖的高性能加速基础组件MFlashKV，可以实现加速器直接发起的远端NVMe SSD中 KVBlock异步读写能力。",
+      "tier": 1,
+      "also": [
+        "东方财富",
+        "开源中国"
+      ]
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-08T11:23:34+08:00",
+      "abstract": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "tier": 1,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-08T13:08:56+08:00",
+      "abstract": "<p>Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia</p><ul><li><p>Get our <a href=\"https:",
+      "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "The Far Right Could Take Power in a German State Today: What to Know",
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-08T13:01:07+08:00",
+      "abstract": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24"
+      ]
+    },
+    {
+      "title": "张国清兼任上海市委书记 接替落马的陈吉宁",
+      "link": "https://www.dw.com/zh/张国清兼任上海市委书记-接替落马的陈吉宁/a-80159346?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "category": "国际",
+      "published": "2026-12-07T12:43:00+08:00",
+      "abstract": "中国官媒宣布，国务院副总理、政治局委员张国清兼任上海市委书记。张国清现年62岁，长期主管工业、国资及安全生产事务，履历深厚。此任命距上任书记陈吉宁被中纪委立案调查仅约两周。上海市委书记历来是晋升最高领导层的重要跳板，张国清的接任填补了政治局梯队的罕见空缺。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Social media to be banned for under-16s from May",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-08T06:30:03+08:00",
+      "abstract": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24"
+      ]
+    },
+    {
+      "title": "A股三大指数集体收涨 逾5200只个股上涨 航天装备板块涨幅居前",
+      "link": "https://finance.eastmoney.com/news/1345,202612083949996979.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-08T15:00:55+08:00",
+      "abstract": "A股三大指数今日集体上涨，截止收盘，沪指涨1.08%，收报3639.59点；深证成指涨1.59%，收报10768.18点；创业板指涨1.51%，收报2335.84点。沪深京三市成交额15687亿，较上一交易日缩量165亿。 行业板块大部分上涨，航天装备、贵金属、机器人、半导体板块涨幅居前，仅有白酒、银行、核力发电板块下",
+      "tier": 2,
+      "also": [
+        "中新网·国际",
+        "中新网·财经"
+      ]
+    },
+    {
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-07T22:50:45+08:00",
+      "abstract": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "tier": 1,
+      "also": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-08T06:30:14+08:00",
+      "abstract": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24"
+      ]
+    },
+    {
+      "title": "Linux 5.x 系列内核终止支持",
+      "link": "https://www.solidot.org/story?sid=86089",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-06T23:46:29+08:00",
+      "abstract": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARM",
+      "tier": 2,
+      "also": [
+        "开源中国"
+      ]
+    },
+    {
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-08T10:25:21+08:00",
+      "abstract": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "tier": 2,
+      "also": [
+        "The Verge"
+      ]
+    },
+    {
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "link": "https://www.qbitai.com/2026/12/515954.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-08T13:59:40+08:00",
+      "abstract": "87美元搓出复杂3D大作",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "link": "https://www.qbitai.com/2026/12/515936.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-08T10:58:28+08:00",
+      "abstract": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
+      "link": "https://www.nature.com/articles/d41586-026-03928-w",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-07T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "BBC World",
+        "The Verge"
+      ]
+    },
+    {
+      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+      "link": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-08T03:00:01+08:00",
+      "abstract": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems?",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "广西优质食材产销对接活动走进广州 拓展湾区市场",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744858.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-08T15:16:12+08:00",
+      "abstract": "中新网广州12月8日电 (记者 程景伟)2026年广西食材·湾区味道品鉴会暨广西优质食材产销对接活动7日在广州举办。30家广西企业携灵山香鸡、南乡鸭、陆川猪、螺蛳粉等地标产品、库库鱼等区域公用品牌和名优特产集中亮相，拓展粤港澳大湾区消费市场。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "第九届中国百所大学经济学院院长论坛在京举办",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-08/10744719.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-08T11:25:52+08:00",
+      "abstract": "中新网北京12月8日电 (记者 曾玥)北京大学经济学院近日在京举办第九届中国百所大学经济学院院长论坛暨百所经院人才招聘会。论坛以“新质生产力与数智化转型驱动的经济学范式创新”为主题，围绕相关议题展开研讨。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "射击世界杯总决赛：中国队斩获4金4银5铜",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-08/10744700.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-08T11:03:46+08:00",
+      "abstract": "中新社北京12月8日电 北京时间8日，2026年射击世界杯总决赛在意大利罗马落幕。最终，中国队以4金4银5铜的成绩位居奖牌榜首位。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}

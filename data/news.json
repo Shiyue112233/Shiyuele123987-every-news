@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T11:41:43.693897+08:00",
+  "generated_at": "2026-12-08T15:48:36.919474+08:00",
   "count": 20,
   "quote": {
-    "text": "重复的事交给系统，判断的事留给自己。",
-    "author": "工作手记"
+    "text": "慢就是快——先把地基打好，后面每一层都省事。",
+    "author": "工程手记"
   },
   "tool": {
-    "name": "Syncthing",
-    "price": "开源",
-    "category": "同步备份",
-    "desc": "点对点同步文件夹，不依赖网盘，适合备份实验数据。",
-    "url": "https://syncthing.net/"
+    "name": "Cheat Engine 之外：HxD",
+    "price": "免费",
+    "category": "数据工具",
+    "desc": "十六进制编辑器，看仪器导出的二进制数据文件时用得上。",
+    "url": "https://mh-nexus.de/en/hxd/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
@@ -20,20 +20,19 @@
     "中新网·教育 30条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 91条",
+    "东方财富 98条",
     "创业邦 30条",
-    "Solidot 奇客 19条",
-    "极客公园 30条",
+    "Solidot 奇客 20条",
     "少数派 10条",
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 36条",
-    "BBC Business 55条",
+    "BBC World 22条",
+    "BBC Business 51条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 57条",
-    "DW 中文 58条",
+    "纽约时报·国际 56条",
+    "DW 中文 55条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -46,220 +45,242 @@
     "Phys.org 30条",
     "ScienceDaily 60条"
   ],
-  "sources_failed": [],
+  "sources_failed": [
+    "极客公园(TimeoutError: timed out)"
+  ],
   "items": [
     {
-      "title": "江西萍乡一烟花爆竹厂发生爆炸",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744089.shtml",
+      "title": "人社部等16部门印发通知部署开展服务业发展促就业行动",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744885.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-07T11:16:35+08:00",
-      "abstract": "12月7日上午9时58分左右，江西萍乡芦溪县银河镇一烟花爆竹厂发生爆炸，目前伤亡情况不明，总台记者正赶赴现场。",
+      "published": "2026-12-08T15:43:05+08:00",
+      "abstract": "中新网12月8日电 据人社部网站消息，日前，人力资源社会保障部等16部门印发《关于开展服务业发展促就业行动的通知》(以下简称《通知》)，坚持发展产业和促进就业同向发力，多措并举推动服务业就业质的有效提升和量的合理增长。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "A股午评：超3600只个股飘绿，三大指数集体收跌",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744106.shtml",
+      "title": "新版消防产品CCC认证实施规则来了 实现全品类统一管理",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744867.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-07T11:38:18+08:00",
-      "abstract": "A股午评：超3600只个股飘绿，三大指数集体收跌；餐饮旅游、零售、贵金属上涨；航天军工、通信设备、银行、传媒、半导体下跌",
+      "published": "2026-12-08T15:27:53+08:00",
+      "abstract": "中新网12月8日电 据国家市场监督管理总局网站消息，为切实保障人民群众生命财产安全和公共消防安全，近日，市场监管总局(国家认监委)发布《强制性产品认证实施规则 消防产品(试行)》(以下简称新版规则)，以更细要求、更严举措规范认证实施，从源头筑牢消防产品质量安全底线。",
       "tier": 1,
-      "also": []
+      "also": [
+        "界面新闻"
+      ]
     },
     {
-      "title": "雨雪来袭 太原铁警闻雪而动守护旅客平安出行路",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744100.shtml",
+      "title": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744861.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-07T11:37:40+08:00",
-      "abstract": "中新网太原12月7日电 (李庭耀 李小朋)12月6日，山西省太原市迎来雨雪降温天气，车站广场、进出通道、站台台阶出现大面积湿滑、积霜现象。为有效防范化解雨雪天气各类安全风险，太原铁路公安局太原公安处太原站派出所(下称“太原站派出所”)迅速启动恶劣天气应急预案，第一时间优化勤务部署、加密重点区域巡逻频次、强化站区现场秩序",
+      "published": "2026-12-08T15:22:04+08:00",
+      "abstract": "12月7日，MiniMax开源MiniMax M4依赖的高性能加速基础组件MFlashKV，可以实现加速器直接发起的远端NVMe SSD中 KVBlock异步读写能力。",
       "tier": 1,
-      "also": []
+      "also": [
+        "东方财富",
+        "开源中国"
+      ]
     },
     {
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-07T09:32:32+08:00",
-      "abstract": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "published": "2026-12-08T11:23:34+08:00",
+      "abstract": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "tier": 1,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-08T13:08:56+08:00",
+      "abstract": "<p>Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia</p><ul><li><p>Get our <a href=\"https:",
+      "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "The Far Right Could Take Power in a German State Today: What to Know",
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-08T13:01:07+08:00",
+      "abstract": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
       "tier": 1,
       "also": [
         "Al Jazeera",
-        "France24",
-        "纽约时报·国际"
+        "France24"
       ]
     },
     {
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "source": "The Guardian·World",
-      "category": "国际",
-      "published": "2026-12-07T09:05:11+08:00",
-      "abstract": "<p>Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security</p><p>Yemen’s Houthis on Sunday stru",
-      "tier": 1,
-      "also": [
-        "纽约时报·国际"
-      ]
-    },
-    {
-      "title": "Pakistan says huge car bomb used in mine attack, blames India",
-      "link": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "国际",
-      "published": "2026-12-07T10:28:46+08:00",
-      "abstract": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
-      "tier": 2,
-      "also": [
-        "BBC World"
-      ]
-    },
-    {
-      "title": "德外长时隔一年再访华：老问题 新挑战？",
-      "link": "https://www.dw.com/zh/德外长时隔一年再访华：老问题-新挑战？/a-80152778?maca=chi-rss-chi-all-1127-rdf",
+      "title": "张国清兼任上海市委书记 接替落马的陈吉宁",
+      "link": "https://www.dw.com/zh/张国清兼任上海市委书记-接替落马的陈吉宁/a-80159346?maca=chi-rss-chi-all-1127-rdf",
       "source": "DW 中文",
       "category": "国际",
-      "published": "2026-12-06T15:34:00+08:00",
-      "abstract": "德国外长瓦德富尔时隔一年再次访华，稀土供应与俄乌战争再度成为核心议题，与此同时，欧盟正酝酿出台应对中欧贸易失衡的新工具。柏林此行能取得多大进展？",
+      "published": "2026-12-07T12:43:00+08:00",
+      "abstract": "中国官媒宣布，国务院副总理、政治局委员张国清兼任上海市委书记。张国清现年62岁，长期主管工业、国资及安全生产事务，履历深厚。此任命距上任书记陈吉宁被中纪委立案调查仅约两周。上海市委书记历来是晋升最高领导层的重要跳板，张国清的接任填补了政治局梯队的罕见空缺。",
       "tier": 1,
-      "also": []
-    },
-    {
-      "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "财经",
-      "published": "2026-12-07T11:29:55+08:00",
-      "abstract": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "“南菜北运”启动，今冬买菜贵不贵？",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744098.shtml",
-      "source": "中新网·财经",
-      "category": "财经",
-      "published": "2026-12-07T11:29:05+08:00",
-      "abstract": "农业农村部最新发布，11月份，全国“菜篮子”指数为111.42，环比下降1.52个点，同比下降19.6个点。11月中旬，全国蔬菜在田面积9900多万亩，蔬菜供应充足，11月份全国蔬菜价格环比小幅下降。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "第十六届中国航展今日在珠海开幕，重复使用火箭标准体系发布，商业航天政策密集落地，南方基金司南投顾关注商业航天产业链",
-      "link": "https://www.jiemian.com/article/15415723.html",
-      "source": "界面新闻",
-      "category": "财经",
-      "published": "2026-12-07T11:17:57+08:00",
-      "abstract": "南方基金旗下司南投顾提示，参与这类前沿产业应拉长持有周期，通过覆盖高端制造与国防军工的基金分散单一环节风险，避免用短期事件博弈替代对企业基本面的判断。",
-      "tier": 2,
       "also": [
-        "东方财富",
-        "中新网·国际"
+        "东方财富"
       ]
     },
     {
-      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Tech",
-      "category": "科技",
-      "published": "2026-12-07T08:28:13+08:00",
-      "abstract": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "title": "Social media to be banned for under-16s from May",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-08T06:30:03+08:00",
+      "abstract": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
       "tier": 1,
-      "also": []
+      "also": [
+        "Al Jazeera",
+        "France24"
+      ]
     },
     {
-      "title": "ESA 寻求启动自己的载人航天计划",
-      "link": "https://www.solidot.org/story?sid=86091",
-      "source": "Solidot 奇客",
-      "category": "科技",
-      "published": "2026-12-07T00:38:01+08:00",
-      "abstract": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造",
+      "title": "A股三大指数集体收涨 逾5200只个股上涨 航天装备板块涨幅居前",
+      "link": "https://finance.eastmoney.com/news/1345,202612083949996979.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-08T15:00:55+08:00",
+      "abstract": "A股三大指数今日集体上涨，截止收盘，沪指涨1.08%，收报3639.59点；深证成指涨1.59%，收报10768.18点；创业板指涨1.51%，收报2335.84点。沪深京三市成交额15687亿，较上一交易日缩量165亿。 行业板块大部分上涨，航天装备、贵金属、机器人、半导体板块涨幅居前，仅有白酒、银行、核力发电板块下",
       "tier": 2,
-      "also": []
+      "also": [
+        "中新网·国际",
+        "中新网·财经"
+      ]
     },
     {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
-      "category": "科技",
-      "published": "2026-12-05T14:49:32+08:00",
-      "abstract": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These fla",
-      "tier": 2,
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-07T22:50:45+08:00",
+      "abstract": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "tier": 1,
       "also": [
         "TechCrunch"
       ]
     },
     {
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "link": "https://www.qbitai.com/2026/12/515599.html",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-08T06:30:14+08:00",
+      "abstract": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24"
+      ]
+    },
+    {
+      "title": "Linux 5.x 系列内核终止支持",
+      "link": "https://www.solidot.org/story?sid=86089",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-06T23:46:29+08:00",
+      "abstract": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARM",
+      "tier": 2,
+      "also": [
+        "开源中国"
+      ]
+    },
+    {
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-08T10:25:21+08:00",
+      "abstract": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "tier": 2,
+      "also": [
+        "The Verge"
+      ]
+    },
+    {
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "link": "https://www.qbitai.com/2026/12/515954.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-06T12:13:24+08:00",
-      "abstract": "Agent框架也有苦涩的教训",
+      "published": "2026-12-08T13:59:40+08:00",
+      "abstract": "87美元搓出复杂3D大作",
       "tier": 2,
       "also": []
     },
     {
-      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-      "link": "https://www.qbitai.com/2026/12/515585.html",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "link": "https://www.qbitai.com/2026/12/515936.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-06T12:01:42+08:00",
-      "abstract": "皮衣换成了夹克，没变的是面临的危机。",
+      "published": "2026-12-08T10:58:28+08:00",
+      "abstract": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
       "tier": 2,
       "also": []
     },
     {
-      "title": "The Ups and Downs of Robot Sounds",
-      "link": "https://spectrum.ieee.org/robot-sounds",
+      "title": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
+      "link": "https://www.nature.com/articles/d41586-026-03928-w",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-07T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "BBC World",
+        "The Verge"
+      ]
+    },
+    {
+      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+      "link": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
       "source": "IEEE Spectrum",
       "category": "科学",
-      "published": "2026-12-05T22:00:01+08:00",
-      "abstract": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds",
+      "published": "2026-12-08T03:00:01+08:00",
+      "abstract": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems?",
       "tier": 2,
       "also": []
     },
     {
-      "title": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed",
-      "link": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html",
-      "source": "Phys.org",
-      "category": "科学",
-      "published": "2026-12-07T04:30:02+08:00",
-      "abstract": "In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had \"previously made threats aga",
-      "tier": 2,
-      "also": []
-    },
-    {
-      "title": "癌症患者被冒名签字11处，救命的临床试验为何要了他的命？",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744104.shtml",
+      "title": "广西优质食材产销对接活动走进广州 拓展湾区市场",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744858.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-07T11:35:36+08:00",
-      "abstract": "癌症患者被冒名签字11处，有的甚至发生在昏迷后，救命的临床试验为何要了他的命？",
+      "published": "2026-12-08T15:16:12+08:00",
+      "abstract": "中新网广州12月8日电 (记者 程景伟)2026年广西食材·湾区味道品鉴会暨广西优质食材产销对接活动7日在广州举办。30家广西企业携灵山香鸡、南乡鸭、陆川猪、螺蛳粉等地标产品、库库鱼等区域公用品牌和名优特产集中亮相，拓展粤港澳大湾区消费市场。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "百余名专家学者江西武宁研讨生态产品价值实现路径",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-07/10744094.shtml",
+      "title": "第九届中国百所大学经济学院院长论坛在京举办",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-08/10744719.shtml",
       "source": "中新网·教育",
       "category": "教育",
-      "published": "2026-12-07T11:27:05+08:00",
-      "abstract": "中新网江西武宁12月7日电 (记者 吴鹏泉)4日至6日，2026年江西智库沙龙暨生态产品价值实现专题研讨会在江西省九江市武宁县举行。来自全国高校、科研院所和智库机构的100余位专家学者，围绕“探索生态产品价值实现新路径，塑造江西高质量发展新动能”这一主题展开研讨。",
+      "published": "2026-12-08T11:25:52+08:00",
+      "abstract": "中新网北京12月8日电 (记者 曾玥)北京大学经济学院近日在京举办第九届中国百所大学经济学院院长论坛暨百所经院人才招聘会。论坛以“新质生产力与数智化转型驱动的经济学范式创新”为主题，围绕相关议题展开研讨。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "2026上合昆明马拉松鸣枪开跑 两万名跑者共赴春城之约",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-07/10744074.shtml",
+      "title": "射击世界杯总决赛：中国队斩获4金4银5铜",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-08/10744700.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-07T11:04:50+08:00",
-      "abstract": "中新网昆明12月7日电 (记者 陈静)12月6日，来自35个国家和地区的2万名运动员在云南省昆明市滇池畔鸣枪起跑，共赴上合组织成立25周年之约。",
+      "published": "2026-12-08T11:03:46+08:00",
+      "abstract": "中新社北京12月8日电 北京时间8日，2026年射击世界杯总决赛在意大利罗马落幕。最终，中国队以4金4银5铜的成绩位居奖牌榜首位。",
       "tier": 1,
       "also": []
     }
