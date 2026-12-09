@@ -1,0 +1,278 @@
+{
+  "generated_at": "2026-12-09T14:56:22.229308+08:00",
+  "count": 20,
+  "quote": {
+    "text": "所谓运气，多半是准备遇到机会的那一刻。",
+    "author": "塞涅卡"
+  },
+  "tool": {
+    "name": "Python + pandas",
+    "price": "免费",
+    "category": "数据分析",
+    "desc": "实验数据清洗、汇总、出图的第一选择；配合 openpyxl 直读 Excel。",
+    "url": "https://pandas.pydata.org/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 30条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 97条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "极客公园 30条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 31条",
+    "BBC Business 51条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 57条",
+    "DW 中文 56条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [],
+  "items": [
+    {
+      "title": "马斯克点赞“中国真了不起”，中国“新三样”“新新三样”全球圈粉",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745494.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-09T14:50:51+08:00",
+      "abstract": "中新网北京12月9日电 (记者 贺劭清 王宗汉)当地时间8日，埃隆·马斯克在社交媒体平台发帖点赞中国，直言“中国真了不起”，并称美国需要“在很多领域迎头赶上”，而太阳能“尤其关键”。马斯克转发了一则贴文“尽管今年中国太阳能装机量大幅放缓，但2026年前九个月，中国新增太阳能发电装机容量几乎是美国的5倍”。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "冬养出新潮 古老岐黄文化入烟火",
+      "link": "https://www.chinanews.com.cn/jk/2026/12-09/10745496.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-09T14:55:29+08:00",
+      "abstract": "中新网沈阳12月9日电 题：冬养出新潮 古老岐黄文化入烟火",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "琼剧再下南洋 婉转乡音凝聚侨心侨力",
+      "link": "https://www.chinanews.com.cn/hr/2026/12-09/10745493.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-09T14:52:47+08:00",
+      "abstract": "中新网海口12月9日电 (张发长)应新加坡华戏荟邀请，海南省琼剧院近日派出主创与技术骨干团队远赴马来西亚，全程协助琼剧《孔雀东南飞》展演，让国家级非物质文化遗产琼剧的婉转乡音回荡在南洋大地。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-09T10:54:35+08:00",
+      "abstract": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "tier": 1,
+      "also": [
+        "France24",
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "我国航空发动机事业开拓者彭成一逝世 享年108岁",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745452.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-09T14:08:47+08:00",
+      "abstract": "中新网12月9日电 据南京航空航天大学微信公众号消息，12月9日，南京航空航天大学发布讣告：中国共产党党员，我国航空发动机事业的开拓者、著名航空发动机专家，冲压发动机技术的引领者，南京航空航天大学动力学院教授彭成一同志，于2026年12月7日凌晨1:15在南京逝世，享年108岁。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-09T13:45:45+08:00",
+      "abstract": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since ",
+      "tier": 1,
+      "also": [
+        "NPR World"
+      ]
+    },
+    {
+      "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+      "link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-09T13:03:03+08:00",
+      "abstract": "<p>House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the",
+      "tier": 1,
+      "also": [
+        "NPR World"
+      ]
+    },
+    {
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-09T02:58:15+08:00",
+      "abstract": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "tier": 1,
+      "also": [
+        "France24",
+        "The Guardian·World",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "国家统计局：11月CPI同比上涨0.6% PPI同比上涨5.3%",
+      "link": "https://finance.eastmoney.com/news/1345,202612093950941273.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-09T09:30:11+08:00",
+      "abstract": "2026年11月份居民消费价格同比上涨0.6% 2026年11月份，全国居民消费价格同比上涨0.6%。其中，城市上涨0.7%，农村上涨0.6%；食品价格下降3.7%，非食品价格上涨1.6%；消费品价格上涨0.4%，服务价格上涨1.0%。1—11月平均，全国居民消费价格比上年同期上涨0.9%。 11月份，全国居民消费价格",
+      "tier": 2,
+      "also": [
+        "中新网·国际"
+      ]
+    },
+    {
+      "title": "12月9日“农产品批发价格200指数”比昨天上升0.26个点",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745483.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-09T14:51:15+08:00",
+      "abstract": "中新网12月9日电 据农业农村部网站消息，据农业农村部监测，12月9日“农产品批发价格200指数”为114.45，比昨天上升0.26个点，“菜篮子”产品批发价格指数为114.58，比昨天上升0.29个点。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-09T01:47:05+08:00",
+      "abstract": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "tier": 1,
+      "also": [
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "LibreOffice 过去半年周平均下载量逾百万",
+      "link": "https://www.solidot.org/story?sid=86100",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-07T18:29:55+08:00",
+      "abstract": "负责开源办公软件套件 LibreOffice 项目的基金会 The Document Foundation 披露，LibreOffice 26.8 发布之后下载量出现激增，周平均下载量逾百万，认为世界各国都认识到过于依赖少数几家美国公司所带来的问题，正通过拥抱开源软件、开放标准和数字主权去纠正以前犯下的错误。Libre",
+      "tier": 2,
+      "also": [
+        "开源中国"
+      ]
+    },
+    {
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-09T01:14:00+08:00",
+      "abstract": "The new model rolls out across Google's Gemini ecosystem today.",
+      "tier": 2,
+      "also": [
+        "TechCrunch",
+        "少数派"
+      ]
+    },
+    {
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "link": "https://www.qbitai.com/2026/12/515917.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-08T10:51:50+08:00",
+      "abstract": "45秒直出、70个全模态参考",
+      "tier": 2,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "link": "https://www.qbitai.com/2026/12/516091.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-09T10:36:50+08:00",
+      "abstract": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Festive wishes from Nature",
+      "link": "https://www.nature.com/articles/d41586-026-03727-3",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-08T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+      "link": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-08T03:00:01+08:00",
+      "abstract": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems?",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "新疆吉木萨尔打造社区幸福驿站",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745485.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-09T14:44:39+08:00",
+      "abstract": "中新网新疆吉木萨尔12月9日电 (袁鹏冲)央媒看北庭暨“家门口的幸福”主题采访团8日走进新疆吉木萨尔县吉木萨尔镇中心路社区，探访集便民服务、文体休闲、非遗传承于一体的社区幸福驿站，近距离感受基层治理的民生温度与文化活力。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "北京化工大学共探人工智能时代法治人才培养路径",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-09/10745464.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-09T14:11:31+08:00",
+      "abstract": "12月5日，北京化工大学在昌平校区举行“宪启新程·传法致远”传法奖学金颁奖仪式暨人工智能时代法学教育高质量发展论坛。首届传法奖学金共有19名学生获奖。活动是该校推进人工智能时代本科教育教学高质量发展大讨论的具体举措。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "WTT香港总决赛今日开赛,国乒多线面临严峻考验",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-09/10745479.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-09T14:30:02+08:00",
+      "abstract": "期终考卷难题多，想出成绩细细磨",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
