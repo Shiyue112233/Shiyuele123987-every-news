@@ -1,0 +1,279 @@
+{
+  "generated_at": "2026-12-10T18:36:09.234872+08:00",
+  "count": 20,
+  "quote": {
+    "text": "不要用战术上的勤奋，掩盖战略上的懒惰。",
+    "author": "管理箴言"
+  },
+  "tool": {
+    "name": "Origin / OriginPro",
+    "price": "付费",
+    "category": "科研作图",
+    "desc": "期刊级图表与峰值拟合，材料表征数据出图的行业惯例。",
+    "url": "https://www.originlab.com/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 30条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 97条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "极客公园 30条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 37条",
+    "BBC Business 51条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 53条",
+    "DW 中文 60条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [],
+  "items": [
+    {
+      "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746346.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-10T18:10:06+08:00",
+      "abstract": "原标题：中央经济工作会议在北京举行",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "我国牵头的鲍鱼繁育养殖ISO国际标准成功立项",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746344.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-10T18:04:32+08:00",
+      "abstract": "记者今天从国家标准委了解到，我国提出的《鲍鱼苗种繁育与海区养殖技术指南》近日获国际标准化组织批准，正式立项。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "美的空调全球首创双系统与集成阀岛，与张雪机车签约2027赛季",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746345.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-10T18:14:27+08:00",
+      "abstract": "12月9日，美的空调举办“全屋好空气，全球新坐标”2027年度科技发布会，全球首发领航者Ultra双系统中央空调、理想家V集成阀岛中央空调，同步推出乐享MAX客厅中央空调、御享全预混壁挂炉等新品，亮出面向高端市场的全新技术底牌。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-10T18:10:25+08:00",
+      "abstract": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "tier": 1,
+      "also": [
+        "France24",
+        "TechCrunch"
+      ]
+    },
+    {
+      "title": "Vladimir Putin holds annual televised news conference – Europe live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-10T18:26:20+08:00",
+      "abstract": "<p>Russia’s president is facing questions from the media in televised event that often runs for hours</p><p>Meanwhile, just as the Q&amp;A session gets under wa",
+      "tier": 1,
+      "also": [
+        "France24",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "前11月中国汽车出口量突破1000万辆",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746232.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-10T16:32:29+08:00",
+      "abstract": "中新社北京12月10日电 (记者 刘文文)中国汽车出口延续快速增长态势，今年前11月累计出口量突破1000万辆。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "UK social media ban: child protection or surveillance?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-social-media-ban-child-protection-or-surveillance?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "国际",
+      "published": "2026-12-10T18:12:26+08:00",
+      "abstract": "UK social media ban: child protection or surveillance?",
+      "tier": 2,
+      "also": [
+        "BBC Business",
+        "BBC Tech",
+        "BBC World"
+      ]
+    },
+    {
+      "title": "加入世贸组织25年中国经济总量增长超11倍",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746305.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-10T17:19:56+08:00",
+      "abstract": "中新社北京12月10日电 (记者 尹倩芸)中华人民共和国国际贸易谈判代表兼商务部副部长李成钢10日在北京表示，加入世界贸易组织25年来，中国经济总量增长超11倍。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "破解比特币私钥要多久？谷歌研究：13台量子计算机只需21秒内！",
+      "link": "https://finance.eastmoney.com/news/1354,202612103952133684.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-10T10:37:00+08:00",
+      "abstract": "本周，谷歌量子研究团队的一篇最新论文，再度令比特币持有者“五味杂陈”：他们多年来持续推演的“世纪加密货币劫案”，在理论测算上进一步提速了；但好在，实施这一行动所需的硬件机器——量子计算机目前仍未问世。 比特币受到私钥的保护，这些私钥理论上是普通计算机无法破解的长串数字。然而，未来一台足够强大的量子计算机——这种基于量子",
+      "tier": 2,
+      "also": [
+        "Solidot 奇客"
+      ]
+    },
+    {
+      "title": "What Jensen Huang's $1 Nvidia salary actually means",
+      "link": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-10T15:44:17+08:00",
+      "abstract": "In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed \"to reduce his annual base salary to $1\". After returning to lea",
+      "tier": 1,
+      "also": [
+        "France24",
+        "TechCrunch"
+      ]
+    },
+    {
+      "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道",
+      "link": "http://www.geekpark.net/news/375151",
+      "source": "极客公园",
+      "category": "科技",
+      "published": "2026-12-10T08:16:35+08:00",
+      "abstract": "英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金 12 月 10 日，英伟达提交的一份文件中宣布，黄仁勋的年度基本工资将降至 1 美元，并且在 2028 财年结束前，不再领取任何额外的现金激励或股权奖励。 在之前的三个财年里，黄仁勋每年的总薪酬都超过 3,400 万美元（现汇率约合 2.27",
+      "tier": 2,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-10T03:11:57+08:00",
+      "abstract": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
+      "tier": 2,
+      "also": [
+        "Nature"
+      ]
+    },
+    {
+      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+      "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+      "source": "The Verge",
+      "category": "科技",
+      "published": "2026-12-10T05:00:00+08:00",
+      "abstract": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "link": "https://www.qbitai.com/2026/12/516225.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-09T23:49:30+08:00",
+      "abstract": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "link": "https://www.qbitai.com/2026/12/516214.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-09T23:22:15+08:00",
+      "abstract": "白菜价满血MiniMax H3",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "How to Future-Proof Careers in the Age of AI",
+      "link": "https://spectrum.ieee.org/future-proof-careers-ai",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-10T03:00:02+08:00",
+      "abstract": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof?The premise that AI ",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Rare Idaho crocodilian fossils reveal ancient links between continents",
+      "link": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html",
+      "source": "Phys.org",
+      "category": "科学",
+      "published": "2026-12-10T13:00:29+08:00",
+      "abstract": "A crocodilian ancestor the size of a house cat once prowled what is now southeastern Idaho 100 million years ago, hunting small animals on land rather than lurk",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "河南宁陵警方辟谣“逻岗镇英雄救人出意外壮烈牺牲”",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746280.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-10T17:51:09+08:00",
+      "abstract": "中新网12月10日电 据“平安宁陵”微信公众号消息，近日，河南宁陵县网安大队侦办一起编造虚假信息博取流量案件，违法行为人张某已被公安机关依法行政拘留。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "江苏扬州市高校思政教育成果展示活动举行 集中展示“运河思政”育人成效",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-10/10746282.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-10T16:52:44+08:00",
+      "abstract": "中新网扬州12月10日电 (徐珊珊 盛松柏)10日，由中共扬州市委宣传部、扬州市教育局主办的高校思政教育成果展示活动在扬州职业技术大学举行。活动以“薪火相传”“砺志笃行”“逐梦启航”三个篇章展开，通过情景宣讲、文艺展演、主题征文颁奖等形式，集中展示扬州高校思政教育成果。扬州市委常委、宣传部部长蔡颖蔚出席活动。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "从校园泳池到水立方 18岁重庆姑娘罗名钰如何扛起最后一棒？",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-10/10746293.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-10T17:14:05+08:00",
+      "abstract": "中新网重庆12月10日电 题：从校园泳池到水立方 18岁重庆姑娘罗名钰如何扛起最后一棒？",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
