@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-12-11T19:40:05.174440+08:00",
+  "count": 20,
+  "quote": {
+    "text": "知道得越多，越发现边界之外还有更广阔的答案。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "ImageJ (Fiji)",
+    "price": "免费",
+    "category": "图像分析",
+    "desc": "SEM/TEM 照片粒径统计、孔隙率、涂层厚度测量的标准工具。",
+    "url": "https://fiji.sc/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 30条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 94条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "极客公园 30条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 32条",
+    "BBC Business 51条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 54条",
+    "DW 中文 59条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [],
+  "items": [
+    {
+      "title": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发 最新研判",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747116.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-11T19:23:51+08:00",
+      "abstract": "12月11日，国家防灾减灾救灾委员会办公室、应急管理部组织交通运输部、中国气象局、国家能源局等部门及安徽、河南、湖北等14个重点省份专题会商，研判近期寒潮和大范围雨雪冰冻天气形势，部署低温雨雪冰冻灾害防范应对工作。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "《工业和信息化领域非常规水利用指南（2026年版）》发布",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747110.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-11T19:13:26+08:00",
+      "abstract": "今天，《工业和信息化领域非常规水利用指南(2026 年版)》正式发布，为今后工业和信息化领域扩大非常规水利用规模、推动制造业绿色低碳转型明确了路径。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "东西问丨布鲁诺·布里斯杰拉：同一种“编木拱”造桥智慧，为何在东西方走向不同命运？",
+      "link": "https://www.chinanews.com.cn/dxw/2026/12-11/10747106.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-11T19:34:25+08:00",
+      "abstract": "作者 叶秋云",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-11T17:53:07+08:00",
+      "abstract": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "French PM survives no-confidence motions over social security budget plans for 2027 – Europe live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-11T19:10:57+08:00",
+      "abstract": "<p>Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support</p><p><strong>Let’s pivot to Ukraine, where the offic",
+      "tier": 1,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-11/10747071.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-11T18:54:19+08:00",
+      "abstract": "中新网12月11日电 据公安部微信公众号消息，今年以来，中国公安机关与柬埔寨警方不断深化务实执法合作，强力清剿电诈园区和诈骗窝点，缉捕重大“金主”骨干，有力压缩犯罪生存空间。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "英伟达料遭巨额罚款 黄仁勋年薪降至1美元",
+      "link": "https://www.dw.com/zh/英伟达料遭巨额罚款 黄仁勋年薪降至1美元/a-80189090?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "category": "国际",
+      "published": "2026-12-10T11:27:00+08:00",
+      "abstract": "英伟达延迟提交的季度财报说，因对一家台湾客户的调查而遭罚款“有合理可能”，影响可能重大。公司同时把黄仁勋的年薪降至1美元。黄仁勋周四将在众议院情报委员会闭门接受质询，芯片流向问题料成焦点。",
+      "tier": 1,
+      "also": [
+        "极客公园"
+      ]
+    },
+    {
+      "title": "What Jensen Huang's $1 Nvidia salary actually means",
+      "link": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-10T15:44:17+08:00",
+      "abstract": "In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed \"to reduce his annual base salary to $1\". After returning to lea",
+      "tier": 1,
+      "also": [
+        "TechCrunch",
+        "The Verge"
+      ]
+    },
+    {
+      "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-11T19:14:22+08:00",
+      "abstract": "中新社北京12月11日电 (陶思阅)中国央行11日消息，经国际标准化组织(ISO)批准，由中国牵头制定的全球首个法定数字货币ISO国际标准，即《数字货币硬件钱包安全参考模型》(ISO13133:2026)于近日发布。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "山东辖区召开上市公司股票回购增持座谈会",
+      "link": "https://finance.eastmoney.com/news/1345,202612113953656661.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-11T19:28:40+08:00",
+      "abstract": "日前，山东证监局联合省委金融办、省国资委、人民银行山东省分行召开山东辖区上市公司股票回购增持座谈会，引导辖区上市公司、大股东及董事高管加大股票回购增持力度，用好股票回购增持再贷款政策工具，提升上市公司投资价值。辖区上市公司、银行机构代表通过现场和线上方式参会。 会议传达学习了11月27日国务院常务会议精神，对股票回购增",
+      "tier": 2,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
+      "link": "https://www.solidot.org/story?sid=86133",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-10T17:37:19+08:00",
+      "abstract": "Google Quantum AI 和瑞典皇家理工学院的研究人员发表论文估计，13 台联网量子计算机可在 21 秒内破解比特币私钥；将在交易确认前恢复私钥的理论概率从 61.4% 提高至 96.6%。当然目前量子计算机还不存在，而比特币开发者也在探索转向后量子加密技术。研究人员估计，使用单台预准备好的量子计算机恢复私钥",
+      "tier": 2,
+      "also": [
+        "开源中国"
+      ]
+    },
+    {
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-11T19:15:53+08:00",
+      "abstract": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-10T05:15:28+08:00",
+      "abstract": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "tier": 2,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "link": "https://www.qbitai.com/2026/12/516330.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-10T15:23:45+08:00",
+      "abstract": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "tier": 2,
+      "also": [
+        "极客公园"
+      ]
+    },
+    {
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "link": "https://www.qbitai.com/2026/12/516410.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-10T18:39:10+08:00",
+      "abstract": "激辩Agent时代",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "link": "https://www.nature.com/articles/d41586-026-03914-2",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-11T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "How to Future-Proof Careers in the Age of AI",
+      "link": "https://spectrum.ieee.org/future-proof-careers-ai",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-10T03:00:02+08:00",
+      "abstract": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof?The premise that AI ",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "贵州黎平举行侗年千人盛装大巡游",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747108.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-11T19:39:04+08:00",
+      "abstract": "中新社贵州黎平12月11日电 (记者 瞿宏伦)“这样盛大的民族巡游让我大开眼界，每一个细节都充满了魅力。”柬埔寨游客金贤说，他已经拍了很多视频，要发给柬埔寨朋友看看中国的传统节日有多精彩。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "学者、业界精英在沪聚焦三省一市协同发展新路径",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-11/10746836.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-11T14:18:36+08:00",
+      "abstract": "中新网上海12月11日电 (记者 陈静)2026长三角高校智库峰会10日在复旦大学举行。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "WCBA常规赛第10轮：广东队战胜新疆队",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-11/10747043.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-11T18:21:09+08:00",
+      "abstract": "中新网东莞12月11日电 (记者 张璐)2026—2027赛季中国女子篮球联赛(WCBA)常规赛第10轮10日晚在东莞举行，坐镇主场的广东奥普特女篮(简称“广东队”)以83:76战胜新疆天山女篮(简称“新疆队”)。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
