@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T19:55:05.787949+08:00",
+  "generated_at": "2026-12-13T17:43:43.502517+08:00",
   "count": 20,
   "quote": {
-    "text": "把每天的进步记录下来，一年后你会不敢相信。",
+    "text": "与其预测未来，不如建立一个能快速适应的系统。",
     "author": "工作手记"
   },
   "tool": {
-    "name": "CoolProp",
+    "name": "DWSIM",
     "price": "开源",
-    "category": "化工计算",
-    "desc": "物性数据库与计算库，算溶剂、载气、液滴干燥相关物性。",
-    "url": "http://www.coolprop.org/"
+    "category": "流程模拟",
+    "desc": "免费化工流程模拟器，做喷雾干燥前段物料与热量估算够用。",
+    "url": "https://dwsim.org/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
@@ -20,7 +20,7 @@
     "中新网·教育 30条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 91条",
+    "东方财富 89条",
     "创业邦 30条",
     "Solidot 奇客 20条",
     "极客公园 30条",
@@ -28,12 +28,12 @@
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 31条",
+    "BBC World 32条",
     "BBC Business 54条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
     "纽约时报·国际 56条",
-    "DW 中文 53条",
+    "DW 中文 55条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -49,170 +49,167 @@
   "sources_failed": [],
   "items": [
     {
-      "title": "湖北启动低温雨雪冰冻灾害四级应急响应",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747515.shtml",
+      "title": "湖北武汉：应对低温雨雪冰冻 学校实行弹性上下学必要时可停课",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747875.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-12T19:18:23+08:00",
-      "abstract": "中新网武汉12月12日电 (记者 武一力)受强冷空气影响，12日至19日湖北省将先后出现两轮强低温雨雪冰冻过程。根据《湖北省低温雨雪冰冻灾害应急预案》规定，湖北省防办和省防减救灾办决定于12日16时启动低温雨雪冰冻灾害四级应急响应。",
+      "published": "2026-12-13T17:18:51+08:00",
+      "abstract": "中新网12月13日电 据武汉市教育局官方微博消息，12月12日至19日，湖北省武汉市将先后出现两轮强低温雨雪冰冻过程。本轮灾害天气雨雪冰冻强度大、持续时间长致灾风险高，为保障师生生命安全和校园安全，武汉市教育局发出工作提示，通知要求：",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "外媒：塞尔维亚爆炸事故已致超1000人受伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747526.shtml",
+      "title": "黄河兰州段渐成国际候鸟“休闲乐园”",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747881.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-12T19:18:01+08:00",
-      "abstract": "中新网12月12日电 据英国广播公司(BBC)报道，当地时间12月12日，塞尔维亚卫生部最新通报称，贝尔格莱德各医疗机构已接诊巴里奇军工厂爆炸事故伤者超过1000人，其中122人留院接受“治疗和观察”。",
+      "published": "2026-12-13T17:38:28+08:00",
+      "abstract": "中新社兰州12月13日电 (记者 冯志军 高莹)12月中旬，黄河兰州段的水面渐显平缓而清澈，自北方来此越冬的大批国际候鸟迎来迁徙高峰，它们或在水中自在游弋、觅食休憩，或成群掠过水面，在芦苇与滩涂间起落。经过多年生态修复与治理，兰州黄河畔渐成国际候鸟的“休闲乐园”。",
       "tier": 1,
-      "also": [
-        "界面新闻"
-      ]
+      "also": []
     },
     {
-      "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747506.shtml",
+      "title": "千年丝路入宴来 兰州餐秀解锁文旅新体验",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747880.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-12T18:52:38+08:00",
-      "abstract": "中新网12月12日电 据应急管理部网站消息，12月12日，国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省，启动国家低温雨雪冰冻灾害四级应急响应。",
+      "published": "2026-12-13T17:37:22+08:00",
+      "abstract": "中新社兰州12月13日电 (记者 闫姣)敦煌飞天翩跹入席，七彩丹霞化作乐舞，张骞出使等丝路故事徐徐铺展，甜醅子、油馃馃等陇原风味飘香......沉浸式体验兰州餐秀后，来自浙江杭州的游客宋建近日受访时说，餐秀门槛低、受众广，不少原本对历史人文兴趣不深的游客，愿意为一席盛宴驻足，在轻松氛围里完成一场鲜活的文化启蒙。",
       "tier": 1,
-      "also": [
-        "界面新闻"
-      ]
+      "also": []
     },
     {
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "title": "What we know about the deadly Serbia factory blast",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-12T19:33:13+08:00",
-      "abstract": "A number of people are dead and hundreds injured, local officials say.",
+      "published": "2026-12-13T14:34:05+08:00",
+      "abstract": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
       "tier": 1,
       "also": [
-        "Al Jazeera",
+        "France24",
         "The Guardian·World"
       ]
     },
     {
-      "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
-      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-      "source": "纽约时报·国际",
+      "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-13/10747808.shtml",
+      "source": "中新网·国际",
       "category": "国际",
-      "published": "2026-12-12T03:06:10+08:00",
-      "abstract": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to clo",
+      "published": "2026-12-13T15:06:12+08:00",
+      "abstract": "新华社杭州12月13日电 在刚刚结束的2026世界羽联巡回赛总决赛女单决赛中，中国队王祉怡2:0战胜队友陈雨菲，夺得冠军。",
       "tier": 1,
       "also": [
-        "BBC World"
+        "界面新闻"
       ]
     },
     {
-      "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-      "link": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-      "source": "France24",
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+      "source": "纽约时报·国际",
       "category": "国际",
-      "published": "2026-12-12T16:50:08+08:00",
-      "abstract": "",
-      "tier": 2,
+      "published": "2026-12-13T03:41:31+08:00",
+      "abstract": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+      "tier": 1,
       "also": [
-        "Al Jazeera",
+        "France24",
         "NPR World",
         "The Guardian·World"
       ]
     },
     {
-      "title": "高处不胜寒：习近平的用人困局",
-      "link": "https://www.dw.com/zh/高处不胜寒：习近平的用人困局/a-80207933?maca=chi-rss-chi-all-1127-rdf",
-      "source": "DW 中文",
+      "title": "French right-wing presidential hopeful Lisnard holds key campaign rally",
+      "link": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
+      "source": "France24",
       "category": "国际",
-      "published": "2026-12-12T11:38:00+08:00",
-      "abstract": "中共领导人习近平连任几乎已成定局。随着党内人事调整临近，持续不断的清洗行动也让一个问题愈发突出：在绝对忠诚与治国能力之间，习近平将如何取舍？",
+      "published": "2026-12-13T15:26:01+08:00",
+      "abstract": "David Lisnard, the mayor of Cannes shaking up the 2027 French presidential race, holds his first major campaign rally in Lyon Sunday. The right-wing candidate h",
+      "tier": 2,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "从宁波到迈阿密：一个集装箱的跨洋之旅，藏着中美的“大生意”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747871.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-13T16:31:38+08:00",
+      "abstract": "近日，在美国佛罗里达州迈阿密大都会区经营国际货运代理生意的刘伟手机不时响起。尽管年末并非货运旺季，但还是有不少客户联系他，希望把货物从中国运至美国。他一边核对船期，一边协调装箱、报关与转运细节。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747502.shtml",
-      "source": "中新网·财经",
+      "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+      "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
       "category": "财经",
-      "published": "2026-12-12T18:28:10+08:00",
-      "abstract": "中新网12月12日电 据商务部网站消息，12月12日，商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。",
+      "published": "2026-12-13T15:12:23+08:00",
+      "abstract": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
       "tier": 1,
+      "also": []
+    },
+    {
+      "title": "冀中能源：公司及关联方峰峰集团被证监会立案",
+      "link": "https://www.jiemian.com/article/15441415.html",
+      "source": "界面新闻",
+      "category": "财经",
+      "published": "2026-12-13T16:15:26+08:00",
+      "abstract": "冀中能源12月13日公告，公司及关联方冀中能源峰峰集团有限公司于12月12日收到中国证监会下发的《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，根据《中华人民共和国证券法》《中华人民共和国行政处罚法》等法律法规，中国证监会决定对公司及峰峰集团立案。经自查发现，2025年度公司全资子公司与峰峰集团发生关联",
+      "tier": 2,
       "also": [
-        "东方财富",
-        "界面新闻"
+        "东方财富"
       ]
     },
     {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "财经",
+      "source": "BBC Tech",
+      "category": "科技",
       "published": "2026-12-12T19:14:55+08:00",
       "abstract": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
       "tier": 1,
       "also": []
     },
     {
-      "title": "太原⇌海口⇌新加坡、海口⇌金边航线开通",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747524.shtml",
-      "source": "中新网·财经",
-      "category": "财经",
-      "published": "2026-12-12T19:31:36+08:00",
-      "abstract": "中新网海口12月12日电 (蔡莲珠 王彩霜)海口美兰国际机场(简称美兰机场)12日介绍，12月11日和12日，该机场先后开通太原#8652;海口#8652;新加坡与海口#8652;金边两条国际客运航线，并计划于12月22日将海口#8652;金边航线延伸至太原，调整为太原#8652;海口#8652;金边客运航线。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "Dario Amodei 想要杀死开放权重模型",
-      "link": "https://www.solidot.org/story?sid=86148",
+      "title": "德州拟建数据中心项目大部分未找到客户",
+      "link": "https://www.solidot.org/story?sid=86153",
       "source": "Solidot 奇客",
       "category": "科技",
-      "published": "2026-12-11T23:23:29+08:00",
-      "abstract": "美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub 等平台必须对其托管的特定模型及工具的用户进行注册登记。该法案显然针对开放权重模型。提出法案的两名议员——新泽西民主党众议员 Josh Gottheimer 以及密歇根州共和党众议员 John Moolenaar——都接受",
+      "published": "2026-12-13T00:55:09+08:00",
+      "abstract": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "source": "Ars Technica",
-      "category": "科技",
-      "published": "2026-12-12T19:00:57+08:00",
-      "abstract": "95,000 pages: A transcription odyssey.",
-      "tier": 2,
-      "also": []
-    },
-    {
-      "title": "GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道",
-      "link": "http://www.geekpark.net/news/375291",
+      "title": "华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向",
+      "link": "http://www.geekpark.net/news/375295",
       "source": "极客公园",
       "category": "科技",
-      "published": "2026-12-12T08:44:27+08:00",
-      "abstract": "OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解 12 月 12 日消息，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 GPT‑6.3 Astra 即日起在 ",
+      "published": "2026-12-13T08:21:04+08:00",
+      "abstract": "华为徐直军：今年营收有望超过万亿元，昇腾发货量突破百万 12 月 12 日，华为「心声社区」公布了华为轮值董事长徐直军在「2026 全球核心供应伙伴大会」上的致辞，徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。 徐直军提到，2026 年昇腾发货量突破百万，",
       "tier": 2,
       "also": []
     },
     {
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "link": "https://www.qbitai.com/2026/12/516661.html",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "link": "https://www.qbitai.com/2026/12/516721.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-11T22:12:47+08:00",
-      "abstract": "两款语音模型，一并放送",
+      "published": "2026-12-12T14:51:10+08:00",
+      "abstract": "纯代码Coding出有声视频",
       "tier": 2,
       "also": []
     },
     {
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "link": "https://www.qbitai.com/2026/12/516571.html",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516713.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-11T21:53:48+08:00",
-      "abstract": "SenseNova Realita",
+      "published": "2026-12-12T12:21:43+08:00",
+      "abstract": "机器人必须及时应对变化",
       "tier": 2,
       "also": []
     },
@@ -237,36 +234,36 @@
       "also": []
     },
     {
-      "title": "警方通报“国家电网招聘考试试题疑似泄题”：立案调查",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747494.shtml",
+      "title": "回收废鹅毛自制羽绒服！医生：警惕“鹦鹉热”",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747876.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-12T18:12:21+08:00",
-      "abstract": "中新网12月12日电 据武汉市东湖新技术开发区公安分局官方微博消息，12月12日，武汉市东湖新技术开发区公安分局发布警情通报：12月8日，国家电网有限公司到东湖新技术开发区公安分局报案称，其招聘考试试题疑似泄题。武汉市东湖新技术开发区公安分局迅速开展立案调查，将对相关涉案人员严格依法处理。",
+      "published": "2026-12-13T17:10:12+08:00",
+      "abstract": "12月11日",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "世界未来学校联盟在沪成立 探索数智时代学校教育的可能未来",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-13/10747838.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-13T16:02:37+08:00",
+      "abstract": "中新网上海12月13日电 (记者 陈静)世界未来学校联盟(World Future Schools Alliance，简称WFSA)12日在沪成立。该联盟是由全球高校、研究机构、学校及专业伙伴自愿组成的非政府、非营利性国际研究合作网络，不认证推广统一模式，旨在建立开放、平等、基于证据的国际对话机制，共同探索数智时代学校",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "世界羽联巡回赛总决赛：王祉怡、陈雨菲会师女单决赛",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-13/10747647.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-13T05:57:14+08:00",
+      "abstract": "中新社杭州12月13日电 (张煜欢)12月12日，2026世界羽联巡回赛总决赛进入半决赛，中国队在出战的五场比赛中全部取胜。女单方面，王祉怡与陈雨菲成功会师决赛，陈柏阳/刘毅、刘圣书/谭宁和冯彦哲/黄东萍也各自闯入所在单项的决赛。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
-    },
-    {
-      "title": "2026“智创未来”福建文旅高质量发展研讨活动在泉州举办",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-12/10747490.shtml",
-      "source": "中新网·教育",
-      "category": "教育",
-      "published": "2026-12-12T17:41:50+08:00",
-      "abstract": "中新网泉州12月12日电 (记者 孙虹)2026智创未来福建文旅高质量发展研讨活动12日在福建泉州举办，与会专家学者围绕福建文旅发展对策、闽式生活赋能文旅发展、政产学研用融合发展与研究联盟的职责担当等议题展开深入研讨，为福建文旅经济高质量发展凝聚智慧、贡献对策。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "（乡村行·看振兴）浙江乡村拔河邀请赛三进畲族镇 一根绳拉旺乡村产业",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-12/10747489.shtml",
-      "source": "中新网·体育",
-      "category": "体育",
-      "published": "2026-12-12T17:40:20+08:00",
-      "abstract": "中新网丽水12月12日电(胡丰盛 黄晓俊)冬日寒意渐浓，浙江省丽水市老竹畲族镇却是热火朝天、人声鼎沸。12月11日至13日，由浙江省社会体育指导中心、浙江省民族宗教研究服务中心主办的2026浙江省乡村拔河邀请赛在这里举行，来自该省11个地市的18支乡村代表队以绳会友、聚力争锋。",
-      "tier": 1,
-      "also": []
     }
   ]
 }
