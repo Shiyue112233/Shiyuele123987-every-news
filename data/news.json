@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T18:06:11.099961+08:00",
+  "generated_at": "2026-12-16T00:08:26.403438+08:00",
   "count": 20,
   "quote": {
-    "text": "最好的投资，是把时间投在会复利的事情上。",
+    "text": "提出问题的方式，往往决定了答案的质量。",
     "author": "工作手记"
   },
   "tool": {
-    "name": "OpenFOAM",
-    "price": "开源",
-    "category": "CFD 仿真",
-    "desc": "开源 CFD，可做喷嘴雾化、干燥塔内流场模拟，替代部分商业软件。",
-    "url": "https://www.openfoam.com/"
+    "name": "CNKI E-Study",
+    "price": "免费",
+    "category": "文献管理",
+    "desc": "读中文期刊、学位论文并管理笔记，国内调研的必备补充。",
+    "url": "https://estudy.cnki.net/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
@@ -20,19 +20,19 @@
     "中新网·教育 30条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 98条",
+    "东方财富 92条",
     "创业邦 30条",
     "Solidot 奇客 20条",
     "少数派 10条",
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 22条",
-    "BBC Business 54条",
+    "BBC World 24条",
+    "BBC Business 53条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 55条",
-    "DW 中文 55条",
+    "纽约时报·国际 57条",
+    "DW 中文 57条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -46,237 +46,224 @@
     "ScienceDaily 60条"
   ],
   "sources_failed": [
-    "极客公园(TimeoutError: timed out)"
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
   ],
   "items": [
     {
-      "title": "中央组织部从代中央管理党费中划拨7000万元用于支持甘肃、宁夏2省区抗震救灾工作",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748434.shtml",
+      "title": "泰国加快推进汽车减排 应对PM2.5污染",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-14T17:52:51+08:00",
-      "abstract": "新华社北京12月14日电 为贯彻落实习近平总书记重要指示精神，近日，中央组织部从代中央管理党费中划拨专项资金7000万元，用于支持甘肃、宁夏2省区抗震救灾工作。",
+      "published": "2026-12-15T23:42:37+08:00",
+      "abstract": "中新社曼谷12月15日电 (梁峻祥 李映民)针对近期PM2.5污染提前加重的情况，泰国政府加快推进交通领域减排措施。泰国内阁15日批准两项总额约128亿泰铢的车辆更新补贴计划，鼓励民众淘汰老旧汽车、购买电动摩托车，以减少交通污染排放。",
       "tier": 1,
-      "also": [
-        "界面新闻"
-      ]
+      "also": []
     },
     {
-      "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748425.shtml",
+      "title": "我国将深入实施“三北”工程集中攻坚行动",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-14T17:34:46+08:00",
-      "abstract": "新华社北京12月14日电 题：中央财办有关负责同志详解2026年中央经济工作会议精神",
+      "published": "2026-12-15T23:38:21+08:00",
+      "abstract": "15日，记者从国家林业和草原局了解到，“三北”工程攻坚战启动三年来，取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。",
       "tier": 1,
-      "also": [
-        "东方财富"
-      ]
+      "also": []
     },
     {
-      "title": "会宁5.8级地震已造成62人遇难",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748427.shtml",
+      "title": "女子与两任丈夫、未成年儿子组团制毒，香港捣破罕见家庭式制毒工场",
+      "link": "https://www.chinanews.com.cn/dwq/2026/12-15/10749384.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-14T17:32:58+08:00",
-      "abstract": "记者从甘肃省有关部门获悉，截至17时20分，会宁5.8级地震已导致甘肃60人遇难，宁夏2人遇难。",
+      "published": "2026-12-15T23:25:56+08:00",
+      "abstract": "香港警方15日表示，大埔警区反三合会行动组14日采取行动，在一处私人住宅内捣破一个家庭式制毒工场，检获66粒怀疑依托咪酯烟弹及约3公升怀疑液态依托咪酯，涉案毒品市值约60万港元，拘捕4名互相具有亲属关系的涉案人士，案件仍在调查中。",
       "tier": 1,
-      "also": [
-        "界面新闻"
-      ]
+      "also": []
     },
     {
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-14T17:43:56+08:00",
-      "abstract": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "published": "2026-12-15T23:28:02+08:00",
+      "abstract": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
       "tier": 1,
       "also": [
-        "Al Jazeera",
-        "NPR World",
-        "The Guardian·World",
-        "纽约时报·国际"
+        "France24",
+        "The Guardian·World"
       ]
     },
     {
-      "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
       "source": "The Guardian·World",
       "category": "国际",
-      "published": "2026-12-14T17:35:13+08:00",
-      "abstract": "<p>Thousands report issues accessing social media platforms, according to outage tracker site Downdetector</p><ul><li><p><a href=\"https://www.theguardian.com/bu",
+      "published": "2026-12-15T23:50:44+08:00",
+      "abstract": "<p>US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to Europe</p><ul><li><p><a href=\"htt",
       "tier": 1,
       "also": [
-        "BBC Tech"
+        "BBC World",
+        "France24"
       ]
     },
     {
-      "title": "我国成功发射卫星互联网低轨31组卫星",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748412.shtml",
+      "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-15T23:44:30+08:00",
+      "abstract": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-",
+      "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "中央经济工作会议里的民生底色",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748719.shtml",
       "source": "中新网·国际",
       "category": "国际",
-      "published": "2026-12-14T17:07:53+08:00",
-      "abstract": "中新网北京12月14日电 (记者 马帅莎 骆云飞)北京时间12月14日15时25分，我国在海南商业航天发射场使用长征十二号运载火箭，成功将卫星互联网低轨31组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。(完)",
+      "published": "2026-12-15T07:52:19+08:00",
+      "abstract": "为新一年经济工作定调的中央经济工作会议牵动多方目光。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "Thousands of users report disruptions to Instagram, WhatsApp and other Meta platforms",
-      "link": "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
-      "source": "France24",
-      "category": "国际",
-      "published": "2026-12-14T17:12:54+08:00",
-      "abstract": "Thousands of Instagram, WhatsApp and other Meta platform users on Sunday and Monday reported problems accessing the social networks, mainly in the United States",
-      "tier": 2,
-      "also": [
-        "BBC Tech"
-      ]
-    },
-    {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "title": "Car finance compensation scheme axed - how does it affect you?",
+      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "财经",
-      "published": "2026-12-14T18:01:31+08:00",
-      "abstract": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "published": "2026-12-15T22:30:22+08:00",
+      "abstract": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
       "tier": 1,
       "also": [
         "The Guardian·World"
       ]
     },
     {
-      "title": "央行：今年前11个月我国人民币贷款增加11.64万亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748401.shtml",
+      "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
       "source": "中新网·财经",
       "category": "财经",
-      "published": "2026-12-14T17:04:53+08:00",
-      "abstract": "中新网12月14日电 据中国人民银行网站消息，14日，中国人民银行发布2026年11月金融统计数据报告。",
+      "published": "2026-12-15T22:36:35+08:00",
+      "abstract": "中新网北京12月15日电 (记者 刘亮)15日，由国家先进计算产业创新中心指导的光合组织2026人工智能创新大会(HAIC2026)在北京国家会议中心举行。大会重点展示光合AI计算全栈解决方案及生态伙伴创新成果。",
       "tier": 1,
-      "also": [
-        "东方财富"
-      ]
+      "also": []
     },
     {
-      "title": "社保基金会：充分发挥社保基金作为长期资本、耐心资本独特优势和市场引领作用 统筹优化各类资产投资布局",
-      "link": "https://finance.eastmoney.com/news/1345,202612143954764845.html",
+      "title": "A股热点前瞻 ｜ 国行Apple智能上线全系可调用千问；DeepSeek V4.1采用英伟达昇腾双平台训练",
+      "link": "https://finance.eastmoney.com/news/11874,202612153955324853.html",
       "source": "东方财富",
       "category": "财经",
-      "published": "2026-12-14T17:33:00+08:00",
-      "abstract": "12月11日，社保基金会党组书记、理事长刘昆同志主持召开党组会议，传达学习中央经济工作会议精神，研究贯彻落实工作。 会议指出，中央经济工作会议是党的二十届五中全会后党中央召开的一次十分重要的会议，习近平总书记在中央经济工作会议上的重要讲话，全面总结2026年经济工作，深刻分析当前经济形势，系统部署2027年经济工作，具",
+      "published": "2026-12-15T08:28:19+08:00",
+      "abstract": "①国行Apple智能上线全系可调用千问，端侧AI商业化提速； ②DeepSeek V4.1采用英伟达与昇腾双平台训练，国产算力再获背书； ③五品目消费税征收环节后移落地，机构看好地方促消费动力强化； ④年末储能出货火热储能管理规范征求意见，机构看好需求高增； ⑤优化以旧换新叠加海外补贴落袋，汽车链修复动能积聚； ⑥\"六",
       "tier": 2,
       "also": [
-        "界面新闻"
+        "开源中国"
       ]
     },
     {
-      "title": "微软 Azure 云储存服务宕机 11 小时",
-      "link": "https://www.solidot.org/story?sid=86157",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-15T22:06:38+08:00",
+      "abstract": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "tier": 1,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "甲骨文可能终止了 VirtualBox 项目开发",
+      "link": "https://www.solidot.org/story?sid=86174",
       "source": "Solidot 奇客",
       "category": "科技",
-      "published": "2026-12-14T15:19:39+08:00",
-      "abstract": "微软云服务再次发生大规模宕机事故。微软称，多个区域的 Azure Storage 云储存基础设施发生问题，导致部分部分存储资源不可用，用户访问这些资源时会报错。故障始于 12 月 13 日 17:30 UTC 左右。受影响的服务包括：Azure Backup、Azure Container Registry、Azure",
+      "published": "2026-12-15T21:26:34+08:00",
+      "abstract": "虽然目前还没有正式声明，但种种迹象显示甲骨文可能终止了 VirtualBox 项目开发，解散了相关团队。目前绝大多数 Linux 虚拟化方案是基于 KVM，而 VirtualBox 不再具备竞争优势。 VirtualBox 资深开发者 Klaus Espenlaub 在回应一则 Pull Request 时说，人都走光",
       "tier": 2,
-      "also": [
-        "东方财富"
-      ]
+      "also": []
     },
     {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch",
-      "category": "科技",
-      "published": "2026-12-13T23:00:00+08:00",
-      "abstract": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "tier": 2,
-      "also": [
-        "The Verge"
-      ]
-    },
-    {
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
       "source": "Ars Technica",
       "category": "科技",
-      "published": "2026-12-13T20:05:14+08:00",
-      "abstract": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "published": "2026-12-15T23:33:28+08:00",
+      "abstract": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
       "tier": 2,
       "also": []
     },
     {
-      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-      "link": "https://www.qbitai.com/2026/12/516751.html",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "link": "https://www.qbitai.com/2026/12/517230.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-13T11:54:26+08:00",
-      "abstract": "数学家已验证",
+      "published": "2026-12-14T16:29:25+08:00",
+      "abstract": "调库侠的尽头是手搓算子",
       "tier": 2,
+      "also": []
+    },
+    {
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "link": "https://www.qbitai.com/2026/12/517224.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-14T15:38:20+08:00",
+      "abstract": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "AI data centres must account for seasonal water stress",
+      "link": "https://www.nature.com/articles/d41586-026-04087-8",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-15T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
       "also": [
-        "Solidot 奇客"
+        "BBC Tech"
       ]
     },
     {
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "link": "https://www.qbitai.com/2026/12/516918.html",
-      "source": "量子位",
-      "category": "AI",
-      "published": "2026-12-13T22:40:54+08:00",
-      "abstract": "如何组织智能成为关键命题",
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-15T17:00:02+08:00",
+      "abstract": "This article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots perf",
       "tier": 2,
       "also": []
     },
     {
-      "title": "AI vs. AI detector: Pangram 'scandals' roil internet",
-      "link": "https://phys.org/news/2026-12-ai-detector-pangram-scandals-roil.html",
-      "source": "Phys.org",
-      "category": "科学",
-      "published": "2026-12-14T13:00:03+08:00",
-      "abstract": "Award-winning authors, columnists and even a therapist are battling online accusations of producing AI-inflected writing—an internet firestorm fueled by the U.S",
-      "tier": 2,
-      "also": []
-    },
-    {
-      "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
-      "source": "ScienceDaily",
-      "category": "科学",
-      "published": "2026-12-13T16:25:51+08:00",
-      "abstract": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essent",
-      "tier": 3,
-      "also": []
-    },
-    {
-      "title": "中国地震局：甘肃会宁5.8级地震为一次逆冲型破裂 余震衰减基本正常",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748403.shtml",
+      "title": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749377.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-14T17:12:41+08:00",
-      "abstract": "中新网北京12月14日电 (记者 孙自法)中国地震局12月14日向媒体通报说，甘肃白银市会宁县当天清晨发生的5.8级地震，经专家研究分析震源机制认为，该地震为一次逆冲型破裂，目前余震衰减基本正常。",
-      "tier": 1,
-      "also": [
-        "界面新闻"
-      ]
-    },
-    {
-      "title": "HSK3.0全球首考顺利举行，90国近八万考生参考",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-14/10748396.shtml",
-      "source": "中新网·教育",
-      "category": "教育",
-      "published": "2026-12-14T16:57:12+08:00",
-      "abstract": "12月13日，HSK3.0在全球90个国家和地区、496个考点举行，考生人数近8万人次。这是HSK由2.0向3.0升级后举行的首次全球正式考试，标志着HSK向3.0的平稳过渡。截至目前，2026年HSK等中文考试全球考生已达113万人次，累计考生超916万人次。",
+      "published": "2026-12-15T22:35:05+08:00",
+      "abstract": "中新网杭州12月15日电 (钱晨菲)15日，杭州市政府新闻办举行杭州公安“深化高效能治理 建设更高水平平安杭州”新闻发布会。截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%，社会治安形势持续向好。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "广西“县超”延续群众足球底色 球员 “为家乡而战”",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-14/10748443.shtml",
+      "title": "武汉市教育局通知：明天继续停课一天",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-15/10749073.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-15T16:53:06+08:00",
+      "abstract": "中新网12月15日电 据“武汉教育”官方微博消息，为保障学生安全，据最新天气预报，武汉市教育局发布通知：全市幼儿园、小学、初中明天(12月16日)停课。家长无法照料的，可将孩子送到学校，学校将妥善安排到校学生的学习生活。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "职业化迈出新一步 首届中国台球俱乐部职业联赛将迎总决赛",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-15/10749334.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-14T17:55:29+08:00",
-      "abstract": "中新网南宁12月14日电(黄令妍)广西壮族自治区人民政府新闻办公室14日召开新闻发布会介绍，为进一步推动足球运动普及，以赛事带动体文旅商农融合发展，促进县域经济活力提升，广西壮族自治区体育局联合14个设区市人民政府，共同举办2026—2027年广西县级足球超级联赛(简称：广西“县超”)，这是全国目前唯一以县(市、区)为",
+      "published": "2026-12-15T21:23:17+08:00",
+      "abstract": "中新网北京12月15日电 2026年中国台球俱乐部职业联赛(简称“CBL联赛”)1/2淘汰赛日前落下帷幕，12月22日至27日，8家创始俱乐部将齐聚四川成都，迎来首届CBL联赛的总决赛。",
       "tier": 1,
       "also": []
     }

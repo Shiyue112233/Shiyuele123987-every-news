@@ -1,0 +1,271 @@
+{
+  "generated_at": "2026-12-16T00:08:26.403438+08:00",
+  "count": 20,
+  "quote": {
+    "text": "提出问题的方式，往往决定了答案的质量。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "CNKI E-Study",
+    "price": "免费",
+    "category": "文献管理",
+    "desc": "读中文期刊、学位论文并管理笔记，国内调研的必备补充。",
+    "url": "https://estudy.cnki.net/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 30条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 92条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 24条",
+    "BBC Business 53条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 57条",
+    "DW 中文 57条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
+  ],
+  "items": [
+    {
+      "title": "泰国加快推进汽车减排 应对PM2.5污染",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-15T23:42:37+08:00",
+      "abstract": "中新社曼谷12月15日电 (梁峻祥 李映民)针对近期PM2.5污染提前加重的情况，泰国政府加快推进交通领域减排措施。泰国内阁15日批准两项总额约128亿泰铢的车辆更新补贴计划，鼓励民众淘汰老旧汽车、购买电动摩托车，以减少交通污染排放。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "我国将深入实施“三北”工程集中攻坚行动",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-15T23:38:21+08:00",
+      "abstract": "15日，记者从国家林业和草原局了解到，“三北”工程攻坚战启动三年来，取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "女子与两任丈夫、未成年儿子组团制毒，香港捣破罕见家庭式制毒工场",
+      "link": "https://www.chinanews.com.cn/dwq/2026/12-15/10749384.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-15T23:25:56+08:00",
+      "abstract": "香港警方15日表示，大埔警区反三合会行动组14日采取行动，在一处私人住宅内捣破一个家庭式制毒工场，检获66粒怀疑依托咪酯烟弹及约3公升怀疑液态依托咪酯，涉案毒品市值约60万港元，拘捕4名互相具有亲属关系的涉案人士，案件仍在调查中。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-15T23:28:02+08:00",
+      "abstract": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "tier": 1,
+      "also": [
+        "France24",
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-15T23:50:44+08:00",
+      "abstract": "<p>US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to Europe</p><ul><li><p><a href=\"htt",
+      "tier": 1,
+      "also": [
+        "BBC World",
+        "France24"
+      ]
+    },
+    {
+      "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-15T23:44:30+08:00",
+      "abstract": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-",
+      "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "中央经济工作会议里的民生底色",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748719.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-15T07:52:19+08:00",
+      "abstract": "为新一年经济工作定调的中央经济工作会议牵动多方目光。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Car finance compensation scheme axed - how does it affect you?",
+      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-15T22:30:22+08:00",
+      "abstract": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+      "tier": 1,
+      "also": [
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-15T22:36:35+08:00",
+      "abstract": "中新网北京12月15日电 (记者 刘亮)15日，由国家先进计算产业创新中心指导的光合组织2026人工智能创新大会(HAIC2026)在北京国家会议中心举行。大会重点展示光合AI计算全栈解决方案及生态伙伴创新成果。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "A股热点前瞻 ｜ 国行Apple智能上线全系可调用千问；DeepSeek V4.1采用英伟达昇腾双平台训练",
+      "link": "https://finance.eastmoney.com/news/11874,202612153955324853.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-15T08:28:19+08:00",
+      "abstract": "①国行Apple智能上线全系可调用千问，端侧AI商业化提速； ②DeepSeek V4.1采用英伟达与昇腾双平台训练，国产算力再获背书； ③五品目消费税征收环节后移落地，机构看好地方促消费动力强化； ④年末储能出货火热储能管理规范征求意见，机构看好需求高增； ⑤优化以旧换新叠加海外补贴落袋，汽车链修复动能积聚； ⑥\"六",
+      "tier": 2,
+      "also": [
+        "开源中国"
+      ]
+    },
+    {
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-15T22:06:38+08:00",
+      "abstract": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "tier": 1,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "甲骨文可能终止了 VirtualBox 项目开发",
+      "link": "https://www.solidot.org/story?sid=86174",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-15T21:26:34+08:00",
+      "abstract": "虽然目前还没有正式声明，但种种迹象显示甲骨文可能终止了 VirtualBox 项目开发，解散了相关团队。目前绝大多数 Linux 虚拟化方案是基于 KVM，而 VirtualBox 不再具备竞争优势。 VirtualBox 资深开发者 Klaus Espenlaub 在回应一则 Pull Request 时说，人都走光",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-15T23:33:28+08:00",
+      "abstract": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "link": "https://www.qbitai.com/2026/12/517230.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-14T16:29:25+08:00",
+      "abstract": "调库侠的尽头是手搓算子",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "link": "https://www.qbitai.com/2026/12/517224.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-14T15:38:20+08:00",
+      "abstract": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "AI data centres must account for seasonal water stress",
+      "link": "https://www.nature.com/articles/d41586-026-04087-8",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-15T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": [
+        "BBC Tech"
+      ]
+    },
+    {
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-15T17:00:02+08:00",
+      "abstract": "This article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots perf",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749377.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-15T22:35:05+08:00",
+      "abstract": "中新网杭州12月15日电 (钱晨菲)15日，杭州市政府新闻办举行杭州公安“深化高效能治理 建设更高水平平安杭州”新闻发布会。截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%，社会治安形势持续向好。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "武汉市教育局通知：明天继续停课一天",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-15/10749073.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-15T16:53:06+08:00",
+      "abstract": "中新网12月15日电 据“武汉教育”官方微博消息，为保障学生安全，据最新天气预报，武汉市教育局发布通知：全市幼儿园、小学、初中明天(12月16日)停课。家长无法照料的，可将孩子送到学校，学校将妥善安排到校学生的学习生活。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "职业化迈出新一步 首届中国台球俱乐部职业联赛将迎总决赛",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-15/10749334.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-15T21:23:17+08:00",
+      "abstract": "中新网北京12月15日电 2026年中国台球俱乐部职业联赛(简称“CBL联赛”)1/2淘汰赛日前落下帷幕，12月22日至27日，8家创始俱乐部将齐聚四川成都，迎来首届CBL联赛的总决赛。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
