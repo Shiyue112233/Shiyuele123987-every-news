@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:08:26.403438+08:00",
+  "generated_at": "2026-12-16T17:55:22.763859+08:00",
   "count": 20,
   "quote": {
     "text": "提出问题的方式，往往决定了答案的质量。",
@@ -20,18 +20,18 @@
     "中新网·教育 30条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 92条",
+    "东方财富 97条",
     "创业邦 30条",
     "Solidot 奇客 20条",
     "少数派 10条",
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 24条",
+    "BBC World 30条",
     "BBC Business 53条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 57条",
+    "纽约时报·国际 56条",
     "DW 中文 57条",
     "Al Jazeera 25条",
     "France24 24条",
@@ -50,130 +50,125 @@
   ],
   "items": [
     {
-      "title": "泰国加快推进汽车减排 应对PM2.5污染",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml",
+      "title": "李强在安徽、河南调研时强调 把“三农”工作放在中国式现代化全局中推进 持续筑牢农业农村发展基础更好促进农民增收",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749835.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-15T23:42:37+08:00",
-      "abstract": "中新社曼谷12月15日电 (梁峻祥 李映民)针对近期PM2.5污染提前加重的情况，泰国政府加快推进交通领域减排措施。泰国内阁15日批准两项总额约128亿泰铢的车辆更新补贴计划，鼓励民众淘汰老旧汽车、购买电动摩托车，以减少交通污染排放。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "我国将深入实施“三北”工程集中攻坚行动",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-15T23:38:21+08:00",
-      "abstract": "15日，记者从国家林业和草原局了解到，“三北”工程攻坚战启动三年来，取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "女子与两任丈夫、未成年儿子组团制毒，香港捣破罕见家庭式制毒工场",
-      "link": "https://www.chinanews.com.cn/dwq/2026/12-15/10749384.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-15T23:25:56+08:00",
-      "abstract": "香港警方15日表示，大埔警区反三合会行动组14日采取行动，在一处私人住宅内捣破一个家庭式制毒工场，检获66粒怀疑依托咪酯烟弹及约3公升怀疑液态依托咪酯，涉案毒品市值约60万港元，拘捕4名互相具有亲属关系的涉案人士，案件仍在调查中。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "国际",
-      "published": "2026-12-15T23:28:02+08:00",
-      "abstract": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "published": "2026-12-16T17:39:00+08:00",
+      "abstract": "新华社郑州12月16日电(记者邹伟)中共中央政治局常委、国务院总理李强12月14日至16日在安徽、河南调研。他强调，要深入贯彻落实习近平总书记关于“三农”工作的重要论述，按照中央经济工作会议部署，把“三农”工作放在中国式现代化全局中推进，毫不放松抓好粮食生产，毫不放松巩固拓展脱贫攻坚成果，持续筑牢农业农村发展基础，更好",
       "tier": 1,
       "also": [
-        "France24",
-        "The Guardian·World"
+        "东方财富",
+        "界面新闻"
       ]
     },
     {
-      "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "source": "The Guardian·World",
-      "category": "国际",
-      "published": "2026-12-15T23:50:44+08:00",
-      "abstract": "<p>US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to Europe</p><ul><li><p><a href=\"htt",
+      "title": "视频丨习近平出席美国总统特朗普举行的晚宴",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749790.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-16T17:37:56+08:00",
+      "abstract": "视频：习近平出席美国总统特朗普举行的晚宴来源：央视新闻客户端",
       "tier": 1,
       "also": [
-        "BBC World",
-        "France24"
+        "东方财富"
       ]
     },
     {
-      "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
-      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "source": "纽约时报·国际",
-      "category": "国际",
-      "published": "2026-12-15T23:44:30+08:00",
-      "abstract": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-",
-      "tier": 1,
-      "also": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "title": "中央经济工作会议里的民生底色",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748719.shtml",
-      "source": "中新网·国际",
-      "category": "国际",
-      "published": "2026-12-15T07:52:19+08:00",
-      "abstract": "为新一年经济工作定调的中央经济工作会议牵动多方目光。",
+      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749853.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-16T17:37:42+08:00",
+      "abstract": "新华社快讯：习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "Car finance compensation scheme axed - how does it affect you?",
-      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "财经",
-      "published": "2026-12-15T22:30:22+08:00",
-      "abstract": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-16T17:49:23+08:00",
+      "abstract": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
       "tier": 1,
       "also": [
-        "The Guardian·World"
+        "NPR World",
+        "纽约时报·国际"
       ]
     },
     {
-      "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
-      "source": "中新网·财经",
-      "category": "财经",
-      "published": "2026-12-15T22:36:35+08:00",
-      "abstract": "中新网北京12月15日电 (记者 刘亮)15日，由国家先进计算产业创新中心指导的光合组织2026人工智能创新大会(HAIC2026)在北京国家会议中心举行。大会重点展示光合AI计算全栈解决方案及生态伙伴创新成果。",
+      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-16T17:00:23+08:00",
+      "abstract": "<p>In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down</p><ul><l",
       "tier": 1,
-      "also": []
+      "also": [
+        "France24"
+      ]
     },
     {
-      "title": "A股热点前瞻 ｜ 国行Apple智能上线全系可调用千问；DeepSeek V4.1采用英伟达昇腾双平台训练",
-      "link": "https://finance.eastmoney.com/news/11874,202612153955324853.html",
-      "source": "东方财富",
-      "category": "财经",
-      "published": "2026-12-15T08:28:19+08:00",
-      "abstract": "①国行Apple智能上线全系可调用千问，端侧AI商业化提速； ②DeepSeek V4.1采用英伟达与昇腾双平台训练，国产算力再获背书； ③五品目消费税征收环节后移落地，机构看好地方促消费动力强化； ④年末储能出货火热储能管理规范征求意见，机构看好需求高增； ⑤优化以旧换新叠加海外补贴落袋，汽车链修复动能积聚； ⑥\"六",
+      "title": "充电宝乘机新规征求意见 3C认证的旧充电宝还能上飞机吗？",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749413.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-16T07:16:58+08:00",
+      "abstract": "坐飞机随身带充电宝，已经是很多旅客出行的习惯。不少人还有印象，2025年6月底，国内航班就开始核验充电宝的3C标识。时隔一年多，一份新的征求意见稿再次把充电宝乘机规则带入公众视野。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+      "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "国际",
+      "published": "2026-12-16T17:11:53+08:00",
+      "abstract": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
       "tier": 2,
       "also": [
-        "开源中国"
+        "NPR World",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "爱奇艺纳逗Pro亮相2026中国新媒体大会",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749641.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-16T14:12:08+08:00",
+      "abstract": "2026中国新媒体大会12月15日在杭州开幕。在开幕式暨主论坛的“前沿技术与标准发布”环节，爱奇艺副总裁邱晶推介了爱奇艺专业级影视制作平台纳逗Pro的最新技术能力，并向来自中央及地方新闻单位、新闻院校和研究机构、互联网技术公司的千余名参会代表发出邀请：欢迎媒体和专家开通爱奇艺号、试用纳逗Pro，共同建设符合中国国情的、",
+      "tier": 1,
+      "also": [
+        "ZOL 科技"
       ]
     },
     {
       "title": "Tesla's self-driving system approved for whole of EU",
       "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Tech",
-      "category": "科技",
+      "source": "BBC Business",
+      "category": "财经",
       "published": "2026-12-15T22:06:38+08:00",
       "abstract": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
       "tier": 1,
       "also": [
         "France24"
       ]
+    },
+    {
+      "title": "辽宁铁岭立足区位优势打造区港直通模式",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749859.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-16T17:48:14+08:00",
+      "abstract": "中新网铁岭12月16日电 (王翕瞳)在铁岭保税物流中心，正在装货的中欧班列将于19日出发，经满洲里口岸驶往俄罗斯首都莫斯科。",
+      "tier": 1,
+      "also": []
     },
     {
       "title": "甲骨文可能终止了 VirtualBox 项目开发",
@@ -183,35 +178,49 @@
       "published": "2026-12-15T21:26:34+08:00",
       "abstract": "虽然目前还没有正式声明，但种种迹象显示甲骨文可能终止了 VirtualBox 项目开发，解散了相关团队。目前绝大多数 Linux 虚拟化方案是基于 KVM，而 VirtualBox 不再具备竞争优势。 VirtualBox 资深开发者 Klaus Espenlaub 在回应一则 Pull Request 时说，人都走光",
       "tier": 2,
-      "also": []
+      "also": [
+        "开源中国"
+      ]
     },
     {
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+      "link": "https://sspai.com/post/120800",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-16T09:30:35+08:00",
+      "abstract": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。<a href=\"https://sspai.com/post/120800\" target=\"_blank\">查看全文</a>",
+      "tier": 2,
+      "also": [
+        "开源中国"
+      ]
+    },
+    {
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
       "source": "Ars Technica",
       "category": "科技",
-      "published": "2026-12-15T23:33:28+08:00",
-      "abstract": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+      "published": "2026-12-16T07:33:33+08:00",
+      "abstract": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
       "tier": 2,
       "also": []
     },
     {
-      "title": "2万+大学生涌入CANN开源社区搞开发",
-      "link": "https://www.qbitai.com/2026/12/517230.html",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "link": "https://www.qbitai.com/2026/12/517454.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-14T16:29:25+08:00",
-      "abstract": "调库侠的尽头是手搓算子",
+      "published": "2026-12-15T21:06:02+08:00",
+      "abstract": "商汤SenseNova 6.9 Flash",
       "tier": 2,
       "also": []
     },
     {
-      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-      "link": "https://www.qbitai.com/2026/12/517224.html",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "link": "https://www.qbitai.com/2026/12/517395.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-14T15:38:20+08:00",
-      "abstract": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "published": "2026-12-15T19:05:05+08:00",
+      "abstract": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
       "tier": 2,
       "also": []
     },
@@ -238,14 +247,16 @@
       "also": []
     },
     {
-      "title": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749377.shtml",
+      "title": "2026中国新媒体大会在浙江杭州开幕",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749766.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-15T22:35:05+08:00",
-      "abstract": "中新网杭州12月15日电 (钱晨菲)15日，杭州市政府新闻办举行杭州公安“深化高效能治理 建设更高水平平安杭州”新闻发布会。截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%，社会治安形势持续向好。",
+      "published": "2026-12-16T16:05:43+08:00",
+      "abstract": "2026中国新媒体大会今天(15日)在浙江省杭州市开幕。本届大会由中华全国新闻工作者协会(简称“中国记协”)、中共浙江省委宣传部共同主办。大会以“潮领变革 媒启新篇”为主题，设置“1+4+1”活动框架，包括1场开幕式暨主论坛，内容创新论坛、技术应用论坛、“新闻+”论坛、财经传媒论坛等4场平行论坛，以及2026中国新媒体",
       "tier": 1,
-      "also": []
+      "also": [
+        "ZOL 科技"
+      ]
     },
     {
       "title": "武汉市教育局通知：明天继续停课一天",
@@ -258,12 +269,12 @@
       "also": []
     },
     {
-      "title": "职业化迈出新一步 首届中国台球俱乐部职业联赛将迎总决赛",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-15/10749334.shtml",
+      "title": "一场冰上盛会架起中俄青年友谊桥",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-16/10749864.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-15T21:23:17+08:00",
-      "abstract": "中新网北京12月15日电 2026年中国台球俱乐部职业联赛(简称“CBL联赛”)1/2淘汰赛日前落下帷幕，12月22日至27日，8家创始俱乐部将齐聚四川成都，迎来首届CBL联赛的总决赛。",
+      "published": "2026-12-16T17:46:58+08:00",
+      "abstract": "中新网哈尔滨12月16日电 (记者 史轶夫)12月16日，以“冰雪筑梦·中俄共融”为主题2026年中俄大学生冰雪嘉年华暨哈尔滨体育学院第三十七届冰上运动会在哈尔滨体育学院(国家冰雪运动学院)大学生滑冰馆举行。来自中国国内多所高校的 120 余名俄罗斯留学生，与中国青年学子同场竞技。",
       "tier": 1,
       "also": []
     }
