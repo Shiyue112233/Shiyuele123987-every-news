@@ -1,0 +1,273 @@
+{
+  "generated_at": "2026-12-19T09:29:16.944746+08:00",
+  "count": 20,
+  "quote": {
+    "text": "今日事今日毕，是对明天最大的善意。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "Google Patents",
+    "price": "免费",
+    "category": "专利检索",
+    "desc": "语义检索与引用网络，找最接近的现有技术非常高效。",
+    "url": "https://patents.google.com/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 12条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 94条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 22条",
+    "BBC Business 49条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 58条",
+    "DW 中文 53条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
+  ],
+  "items": [
+    {
+      "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751474.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-19T09:27:24+08:00",
+      "abstract": "中新网12月19日电 据“工信微报”微信公众号消息，针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局(以下统称三部门)在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。现通报如下：",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751473.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-19T09:18:15+08:00",
+      "abstract": "日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。",
+      "tier": 1,
+      "also": [
+        "东方财富",
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751472.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-19T09:14:57+08:00",
+      "abstract": "日前，国内某平台发布视频，三台尊界V800在每小时100公里到0紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-19T07:54:54+08:00",
+      "abstract": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24"
+      ]
+    },
+    {
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-19T09:17:07+08:00",
+      "abstract": "<p>In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’</p><p>Donald ",
+      "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-19T07:02:44+08:00",
+      "abstract": "Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.",
+      "tier": 1,
+      "also": [
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "UK PM wants to replace the unelected chamber with an elected Senate",
+      "link": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+      "source": "France24",
+      "category": "国际",
+      "published": "2026-12-19T07:00:36+08:00",
+      "abstract": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year ",
+      "tier": 2,
+      "also": [
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-18T04:47:12+08:00",
+      "abstract": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+      "tier": 1,
+      "also": [
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "拖鞋也引入AI了？全国每10双棉拖就有8双产自慈溪，探访中国拖鞋之乡",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751468.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-19T08:58:32+08:00",
+      "abstract": "什么是当代年轻人的松弛感？",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-19T07:01:42+08:00",
+      "abstract": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Tech Now",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-19T09:00:00+08:00",
+      "abstract": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+      "link": "https://www.solidot.org/story?sid=86209",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-18T23:46:54+08:00",
+      "abstract": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD)的一个 CVSS 严重性评分 10.0 的漏洞。漏洞允许未经身份验证的攻击者执行任意代码，目前正被利用。漏洞源于内部缓",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-19T09:10:18+08:00",
+      "abstract": "The dire wolf story is coming apart.",
+      "tier": 2,
+      "also": [
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "link": "https://www.qbitai.com/2026/12/517984.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-18T22:40:25+08:00",
+      "abstract": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "link": "https://www.qbitai.com/2026/12/517972.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-18T21:33:17+08:00",
+      "abstract": "大Bench理论是对的",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "link": "https://www.nature.com/articles/s41586-026-11216-w",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-18T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Powering Progress With Renewable Energy",
+      "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-19T03:00:01+08:00",
+      "abstract": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comf",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "江淮江南等地仍有雨雪冰冻天气 全国大部地区气温持续偏低",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751471.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-19T09:19:29+08:00",
+      "abstract": "中新网12月19日电 据中央气象台网站消息，昨日，安徽、湖北、湖南、贵州、陕西等地出现中到大雪，局地暴雪；安徽、浙江、福建等地出现大雨，局地暴雨。预计19日，江淮、江南等地仍有雨雪冰冻天气，安徽、浙江部分地区有强降雪，全国大部气温持续偏低，注意防范对交通运输、城市运行、能源供应、农业生产、人体健康等的不利影响。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "今日考研！这份提示出门前必看",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-19T07:00:46+08:00",
+      "abstract": "今天起",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "2026年全国县域足球冠军赛在广西贵港启幕",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-19/10751462.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-19T08:50:53+08:00",
+      "abstract": "中新网广西贵港12月19日电(记者 黄艳梅)2026年“全民健身 健康中国”全国县域足球冠军赛18日晚在广西贵港市体育中心开幕。该赛事坚持公益普惠、扎根基层，打造全民参与、全民乐享的足球盛会。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
