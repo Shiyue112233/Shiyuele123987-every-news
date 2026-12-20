@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-12-20T09:17:01.261693+08:00",
+  "count": 20,
+  "quote": {
+    "text": "再好的想法，不落地就只是空气。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "PATENTSCOPE",
+    "price": "免费",
+    "category": "专利检索",
+    "desc": "WIPO 官方检索，查 PCT 国际申请与进入国家阶段情况。",
+    "url": "https://patentscope.wipo.int/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 6条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 94条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 22条",
+    "BBC Business 49条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 56条",
+    "DW 中文 53条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
+  ],
+  "items": [
+    {
+      "title": "美国空军学院附近发生枪击案 嫌疑人已死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751841.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-20T08:53:14+08:00",
+      "abstract": "中新网12月20日电 据美国哥伦比亚广播公司(CBS)报道，当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件。报道称，一名男性嫌疑人已死亡。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "湖北省终止低温雨雪冰冻灾害四级应急响应",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10751837.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-20T08:40:15+08:00",
+      "abstract": "当前，湖北省低温雨雪冰冻灾害天气基本结束，根据《湖北省低温雨雪冰冻灾害应急预案》，湖北省防办和省防减救灾办决定于12月20日8时终止低温雨雪冰冻灾害四级应急响应。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "正牌官网也会藏“毒”？国家安全部提示",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-20/10751831.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-20T07:10:15+08:00",
+      "abstract": "正牌官网也会藏“毒”？",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-19T23:59:59+08:00",
+      "abstract": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "tier": 1,
+      "also": [
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+      "link": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-20T07:59:51+08:00",
+      "abstract": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dea",
+      "tier": 1,
+      "also": [
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+      "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-20T07:39:51+08:00",
+      "abstract": "<p>Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership</p><ul><li><p>Get our <a href=\"https://www.",
+      "tier": 1,
+      "also": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751536.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-19T12:16:10+08:00",
+      "abstract": "中新网12月19日电 据国家市场监督管理总局网站消息，12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "奕境注册资本增至55亿元 战略加码落地",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-20T09:11:21+08:00",
+      "abstract": "天眼查显示，近日，东风乘用车科技(成都)有限公司发生工商变更，注册资本由1亿元增至约55亿元。该公司是奕境品牌的运营主体，此次注册资本调整，是东风集团围绕奕境品牌西南产业布局和中长期发展规划作出的部署。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-19T17:01:46+08:00",
+      "abstract": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "解读中央经济工作会议：进出口增长如何延续？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-19T22:33:47+08:00",
+      "abstract": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-20T08:40:33+08:00",
+      "abstract": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "中国开始允许大学师生合规访问 Google 等网站",
+      "link": "https://www.solidot.org/story?sid=86213",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-20T01:09:46+08:00",
+      "abstract": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-20T05:46:30+08:00",
+      "abstract": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-19T23:56:44+08:00",
+      "abstract": "没拍到的东西，也能被AI猜出来了！",
+      "tier": 2,
+      "also": [
+        "开源中国"
+      ]
+    },
+    {
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "link": "https://www.qbitai.com/2026/12/518011.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-19T23:59:08+08:00",
+      "abstract": "想成为死前发财的游戏界梵高。",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "100 Years of Attenborough: a festive song by Nature",
+      "link": "https://www.nature.com/articles/d41586-026-04164-y",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-19T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "link": "https://spectrum.ieee.org/california-deepfake-law",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-19T22:00:01+08:00",
+      "abstract": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimat",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "雨雪结束天晴≠回暖！明早全国多地气温将创新低",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10751846.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-20T09:04:55+08:00",
+      "abstract": "昨天(19日)，湖北东部、湖南、安徽南部、江西北部、江苏西南部、浙江北部等地部分地区出现中到大雪或雨夹雪，局地暴雪。预计今天(20日)，安徽、湖北、浙江等地仍将有雨雪天气，全国大部气温持续偏低。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "高校新增专业、安防体系加强……2027年研考哪些新变化值得关注？",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-20/10751843.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-20T09:02:30+08:00",
+      "abstract": "2027年全国硕士研究生招生考试今天(20日)进入第二天，全国共设考点2400多个，考场12万个。各地建强考试安防体系，加强对智能作弊设备检测，严防利用AI大模型实施作弊。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "中国男子冰球职业联赛（沈阳站）开幕",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-20/10751825.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-20T06:24:37+08:00",
+      "abstract": "中新社沈阳12月20日电 (记者 李晛)19日晚，2026—2027赛季中国男子冰球职业联赛(沈阳站)在和平冰上运动中心开幕。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
