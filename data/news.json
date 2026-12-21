@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-20T09:17:01.261693+08:00",
+  "generated_at": "2026-12-21T09:27:07.561985+08:00",
   "count": 20,
   "quote": {
-    "text": "再好的想法，不落地就只是空气。",
+    "text": "把每一次失败当作付费学到的经验。",
     "author": "工作手记"
   },
   "tool": {
-    "name": "PATENTSCOPE",
-    "price": "免费",
-    "category": "专利检索",
-    "desc": "WIPO 官方检索，查 PCT 国际申请与进入国家阶段情况。",
-    "url": "https://patentscope.wipo.int/"
+    "name": "Connected Papers",
+    "price": "免费档",
+    "category": "文献调研",
+    "desc": "输入一篇文献，自动画出相关文献图谱，快速摸清领域脉络。",
+    "url": "https://www.connectedpapers.com/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
     "中新网·国际 30条",
     "中新网·财经 30条",
     "中新网·社会 30条",
-    "中新网·教育 6条",
+    "中新网·教育 8条",
     "中新网·体育 30条",
     "界面新闻 30条",
     "东方财富 94条",
     "创业邦 30条",
-    "Solidot 奇客 20条",
+    "Solidot 奇客 16条",
     "少数派 10条",
     "开源中国 50条",
     "ZOL 科技 100条",
@@ -31,8 +31,8 @@
     "BBC Business 49条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 56条",
-    "DW 中文 53条",
+    "纽约时报·国际 57条",
+    "DW 中文 56条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -50,116 +50,117 @@
   ],
   "items": [
     {
-      "title": "美国空军学院附近发生枪击案 嫌疑人已死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751841.shtml",
+      "title": "12月21日央行开展3960亿元隔夜逆回购操作",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-20T08:53:14+08:00",
-      "abstract": "中新网12月20日电 据美国哥伦比亚广播公司(CBS)报道，当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件。报道称，一名男性嫌疑人已死亡。",
+      "published": "2026-12-21T09:23:38+08:00",
+      "abstract": "中新网12月21日电 据中国人民银行网站消息，2026年12月21日中国人民银行以固定利率、数量招标方式开展了3960亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "湖北省终止低温雨雪冰冻灾害四级应急响应",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10751837.shtml",
+      "title": "12月21日人民币对美元中间价报6.7083 下调23个基点",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-20T08:40:15+08:00",
-      "abstract": "当前，湖北省低温雨雪冰冻灾害天气基本结束，根据《湖北省低温雨雪冰冻灾害应急预案》，湖北省防办和省防减救灾办决定于12月20日8时终止低温雨雪冰冻灾害四级应急响应。",
+      "published": "2026-12-21T09:18:22+08:00",
+      "abstract": "中新网12月21日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月21日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7083元，下调23个基点。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "正牌官网也会藏“毒”？国家安全部提示",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-20/10751831.shtml",
+      "title": "困在“48小时”里的工伤认定",
+      "link": "https://www.chinanews.com.cn/fz/2026/12-21/10752200.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-20T07:10:15+08:00",
-      "abstract": "正牌官网也会藏“毒”？",
+      "published": "2026-12-21T09:16:52+08:00",
+      "abstract": "◆依据《工伤保险条例》，职工在工作时间和工作岗位，突发疾病死亡或者在48小时之内经抢救无效死亡的，视同工伤。",
       "tier": 1,
-      "also": [
-        "界面新闻"
-      ]
+      "also": []
     },
     {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-19T23:59:59+08:00",
-      "abstract": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "published": "2026-12-21T06:19:15+08:00",
+      "abstract": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "tier": 1,
       "also": [
-        "The Guardian·World"
+        "纽约时报·国际"
       ]
     },
     {
-      "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
-      "link": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
-      "source": "纽约时报·国际",
-      "category": "国际",
-      "published": "2026-12-20T07:59:51+08:00",
-      "abstract": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dea",
-      "tier": 1,
-      "also": [
-        "The Guardian·World"
-      ]
-    },
-    {
-      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-      "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
       "source": "The Guardian·World",
       "category": "国际",
-      "published": "2026-12-20T07:39:51+08:00",
-      "abstract": "<p>Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership</p><ul><li><p>Get our <a href=\"https://www.",
+      "published": "2026-12-21T08:19:42+08:00",
+      "abstract": "<p>Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips</p><p>The <a href=\"https://www.theguardian.com/us",
       "tier": 1,
       "also": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-21T07:39:24+08:00",
+      "abstract": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.",
+      "tier": 1,
+      "also": [
+        "BBC Business",
         "BBC World"
       ]
     },
     {
-      "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751536.shtml",
+      "title": "金价回落催生“添金”热 羊年生肖金饰销量走高",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752142.shtml",
       "source": "中新网·国际",
       "category": "国际",
-      "published": "2026-12-19T12:16:10+08:00",
-      "abstract": "中新网12月19日电 据国家市场监督管理总局网站消息，12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。",
+      "published": "2026-12-21T06:17:51+08:00",
+      "abstract": "岁末临近，羊年生肖消费提前升温，市场涌动年味。上海迎来“添金”热潮，羊年主题金饰销量走高，传统生肖经济正不断拓展新空间。",
       "tier": 1,
       "also": [
         "东方财富"
       ]
     },
     {
-      "title": "奕境注册资本增至55亿元 战略加码落地",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
-      "source": "中新网·财经",
-      "category": "财经",
-      "published": "2026-12-20T09:11:21+08:00",
-      "abstract": "天眼查显示，近日，东风乘用车科技(成都)有限公司发生工商变更，注册资本由1亿元增至约55亿元。该公司是奕境品牌的运营主体，此次注册资本调整，是东风集团围绕奕境品牌西南产业布局和中长期发展规划作出的部署。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "Late Christmas shopping surge 'essential' says retail association",
-      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "title": "BBQ was used to heat home, fire service says",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "财经",
-      "published": "2026-12-19T17:01:46+08:00",
-      "abstract": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "published": "2026-12-20T15:40:58+08:00",
+      "abstract": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
       "tier": 1,
       "also": []
     },
     {
-      "title": "解读中央经济工作会议：进出口增长如何延续？",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
-      "source": "中新网·财经",
+      "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施",
+      "link": "https://finance.eastmoney.com/news/1345,202612203959862774.html",
+      "source": "东方财富",
       "category": "财经",
-      "published": "2026-12-19T22:33:47+08:00",
-      "abstract": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+      "published": "2026-12-20T16:20:01+08:00",
+      "abstract": "记者获悉，黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，目前公安机关已对涉案人员采取刑事强制措施60人，检察机关已批准逮捕15人，省纪委监委对该事件立案审查调查，其中已对5人采取留置措施。黑龙江省将以“零容忍”态度深挖彻查，严惩犯罪，严肃追责，无论涉及什么单位、什么人都将一查到底，让危害食品安全的犯罪分",
+      "tier": 2,
+      "also": [
+        "中新网·国际"
+      ]
+    },
+    {
+      "title": "The food banks relieving Christmas anxiety",
+      "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-20T14:47:12+08:00",
+      "abstract": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
       "tier": 1,
       "also": []
     },
@@ -174,55 +175,43 @@
       "also": []
     },
     {
-      "title": "中国开始允许大学师生合规访问 Google 等网站",
-      "link": "https://www.solidot.org/story?sid=86213",
+      "title": "越来越多的欧美男性终身未婚",
+      "link": "https://www.solidot.org/story?sid=86216",
       "source": "Solidot 奇客",
       "category": "科技",
-      "published": "2026-12-20T01:09:46+08:00",
-      "abstract": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理",
+      "published": "2026-12-20T23:47:31+08:00",
+      "abstract": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同居但未登记结婚的情况，发现年轻一代男性从未与伴侣同居过的比例仍然高于女性，且差距",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
       "source": "Ars Technica",
       "category": "科技",
-      "published": "2026-12-20T05:46:30+08:00",
-      "abstract": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "published": "2026-12-20T20:05:36+08:00",
+      "abstract": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "tier": 2,
       "also": []
     },
     {
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/518200.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-19T23:56:44+08:00",
-      "abstract": "没拍到的东西，也能被AI猜出来了！",
-      "tier": 2,
-      "also": [
-        "开源中国"
-      ]
-    },
-    {
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "link": "https://www.qbitai.com/2026/12/518011.html",
-      "source": "量子位",
-      "category": "AI",
-      "published": "2026-12-19T23:59:08+08:00",
-      "abstract": "想成为死前发财的游戏界梵高。",
+      "published": "2026-12-20T21:21:15+08:00",
+      "abstract": "模型与硬件的协同边界，正在被重新定义",
       "tier": 2,
       "also": []
     },
     {
-      "title": "100 Years of Attenborough: a festive song by Nature",
-      "link": "https://www.nature.com/articles/d41586-026-04164-y",
-      "source": "Nature",
-      "category": "科学",
-      "published": "2026-12-19T00:00:00+08:00",
-      "abstract": "",
-      "tier": 1,
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "link": "https://www.qbitai.com/2026/12/518186.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-20T21:10:09+08:00",
+      "abstract": "从算得更少转向硬件代价最小",
+      "tier": 2,
       "also": []
     },
     {
@@ -236,32 +225,42 @@
       "also": []
     },
     {
-      "title": "雨雪结束天晴≠回暖！明早全国多地气温将创新低",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10751846.shtml",
+      "title": "Sugar transport in plants is key to crop yields and plant protection",
+      "link": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
+      "source": "Phys.org",
+      "category": "科学",
+      "published": "2026-12-21T03:30:01+08:00",
+      "abstract": "How does sugar travel from a plant's leaves to its fruits, roots or tubers? The phloem is responsible for transporting nutrients. It carries energy-rich substan",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "南方多地气温仍显著偏低 新疆北部有明显降雪",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752178.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-20T09:04:55+08:00",
-      "abstract": "昨天(19日)，湖北东部、湖南、安徽南部、江西北部、江苏西南部、浙江北部等地部分地区出现中到大雪或雨夹雪，局地暴雪。预计今天(20日)，安徽、湖北、浙江等地仍将有雨雪天气，全国大部气温持续偏低。",
+      "published": "2026-12-21T09:02:35+08:00",
+      "abstract": "中新网12月21日电 据中央气象台网站消息，监测显示，今7时较昨7时，南方大部地区气温下降，江苏南部、上海、安徽东南部、江西中部、福建等地降温4℃以上。今晨，最低气温0℃线位于华南北部。预计今天，新疆北部、甘肃南部、川西高原北部、湖北西部、安徽中南部、浙江中南部、贵州东南部、湖南南部、江西南部、广西西北部和东部、广东北",
       "tier": 1,
       "also": []
     },
     {
-      "title": "高校新增专业、安防体系加强……2027年研考哪些新变化值得关注？",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-20/10751843.shtml",
+      "title": "引才聚智赢未来 2026盐城沿海人才发展大会举行",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-20/10752028.shtml",
       "source": "中新网·教育",
       "category": "教育",
-      "published": "2026-12-20T09:02:30+08:00",
-      "abstract": "2027年全国硕士研究生招生考试今天(20日)进入第二天，全国共设考点2400多个，考场12万个。各地建强考试安防体系，加强对智能作弊设备检测，严防利用AI大模型实施作弊。",
+      "published": "2026-12-20T18:07:11+08:00",
+      "abstract": "中新网盐城12月20日电(记者 谷华)12月20日，以“向海逐绿启新程引才聚智赢未来”为主题的2026江苏·盐城沿海人才发展大会举行。14名两院院士、22名高校院所负责人以及200余名海洋经济、绿色低碳、人工智能、大健康等领域的高层次人才和科技型企业家齐聚一堂，共赴这场城市与人才的年度之约。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "中国男子冰球职业联赛（沈阳站）开幕",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-20/10751825.shtml",
+      "title": "CBA一周综述：宁波队迎首胜 第一集团竞争激烈",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-21/10752139.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-20T06:24:37+08:00",
-      "abstract": "中新社沈阳12月20日电 (记者 李晛)19日晚，2026—2027赛季中国男子冰球职业联赛(沈阳站)在和平冰上运动中心开幕。",
+      "published": "2026-12-21T05:58:50+08:00",
+      "abstract": "中新社北京12月20日电 (记者 国璇)2026-2027赛季中国男子篮球职业联赛(CBA)本周进行了第13轮至第16轮的较量。宁波队客场战胜新疆队，结束14连败，获得赛季首胜。北京队携六连胜位列积分榜首位，第一集团竞争日趋白热化。",
       "tier": 1,
       "also": []
     }
