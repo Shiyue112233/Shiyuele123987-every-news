@@ -1,0 +1,268 @@
+{
+  "generated_at": "2026-12-22T11:26:04.185172+08:00",
+  "count": 20,
+  "quote": {
+    "text": "专注不是做更多，而是决定不做什么。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "Semantic Scholar",
+    "price": "免费",
+    "category": "文献调研",
+    "desc": "AI 驱动的学术搜索，摘要与关键结论提炼，检索速度快。",
+    "url": "https://www.semanticscholar.org/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 13条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 96条",
+    "创业邦 30条",
+    "Solidot 奇客 16条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 37条",
+    "BBC Business 49条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 57条",
+    "DW 中文 56条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
+  ],
+  "items": [
+    {
+      "title": "云南怒江：易地搬迁安置社区里的幸福新生活",
+      "link": "https://www.chinanews.com.cn/tp/2026/12-22/10752801.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-22T11:21:01+08:00",
+      "abstract": "图为12月21日，幼儿园放学后，小朋友在家人的陪伴下回家。中新社记者 刘冉阳 摄 图为12月21日，务工车间加工的棒球。中新社记者 刘冉阳 摄 12月21日，社区生鲜超市门口工人在卸货。中新社记者 刘冉阳 摄 图为12月21日，社区咖啡屋老板正在冲泡咖啡。中新社记者 刘冉阳 摄 图为12月21日，放学的小朋友展示漂亮的",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "（走进中国乡村）江西庐山百年避暑小镇迎来“追雪客”",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752797.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-22T11:17:12+08:00",
+      "abstract": "中新社江西庐山12月22日电 题：江西庐山百年避暑小镇迎来“追雪客”",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "中国快递年业务量首次突破2000亿件",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10752796.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-22T11:15:24+08:00",
+      "abstract": "中新社北京12月22日电 (记者 王梦瑶)记者22日从中国国家邮政局获悉，12月21日，2026年中国第2000亿件快件产生，是一票从浙江杭州发往内蒙古乌兰察布的算力服务器。从2021年快递年业务量首次突破1000亿件，到2026年迈上2000亿件新台阶，中国邮政快递市场规模持续壮大，发展质量稳步提升。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-22T09:35:15+08:00",
+      "abstract": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "tier": 1,
+      "also": [
+        "TechCrunch",
+        "The Verge"
+      ]
+    },
+    {
+      "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-22T04:26:17+08:00",
+      "abstract": "Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Is",
+      "tier": 1,
+      "also": [
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-22T00:37:32+08:00",
+      "abstract": "<p>Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres</p><p>The Egyptian singer Mohamed Mounir, whose disti",
+      "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "我国建立新药首发价格形成机制 新规将于明年1月1日起实施",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752512.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-21T19:04:27+08:00",
+      "abstract": "国家医保局今天印发通知，建立创新药等新上市药品首发价格形成机制，引导企业合理定价，简化新药挂网流程，让好药更快走到患者身边。新规将于2027年1月1日起实施。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "普通用户使用DeepSeek也要花钱了？或按量计费",
+      "link": "https://www.jiemian.com/article/15473537.html",
+      "source": "界面新闻",
+      "category": "财经",
+      "published": "2026-12-22T10:30:49+08:00",
+      "abstract": "今年11月下旬已有DeepSeek付费版消息传出。",
+      "tier": 2,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-20T17:37:08+08:00",
+      "abstract": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "tier": 1,
+      "also": [
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "一个雪季挣两三万，雪场来了群“候鸟”教练",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10752802.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-22T11:14:00+08:00",
+      "abstract": "一个雪季挣两三万，雪场来了群“候鸟”教练",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-22T10:55:57+08:00",
+      "abstract": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "darktable 5.8.0 释出",
+      "link": "https://www.solidot.org/story?sid=86226",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-22T00:27:57+08:00",
+      "abstract": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；W",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "link": "https://sspai.com/post/121210",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-22T08:17:49+08:00",
+      "abstract": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...<a href=\"https://sspai.com/post/121210\" target=\"_blank\">",
+      "tier": 2,
+      "also": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "link": "https://www.qbitai.com/2026/12/518584.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-22T09:43:14+08:00",
+      "abstract": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "link": "https://www.qbitai.com/2026/12/518576.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-22T09:33:20+08:00",
+      "abstract": "座舱和辅助驾驶，各配一套VLA",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+      "link": "https://www.nature.com/articles/s41586-026-11555-8",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-21T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+      "link": "https://spectrum.ieee.org/career",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-22T03:00:02+08:00",
+      "abstract": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks,",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "“热雪新疆e起来·冰雪丝路向未来”网络主题活动在阿勒泰市启动",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752789.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-22T11:25:31+08:00",
+      "abstract": "石榴云/新疆日报讯(记者 甘兴华报道)冬日的阿勒泰银装素裹，阳光洒在连绵雪山上，折射出耀眼的光芒。12月21日下午，“热雪新疆e起来·冰雪丝路向未来”网络主题活动在阿勒泰人类滑雪起源地博物馆启动。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "增强风险意识 防范AI误用滥用",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-22/10752735.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-22T09:57:13+08:00",
+      "abstract": "风险防范融入中小学人工智能素养培育全过程",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "从实操较量到智勇对决 广州代表队夺冠广东安全竞赛",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-21/10752567.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-21T22:31:32+08:00",
+      "abstract": "中新网广州12月21日电 (记者 王坚)第十三届广东省安全知识竞赛暨粤港澳安全知识竞赛广东选拔赛决赛21日在广州落幕。经激烈角逐，广州市代表队夺得冠军。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
