@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-22T11:26:04.185172+08:00",
+  "generated_at": "2026-12-23T10:42:16.991027+08:00",
   "count": 20,
   "quote": {
-    "text": "专注不是做更多，而是决定不做什么。",
-    "author": "工作手记"
+    "text": "先说结论，再讲过程——这是对他人时间的基本尊重。",
+    "author": "沟通原则"
   },
   "tool": {
-    "name": "Semantic Scholar",
+    "name": "arXiv",
     "price": "免费",
-    "category": "文献调研",
-    "desc": "AI 驱动的学术搜索，摘要与关键结论提炼，检索速度快。",
-    "url": "https://www.semanticscholar.org/"
+    "category": "预印本",
+    "desc": "聚合物、材料模拟方向最新预印本，比期刊早半年看到动向。",
+    "url": "https://arxiv.org/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
     "中新网·国际 30条",
     "中新网·财经 30条",
     "中新网·社会 30条",
-    "中新网·教育 13条",
+    "中新网·教育 19条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 96条",
+    "东方财富 97条",
     "创业邦 30条",
-    "Solidot 奇客 16条",
+    "Solidot 奇客 20条",
     "少数派 10条",
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 37条",
-    "BBC Business 49条",
+    "BBC World 30条",
+    "BBC Business 50条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 57条",
-    "DW 中文 56条",
+    "纽约时报·国际 56条",
+    "DW 中文 57条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -50,42 +50,95 @@
   ],
   "items": [
     {
-      "title": "云南怒江：易地搬迁安置社区里的幸福新生活",
-      "link": "https://www.chinanews.com.cn/tp/2026/12-22/10752801.shtml",
+      "title": "国台办：“和平统一、一国两制”是解决台湾问题的最佳方式",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753339.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-22T11:21:01+08:00",
-      "abstract": "图为12月21日，幼儿园放学后，小朋友在家人的陪伴下回家。中新社记者 刘冉阳 摄 图为12月21日，务工车间加工的棒球。中新社记者 刘冉阳 摄 12月21日，社区生鲜超市门口工人在卸货。中新社记者 刘冉阳 摄 图为12月21日，社区咖啡屋老板正在冲泡咖啡。中新社记者 刘冉阳 摄 图为12月21日，放学的小朋友展示漂亮的",
+      "published": "2026-12-23T10:27:24+08:00",
+      "abstract": "12月23日，国务院台办举行例行新闻发布会。有记者问，12月20日是澳门回归祖国27周年，舆论普遍认为，具有澳门特色的“一国两制”实践取得巨大成功，这对台湾有很好的示范意义。对此有何评论？",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "国台办回应民进党有关两岸交流言论：颠倒黑白、歪曲事实",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753333.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-23T10:21:58+08:00",
+      "abstract": "12月23日，国务院台办举行例行新闻发布会。有记者问，近日，民进党方面称其从来没有排斥两岸交流，主张只要是两岸签署协议的内容，还是照旧，也包含“小两会”等机制，反而是中国大陆不遵守，并称希望大陆及港澳方面对于两岸交流不要加入太多政治因素。请问对此有何评论？",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "幸福生活“圈内”享 宁夏建成129个一刻钟便民生活圈",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753321.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-23T10:41:47+08:00",
+      "abstract": "视频丨幸福生活“圈内”享 宁夏建成129个一刻钟便民生活圈",
       "tier": 1,
       "also": []
     },
     {
-      "title": "（走进中国乡村）江西庐山百年避暑小镇迎来“追雪客”",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752797.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-22T11:17:12+08:00",
-      "abstract": "中新社江西庐山12月22日电 题：江西庐山百年避暑小镇迎来“追雪客”",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "中国快递年业务量首次突破2000亿件",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10752796.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-22T11:15:24+08:00",
-      "abstract": "中新社北京12月22日电 (记者 王梦瑶)记者22日从中国国家邮政局获悉，12月21日，2026年中国第2000亿件快件产生，是一票从浙江杭州发往内蒙古乌兰察布的算力服务器。从2021年快递年业务量首次突破1000亿件，到2026年迈上2000亿件新台阶，中国邮政快递市场规模持续壮大，发展质量稳步提升。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-22T09:35:15+08:00",
-      "abstract": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "published": "2026-12-23T06:17:03+08:00",
+      "abstract": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-23T08:59:26+08:00",
+      "abstract": "<p>This live blog is now closed.</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago\">Trump says ‘",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24"
+      ]
+    },
+    {
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-23T04:41:36+08:00",
+      "abstract": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority an",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "BBC World"
+      ]
+    },
+    {
+      "title": "我国最长海底公路隧道服务隧道实现贯通",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753329.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-23T10:13:45+08:00",
+      "abstract": "新华社青岛12月23日电(记者李傲秋)12月23日，由青岛国信集团投资建设、中铁二局等6家单位施工的青岛胶州湾第二海底隧道建设迎来关键突破——作为全线“探路通道”的服务隧道顺利贯通，为主线隧道全面贯通奠定了坚实基础。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-22T19:56:42+08:00",
+      "abstract": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
       "tier": 1,
       "also": [
         "TechCrunch",
@@ -93,174 +146,126 @@
       ]
     },
     {
-      "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
-      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
-      "source": "纽约时报·国际",
-      "category": "国际",
-      "published": "2026-12-22T04:26:17+08:00",
-      "abstract": "Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Is",
-      "tier": 1,
-      "also": [
-        "The Guardian·World"
-      ]
-    },
-    {
-      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "source": "The Guardian·World",
-      "category": "国际",
-      "published": "2026-12-22T00:37:32+08:00",
-      "abstract": "<p>Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres</p><p>The Egyptian singer Mohamed Mounir, whose disti",
-      "tier": 1,
-      "also": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "title": "我国建立新药首发价格形成机制 新规将于明年1月1日起实施",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752512.shtml",
-      "source": "中新网·国际",
-      "category": "国际",
-      "published": "2026-12-21T19:04:27+08:00",
-      "abstract": "国家医保局今天印发通知，建立创新药等新上市药品首发价格形成机制，引导企业合理定价，简化新药挂网流程，让好药更快走到患者身边。新规将于2027年1月1日起实施。",
-      "tier": 1,
-      "also": [
-        "东方财富"
-      ]
-    },
-    {
-      "title": "普通用户使用DeepSeek也要花钱了？或按量计费",
-      "link": "https://www.jiemian.com/article/15473537.html",
-      "source": "界面新闻",
-      "category": "财经",
-      "published": "2026-12-22T10:30:49+08:00",
-      "abstract": "今年11月下旬已有DeepSeek付费版消息传出。",
-      "tier": 2,
-      "also": [
-        "东方财富"
-      ]
-    },
-    {
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "财经",
-      "published": "2026-12-20T17:37:08+08:00",
-      "abstract": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "tier": 1,
-      "also": [
-        "纽约时报·国际"
-      ]
-    },
-    {
-      "title": "一个雪季挣两三万，雪场来了群“候鸟”教练",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-22/10752802.shtml",
+      "title": "前11个月辽宁大连造船出口突破600亿元 跃居全国第二位",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753323.shtml",
       "source": "中新网·财经",
       "category": "财经",
-      "published": "2026-12-22T11:14:00+08:00",
-      "abstract": "一个雪季挣两三万，雪场来了群“候鸟”教练",
+      "published": "2026-12-23T10:14:05+08:00",
+      "abstract": "中新网大连12月23日电 (记者 杨毅)记者23日从大连海关获悉，今年1月至11月，辽宁大连船舶工业取得历史性突破，新造船舶出口150艘次，货值632.7亿元人民币，同比分别增长138.1%、174.1%，跃居全国第二位。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Tech",
-      "category": "科技",
-      "published": "2026-12-22T10:55:57+08:00",
-      "abstract": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "darktable 5.8.0 释出",
-      "link": "https://www.solidot.org/story?sid=86226",
-      "source": "Solidot 奇客",
-      "category": "科技",
-      "published": "2026-12-22T00:27:57+08:00",
-      "abstract": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；W",
+      "title": "稳市资金托底力度有多大？宽基ETF放量50% 连续14天净流入",
+      "link": "https://finance.eastmoney.com/news/1344,202612233962137794.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-23T10:14:48+08:00",
+      "abstract": "宽基ETF已连续14个交易日净流入，其中12月22日单日成交额环比放量五成，在年末缩量行情中，稳市资金借道宽基ETF持续托底。 以12月22日为例，沪深两市全天成交1.44万亿元，仍徘徊在12月18日1.36万亿元的阶段地量水平，较1月14日3.99万亿元的年内高点回落约64%。这种情形下，宽基ETF却逆势放量。Win",
       "tier": 2,
       "also": []
     },
     {
-      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-      "link": "https://sspai.com/post/121210",
-      "source": "少数派",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "source": "Ars Technica",
       "category": "科技",
-      "published": "2026-12-22T08:17:49+08:00",
-      "abstract": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...<a href=\"https://sspai.com/post/121210\" target=\"_blank\">",
+      "published": "2026-12-23T03:30:18+08:00",
+      "abstract": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
       "tier": 2,
       "also": [
-        "TechCrunch"
+        "The Verge"
       ]
     },
     {
-      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
-      "link": "https://www.qbitai.com/2026/12/518584.html",
-      "source": "量子位",
-      "category": "AI",
-      "published": "2026-12-22T09:43:14+08:00",
-      "abstract": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+      "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+      "link": "https://www.solidot.org/story?sid=86234",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-23T00:47:46+08:00",
+      "abstract": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的",
       "tier": 2,
       "also": []
     },
     {
-      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
-      "link": "https://www.qbitai.com/2026/12/518576.html",
+      "title": "派早报：《塞尔达传说》真人电影预告公布等",
+      "link": "https://sspai.com/post/121293",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-23T08:18:43+08:00",
+      "abstract": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。<a href=\"https://sspai.com/post/121293\" target=\"_blank\">查看全文</a>",
+      "tier": 2,
+      "also": [
+        "ZOL 科技"
+      ]
+    },
+    {
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "link": "https://www.qbitai.com/2026/12/518900.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-22T09:33:20+08:00",
-      "abstract": "座舱和辅助驾驶，各配一套VLA",
+      "published": "2026-12-23T08:07:51+08:00",
+      "abstract": "“已经一年没手写代码了”",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-      "link": "https://www.nature.com/articles/s41586-026-11555-8",
+      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "link": "https://www.qbitai.com/2026/12/518892.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-23T07:38:47+08:00",
+      "abstract": "目标将入轨成本打下99%",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Job satisfaction trends need a closer look",
+      "link": "https://www.nature.com/articles/d41586-026-04182-w",
       "source": "Nature",
       "category": "科学",
-      "published": "2026-12-21T00:00:00+08:00",
+      "published": "2026-12-22T00:00:00+08:00",
       "abstract": "",
       "tier": 1,
       "also": []
     },
     {
-      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
-      "link": "https://spectrum.ieee.org/career",
+      "title": "AI’s Next New Thing Could Be an Old Idea",
+      "link": "https://spectrum.ieee.org/recurrent-neural-network",
       "source": "IEEE Spectrum",
       "category": "科学",
-      "published": "2026-12-22T03:00:02+08:00",
-      "abstract": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks,",
+      "published": "2026-12-22T22:00:01+08:00",
+      "abstract": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore ",
       "tier": 2,
       "also": []
     },
     {
-      "title": "“热雪新疆e起来·冰雪丝路向未来”网络主题活动在阿勒泰市启动",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752789.shtml",
+      "title": "“数”说身边新变化",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753318.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-22T11:25:31+08:00",
-      "abstract": "石榴云/新疆日报讯(记者 甘兴华报道)冬日的阿勒泰银装素裹，阳光洒在连绵雪山上，折射出耀眼的光芒。12月21日下午，“热雪新疆e起来·冰雪丝路向未来”网络主题活动在阿勒泰人类滑雪起源地博物馆启动。",
+      "published": "2026-12-23T10:34:23+08:00",
+      "abstract": "“数”说身边新变化(大数据观察·年终特别报道)",
       "tier": 1,
       "also": []
     },
     {
-      "title": "增强风险意识 防范AI误用滥用",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-22/10752735.shtml",
+      "title": "“新天工开物”发布：中国团队合成两款蛋白产业化应用获重要突破",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-22/10753146.shtml",
       "source": "中新网·教育",
       "category": "教育",
-      "published": "2026-12-22T09:57:13+08:00",
-      "abstract": "风险防范融入中小学人工智能素养培育全过程",
+      "published": "2026-12-22T22:15:58+08:00",
+      "abstract": "中新网北京12月22日电 (记者 孙自法)作为中国科协主办的科技成就教育品牌，“新天工开物”科技成就发布会合成生物专场12月22日在北京国家科技传播中心首播，中国团队在“一碳甲醇生物制造微生物蛋白”“高活性重组贻贝粘蛋白”的研发及产业化应用获得重要突破，备受瞩目。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "从实操较量到智勇对决 广州代表队夺冠广东安全竞赛",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-21/10752567.shtml",
+      "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛保山站举行",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-22/10753158.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-21T22:31:32+08:00",
-      "abstract": "中新网广州12月21日电 (记者 王坚)第十三届广东省安全知识竞赛暨粤港澳安全知识竞赛广东选拔赛决赛21日在广州落幕。经激烈角逐，广州市代表队夺得冠军。",
+      "published": "2026-12-22T22:17:32+08:00",
+      "abstract": "中新网保山12月22日电 2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛22日在保山展开精彩角逐。来自21支车队的国内外职业车手与骑行爱好者齐聚于此，于田园乡野间踏车寻景。",
       "tier": 1,
       "also": []
     }
