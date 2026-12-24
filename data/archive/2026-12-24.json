@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-12-24T10:50:46.518934+08:00",
+  "count": 20,
+  "quote": {
+    "text": "认知之外的钱挣不到，认知之外的机会也接不住。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "Sci-Hub 替代：馆际互借",
+    "price": "免费",
+    "category": "文献获取",
+    "desc": "通过单位图书馆的文献传递服务合法获取全文，比个人订阅划算。",
+    "url": "https://www.nstl.gov.cn/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 23条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 96条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 28条",
+    "BBC Business 50条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 56条",
+    "DW 中文 57条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
+  ],
+  "items": [
+    {
+      "title": "国家消防救援局通报五类严重火灾隐患整治进展：发现并处理隐患8.6万处",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753981.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-24T10:22:01+08:00",
+      "abstract": "记者今天(24日)从国家消防救援局举行的新闻发布会上获悉，今年11月15日，国家消防救援局向社会公开发布了《关于从严从重查处严重火灾隐患和消防安全违法行为的通告》，部署各相关社会单位(场所)聚焦占堵“生命通道”、消防设施停用瘫痪、人员密集场所违规动火作业、未按要求开展培训演练、多业态混合经营场所消防安全管理混乱等五类情",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "AI赋能基础教育的天津实践 | 新华智见",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753990.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-24T10:47:48+08:00",
+      "abstract": "原标题：智能何以启迪智慧——AI赋能基础教育的天津实践",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "秘鲁泥石流冲击公路造成54人死亡 现场车辆倾翻泥浆遍地",
+      "link": "http://www.chinanews.com.cn/tp/hd2011/2026/12-24/1214767.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-24T10:39:56+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-24T08:39:29+08:00",
+      "abstract": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "France24",
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+      "link": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-24T10:00:38+08:00",
+      "abstract": "<p>Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024</p><p>Fugitive Bangladeshi former prime minister",
+      "tier": 1,
+      "also": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-24T04:25:24+08:00",
+      "abstract": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal",
+      "tier": 1,
+      "also": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "国际",
+      "published": "2026-12-24T10:10:17+08:00",
+      "abstract": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+      "tier": 2,
+      "also": [
+        "BBC Tech",
+        "BBC World",
+        "The Guardian·World",
+        "The Verge"
+      ]
+    },
+    {
+      "title": "平陆运河累计通航过货量超过500万吨",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753999.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-24T10:47:52+08:00",
+      "abstract": "中新网南宁12月24日电 (杨政美 梁秀芳 林浩)广西壮族自治区发展和改革委员会24日介绍，截至23日，平陆运河开通运行99天来，累计通过船舶2217艘次，过货量超过500万吨，运河货源组织工作取得阶段性成效。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "出口占比过半！工程机械内外需共振 机构预测这10股2027年净利高增(名单)",
+      "link": "https://finance.eastmoney.com/news/11822,202612243963187263.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-24T10:27:08+08:00",
+      "abstract": "工程机械出口高景气延续，11月进出口贸易额同比增逾两成，挖掘机累计出口占比过半。国内政策接力托底内需，机构预测多只概念股2027年净利高增。 11月进出口额增逾两成电动化渗透率再创新高 12月21日，中国工程机械工业协会披露，11月我国工程机械进出口贸易额66.54亿美元，同比增长23.2%；2026年1至11月挖掘机",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-22T19:56:42+08:00",
+      "abstract": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "tier": 1,
+      "also": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "title": "Hundreds of papers include randomly generated data",
+      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-24T01:50:51+08:00",
+      "abstract": "Only a subset of cases present the random data as genuine, though.",
+      "tier": 2,
+      "also": [
+        "Nature"
+      ]
+    },
+    {
+      "title": "我们开始像 AI 聊天机器人那样说话？",
+      "link": "https://www.solidot.org/story?sid=86242",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-24T00:10:09+08:00",
+      "abstract": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-24T03:27:01+08:00",
+      "abstract": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal i",
+      "tier": 2,
+      "also": [
+        "The Verge"
+      ]
+    },
+    {
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "link": "https://www.qbitai.com/2026/12/519073.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-23T22:10:35+08:00",
+      "abstract": "从数据基座到统一训练，让具身模型更快跑起来",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "link": "https://www.qbitai.com/2026/12/519067.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-23T18:32:35+08:00",
+      "abstract": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+      "link": "https://www.nature.com/articles/d41586-026-03924-0",
+      "source": "Nature",
+      "category": "科学",
+      "published": "2026-12-23T00:00:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Guarding the Planet from Solar Storms",
+      "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-23T22:00:01+08:00",
+      "abstract": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the imp",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "年终报道｜词说·我们的2026",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753972.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-24T10:21:30+08:00",
+      "abstract": "即将告别2026，岁序更替，华章日新，一些新鲜的词语加入我们的生活，一些日常用语更添深度。这一年里，你最感兴趣的是哪个词？",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "职教报考升温，热度中看变化",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-24T09:54:55+08:00",
+      "abstract": "中国经济网记者 王跃跃",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "时隔24年再扩军，NBA第31支球队为何落户拉斯维加斯？",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-24/10753979.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-24T10:33:49+08:00",
+      "abstract": "中新网北京12月24日电 题：时隔24年再扩军，NBA第31支球队为何落户拉斯维加斯？",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
