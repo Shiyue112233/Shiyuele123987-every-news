@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-12-25T10:41:41.754958+08:00",
+  "count": 20,
+  "quote": {
+    "text": "让工具替你记住细节，让大脑专心做判断。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "国家科技图书文献中心 NSTL",
+    "price": "免费档",
+    "category": "文献获取",
+    "desc": "国内官方文献传递，专利与标准全文也能申请。",
+    "url": "https://www.nstl.gov.cn/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 28条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 97条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 25条",
+    "BBC Business 50条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 53条",
+    "DW 中文 62条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
+  ],
+  "items": [
+    {
+      "title": "最高人民法院发布《人民法院工作发展“十五五”规划（2026—2030年）》",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754583.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-25T10:10:48+08:00",
+      "abstract": "为扎实推进“十五五”时期人民法院各项工作，更好发挥司法服务保障经济社会发展职能作用，结合人民法院工作实际，最高人民法院近日印发《人民法院工作发展“十五五”规划(2026—2030年)》。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "销量或飙升500%！年夜饭“新宠”，是它→",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754527.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-25T10:37:20+08:00",
+      "abstract": "随着元旦、春节双节临近，各地海鲜贸易企业抓紧备货。吉林珲春口岸是我国进口帝王蟹的主要通道，最近，这里的冰冻和鲜活帝王蟹进口量都大幅增加。有企业负责人表示，春节前的半个月的订单销量可能会翻到平常的5倍。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "甘肃兰州：动车“三件套”守护寒冬出行",
+      "link": "https://www.chinanews.com.cn/tp/2026/12-25/10754598.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-25T10:36:46+08:00",
+      "abstract": "图为动车组机械师给车顶受电弓的橡胶缓冲墩涂抹工业凡士林，防寒“三件套”的第一件，俗称“擦香香”。高莹 摄 图为动车组机械师给车顶受电弓的橡胶缓冲墩涂抹工业凡士林，俗称“擦香香”。高莹 摄 图为动车组机械师检查动车组车底管路保温包覆情况，对动车组车底管路破损的保温包覆层进行修复。这是防寒“三件套”的第二件，给车辆排水管路",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-25T04:56:02+08:00",
+      "abstract": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "tier": 1,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-25T02:10:23+08:00",
+      "abstract": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall ",
+      "tier": 1,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "中国成功发射遥感五十一号01-03星",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-25T00:03:04+08:00",
+      "abstract": "中新社北京12月24日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月24日22时27分，中国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号01-03星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-24T22:01:14+08:00",
+      "abstract": "<p>Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’</p><p>A Dutch court on Thursday ordered an i",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "BBC Business",
+        "BBC Tech",
+        "BBC World",
+        "TechCrunch"
+      ]
+    },
+    {
+      "title": "以切实举措共同推动中美经贸关系稳定发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754386.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-24T22:15:39+08:00",
+      "abstract": "中新网北京12月24日电 2026年12月24日，商务部宣布在中美两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。这一安排符合两国人民共同期待，为中美经贸合作与世",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "签了！孟加拉国采购20架歼10CE 军工板块再迎军贸催化(附股)",
+      "link": "https://finance.eastmoney.com/news/11822,202612253964205330.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-25T10:17:56+08:00",
+      "abstract": "孟加拉国官宣采购20架中国歼10CE战机，一揽子总预算约23亿美元。机构认为，军贸出口的战略机遇逐步兑现，军工板块的业绩拐点正在结构上得到验证。 歼10CE拿下第三家海外用户 据环球时报报道，12月24日，孟加拉国三军公共关系局（ISPR）宣布，当天上午在达卡的空军总部举行仪式，孟加拉国空军与中国中航技进出口公司签署采",
+      "tier": 2,
+      "also": [
+        "DW 中文"
+      ]
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-24T22:25:11+08:00",
+      "abstract": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "tier": 1,
+      "also": [
+        "NPR World"
+      ]
+    },
+    {
+      "title": "Anthropic 新模型拒绝回答数学问题",
+      "link": "https://www.solidot.org/story?sid=86251",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-25T00:22:35+08:00",
+      "abstract": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处",
+      "tier": 2,
+      "also": [
+        "开源中国"
+      ]
+    },
+    {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "category": "科技",
+      "published": "2026-12-24T07:34:55+08:00",
+      "abstract": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would prot",
+      "tier": 2,
+      "also": [
+        "BBC Business",
+        "BBC Tech",
+        "BBC World"
+      ]
+    },
+    {
+      "title": "Hundreds of papers include randomly generated data",
+      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-24T01:50:51+08:00",
+      "abstract": "Only a subset of cases present the random data as genuine, though.",
+      "tier": 2,
+      "also": [
+        "Nature"
+      ]
+    },
+    {
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "link": "https://www.qbitai.com/2026/12/519354.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-25T09:13:15+08:00",
+      "abstract": "17个Agent，自己把婚结了、娃养了",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "link": "https://www.qbitai.com/2026/12/519330.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-24T18:35:52+08:00",
+      "abstract": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-24T22:00:03+08:00",
+      "abstract": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+      "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+      "source": "Phys.org",
+      "category": "科学",
+      "published": "2026-12-24T20:12:28+08:00",
+      "abstract": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting l",
+      "tier": 2,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "长三角铁路元旦假期预计发送旅客超1650万人次",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754596.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-25T10:32:48+08:00",
+      "abstract": "中新网合肥12月25日电 (记者 张强)记者25日从中国铁路上海局集团有限公司(以下简称“上铁集团”)获悉，2027年元旦假期运输期间，长三角铁路预计发送旅客超1650万人次。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-25/10754585.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-25T10:23:55+08:00",
+      "abstract": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》。详情如下：",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "2026年霞台“乡BA”邀请赛在福建霞浦开赛",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-24/10754435.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-24T22:01:42+08:00",
+      "abstract": "中新网宁德12月24日电 (吴允杰)24日晚，“篮情霞浦 梦系两岸”2026年霞台“乡BA”邀请赛在福建省宁德市霞浦县开赛，来自宁德、台湾的8支队伍以赛会友，通过青年体育互动，搭建两岸交流平台。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
