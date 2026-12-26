@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-25T10:41:41.754958+08:00",
+  "generated_at": "2026-12-26T10:29:32.562169+08:00",
   "count": 20,
   "quote": {
-    "text": "让工具替你记住细节，让大脑专心做判断。",
+    "text": "信息不等于洞察，洞察来自对信息的筛选与追问。",
     "author": "工作手记"
   },
   "tool": {
-    "name": "国家科技图书文献中心 NSTL",
+    "name": "TinyPNG",
     "price": "免费档",
-    "category": "文献获取",
-    "desc": "国内官方文献传递，专利与标准全文也能申请。",
-    "url": "https://www.nstl.gov.cn/"
+    "category": "图片压缩",
+    "desc": "压缩汇报用图片，PPT 从 50MB 降到 5MB，发邮件不卡。",
+    "url": "https://tinypng.com/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
     "中新网·国际 30条",
     "中新网·财经 30条",
     "中新网·社会 30条",
-    "中新网·教育 28条",
+    "中新网·教育 30条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 97条",
+    "东方财富 95条",
     "创业邦 30条",
     "Solidot 奇客 20条",
     "少数派 10条",
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 25条",
+    "BBC World 23条",
     "BBC Business 50条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
@@ -40,133 +40,128 @@
     "The Verge 10条",
     "TechCrunch 20条",
     "MIT Tech Review 10条",
-    "Nature 75条",
     "IEEE Spectrum 30条",
     "Phys.org 30条",
     "ScienceDaily 60条"
   ],
   "sources_failed": [
-    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)",
+    "Nature(HTTPError: HTTP Error 503: Backend is unhealthy)"
   ],
   "items": [
     {
-      "title": "最高人民法院发布《人民法院工作发展“十五五”规划（2026—2030年）》",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754583.shtml",
+      "title": "金价今年跌超16% 明年或将怎么走？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-25T10:10:48+08:00",
-      "abstract": "为扎实推进“十五五”时期人民法院各项工作，更好发挥司法服务保障经济社会发展职能作用，结合人民法院工作实际，最高人民法院近日印发《人民法院工作发展“十五五”规划(2026—2030年)》。",
-      "tier": 1,
-      "also": [
-        "界面新闻"
-      ]
-    },
-    {
-      "title": "销量或飙升500%！年夜饭“新宠”，是它→",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754527.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-25T10:37:20+08:00",
-      "abstract": "随着元旦、春节双节临近，各地海鲜贸易企业抓紧备货。吉林珲春口岸是我国进口帝王蟹的主要通道，最近，这里的冰冻和鲜活帝王蟹进口量都大幅增加。有企业负责人表示，春节前的半个月的订单销量可能会翻到平常的5倍。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "甘肃兰州：动车“三件套”守护寒冬出行",
-      "link": "https://www.chinanews.com.cn/tp/2026/12-25/10754598.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-25T10:36:46+08:00",
-      "abstract": "图为动车组机械师给车顶受电弓的橡胶缓冲墩涂抹工业凡士林，防寒“三件套”的第一件，俗称“擦香香”。高莹 摄 图为动车组机械师给车顶受电弓的橡胶缓冲墩涂抹工业凡士林，俗称“擦香香”。高莹 摄 图为动车组机械师检查动车组车底管路保温包覆情况，对动车组车底管路破损的保温包覆层进行修复。这是防寒“三件套”的第二件，给车辆排水管路",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "国际",
-      "published": "2026-12-25T04:56:02+08:00",
-      "abstract": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "tier": 1,
-      "also": [
-        "France24"
-      ]
-    },
-    {
-      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-      "source": "纽约时报·国际",
-      "category": "国际",
-      "published": "2026-12-25T02:10:23+08:00",
-      "abstract": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall ",
-      "tier": 1,
-      "also": [
-        "France24"
-      ]
-    },
-    {
-      "title": "中国成功发射遥感五十一号01-03星",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
-      "source": "中新网·国际",
-      "category": "国际",
-      "published": "2026-12-25T00:03:04+08:00",
-      "abstract": "中新社北京12月24日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月24日22时27分，中国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号01-03星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
-      "tier": 1,
-      "also": [
-        "界面新闻"
-      ]
-    },
-    {
-      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-      "source": "The Guardian·World",
-      "category": "国际",
-      "published": "2026-12-24T22:01:14+08:00",
-      "abstract": "<p>Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’</p><p>A Dutch court on Thursday ordered an i",
-      "tier": 1,
-      "also": [
-        "Al Jazeera",
-        "BBC Business",
-        "BBC Tech",
-        "BBC World",
-        "TechCrunch"
-      ]
-    },
-    {
-      "title": "以切实举措共同推动中美经贸关系稳定发展",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754386.shtml",
-      "source": "中新网·财经",
-      "category": "财经",
-      "published": "2026-12-24T22:15:39+08:00",
-      "abstract": "中新网北京12月24日电 2026年12月24日，商务部宣布在中美两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。这一安排符合两国人民共同期待，为中美经贸合作与世",
+      "published": "2026-12-26T06:07:40+08:00",
+      "abstract": "今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。今年地缘冲突持续发酵，全球通胀维持高位。黄金通常被视作避险、抗通胀资产，按常理金价应当获得支撑，但金价却反而大幅走弱，背后原因是什么？",
       "tier": 1,
       "also": [
         "东方财富"
       ]
     },
     {
-      "title": "签了！孟加拉国采购20架歼10CE 军工板块再迎军贸催化(附股)",
-      "link": "https://finance.eastmoney.com/news/11822,202612253964205330.html",
-      "source": "东方财富",
-      "category": "财经",
-      "published": "2026-12-25T10:17:56+08:00",
-      "abstract": "孟加拉国官宣采购20架中国歼10CE战机，一揽子总预算约23亿美元。机构认为，军贸出口的战略机遇逐步兑现，军工板块的业绩拐点正在结构上得到验证。 歼10CE拿下第三家海外用户 据环球时报报道，12月24日，孟加拉国三军公共关系局（ISPR）宣布，当天上午在达卡的空军总部举行仪式，孟加拉国空军与中国中航技进出口公司签署采",
-      "tier": 2,
+      "title": "一条运河改写向海版图 广西从“一片海”走向“全域兴”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755125.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-26T10:28:03+08:00",
+      "abstract": "中新网南宁12月26日电 (记者 黄艳梅)2026年的广西，向海图强的叙事发生了根本性转折。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-26T10:27:00+08:00",
+      "abstract": "中新社北京12月26日电 据厄瓜多尔媒体当地时间25日报道，该国北部沿海埃斯梅拉达斯省近两日遭遇强降雨，引发山体滑坡、洪水等灾害，造成至少8人死亡。搜救工作仍在进行。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-26T10:03:46+08:00",
+      "abstract": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "tier": 1,
       "also": [
-        "DW 中文"
+        "Al Jazeera"
       ]
     },
     {
-      "title": "US and China agree to extend trade truce by six months",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "财经",
-      "published": "2026-12-24T22:25:11+08:00",
-      "abstract": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2026-12-26T07:55:27+08:00",
+      "abstract": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Da",
+      "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-26T05:54:32+08:00",
+      "abstract": "<p>First of three truces over holiday period largely holds but Moscow rejects calls for extension</p><p>A truce between Russia and Ukraine ended on Friday eveni",
       "tier": 1,
       "also": [
         "NPR World"
+      ]
+    },
+    {
+      "title": "中国证监会与央行等将谋划出台更多增量政策",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-25T22:10:20+08:00",
+      "abstract": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要负责人，就进一步完善资本市场稳市机制、持续深化资本市场投融资综合改革等进行了深入交流。下一步，各方将谋划出台更多增量政策。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-25T00:40:54+08:00",
+      "abstract": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "tier": 1,
+      "also": [
+        "TechCrunch",
+        "The Verge"
+      ]
+    },
+    {
+      "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
+      "link": "https://www.jiemian.com/article/15490928.html",
+      "source": "界面新闻",
+      "category": "财经",
+      "published": "2026-12-26T10:23:34+08:00",
+      "abstract": "AI眼镜进入低速增长期。",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "美拟签署《2026年出口管制现代化法案》 中方将坚决反制",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-25T22:14:40+08:00",
+      "abstract": "中新社北京12月25日电 就美拟签署《2026年出口管制现代化法案》，中国商务部新闻发言人25日答记者问时表示，中方必将坚决反制，坚定维护国家主权、安全、发展利益。",
+      "tier": 1,
+      "also": [
+        "东方财富"
       ]
     },
     {
@@ -182,100 +177,95 @@
       ]
     },
     {
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "source": "The Verge",
-      "category": "科技",
-      "published": "2026-12-24T07:34:55+08:00",
-      "abstract": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would prot",
-      "tier": 2,
-      "also": [
-        "BBC Business",
-        "BBC Tech",
-        "BBC World"
-      ]
-    },
-    {
-      "title": "Hundreds of papers include randomly generated data",
-      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
       "source": "Ars Technica",
       "category": "科技",
-      "published": "2026-12-24T01:50:51+08:00",
-      "abstract": "Only a subset of cases present the random data as genuine, though.",
+      "published": "2026-12-25T19:00:28+08:00",
+      "abstract": "This holiday season, give the gift of repairability.",
       "tier": 2,
-      "also": [
-        "Nature"
-      ]
+      "also": []
     },
     {
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "link": "https://www.qbitai.com/2026/12/519354.html",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Tech Review",
+      "category": "科技",
+      "published": "2026-12-25T18:00:00+08:00",
+      "abstract": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up agai",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "link": "https://www.qbitai.com/2026/12/519501.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-25T09:13:15+08:00",
-      "abstract": "17个Agent，自己把婚结了、娃养了",
+      "published": "2026-12-25T15:33:54+08:00",
+      "abstract": "",
       "tier": 2,
       "also": []
     },
     {
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "link": "https://www.qbitai.com/2026/12/519330.html",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "link": "https://www.qbitai.com/2026/12/519486.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-24T18:35:52+08:00",
-      "abstract": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
+      "published": "2026-12-25T15:27:55+08:00",
+      "abstract": "Adam之父也差点丢饭碗",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Humanoid Robots Take a Step Back From Legs",
-      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "source": "IEEE Spectrum",
-      "category": "科学",
-      "published": "2026-12-24T22:00:03+08:00",
-      "abstract": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So",
-      "tier": 2,
-      "also": []
-    },
-    {
-      "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
-      "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+      "title": "Wretched US weather prompts holiday travel chaos",
+      "link": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
       "source": "Phys.org",
       "category": "科学",
-      "published": "2026-12-24T20:12:28+08:00",
-      "abstract": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting l",
+      "published": "2026-12-25T14:19:41+08:00",
+      "abstract": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions acr",
       "tier": 2,
       "also": [
-        "France24"
+        "France24",
+        "NPR World"
       ]
     },
     {
-      "title": "长三角铁路元旦假期预计发送旅客超1650万人次",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754596.shtml",
+      "title": "IEEE Commemorates 150 Years of the Telephone",
+      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-25T03:00:03+08:00",
+      "abstract": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-25T10:32:48+08:00",
-      "abstract": "中新网合肥12月25日电 (记者 张强)记者25日从中国铁路上海局集团有限公司(以下简称“上铁集团”)获悉，2027年元旦假期运输期间，长三角铁路预计发送旅客超1650万人次。",
+      "published": "2026-12-26T07:29:17+08:00",
+      "abstract": "12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。受爆炸波及，周边村镇出现了不同程度的玻璃震碎、天花板、墙体开裂等现象，部分村庄的供暖供电暂时还没有恢复。附近村民的转移安置情况如何？",
       "tier": 1,
       "also": []
     },
     {
-      "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-25/10754585.shtml",
+      "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
       "source": "中新网·教育",
       "category": "教育",
-      "published": "2026-12-25T10:23:55+08:00",
-      "abstract": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》。详情如下：",
+      "published": "2026-12-25T22:22:09+08:00",
+      "abstract": "中新网天津12月25日电 (记者 江莹)24日，天津外国语大学国际数智会展产业学院成立大会暨“语见会展·数智未来”产教融合论坛在该校举办。据悉，该学院由天津外国语大学联合政府相关部门、会展场馆、行业协会、龙头企业及国际合作伙伴共同建设，旨在搭建深化产教融合、数智赋能、多元协同育人新平台。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "2026年霞台“乡BA”邀请赛在福建霞浦开赛",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-24/10754435.shtml",
+      "title": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-24T22:01:42+08:00",
-      "abstract": "中新网宁德12月24日电 (吴允杰)24日晚，“篮情霞浦 梦系两岸”2026年霞台“乡BA”邀请赛在福建省宁德市霞浦县开赛，来自宁德、台湾的8支队伍以赛会友，通过青年体育互动，搭建两岸交流平台。",
+      "published": "2026-12-26T06:03:38+08:00",
+      "abstract": "中新社沈阳12月26日电 (记者 李晛)2026—2027赛季中国男子冰球职业联赛(沈阳站)25日晚收官。",
       "tier": 1,
       "also": []
     }
