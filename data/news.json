@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T10:29:32.562169+08:00",
+  "generated_at": "2026-12-27T09:45:59.824967+08:00",
   "count": 20,
   "quote": {
-    "text": "信息不等于洞察，洞察来自对信息的筛选与追问。",
+    "text": "时间管理的本质，是精力管理。",
     "author": "工作手记"
   },
   "tool": {
-    "name": "TinyPNG",
+    "name": "DeepL",
     "price": "免费档",
-    "category": "图片压缩",
-    "desc": "压缩汇报用图片，PPT 从 50MB 降到 5MB，发邮件不卡。",
-    "url": "https://tinypng.com/"
+    "category": "翻译",
+    "desc": "英文专利与论文段落翻译质量高，写英文邮件前先过一遍。",
+    "url": "https://www.deepl.com/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
@@ -20,19 +20,19 @@
     "中新网·教育 30条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 95条",
+    "东方财富 96条",
     "创业邦 30条",
     "Solidot 奇客 20条",
     "少数派 10条",
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 23条",
+    "BBC World 31条",
     "BBC Business 50条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 53条",
-    "DW 中文 62条",
+    "纽约时报·国际 52条",
+    "DW 中文 60条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -50,204 +50,207 @@
   ],
   "items": [
     {
-      "title": "金价今年跌超16% 明年或将怎么走？",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
+      "title": "中国成功发射吉利星座07组卫星",
+      "link": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214951.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-26T06:07:40+08:00",
-      "abstract": "今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。今年地缘冲突持续发酵，全球通胀维持高位。黄金通常被视作避险、抗通胀资产，按常理金价应当获得支撑，但金价却反而大幅走弱，背后原因是什么？",
+      "published": "2026-12-27T09:35:00+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-27T09:33:34+08:00",
+      "abstract": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%(按可比口径计算)。",
       "tier": 1,
       "also": [
         "东方财富"
       ]
     },
     {
-      "title": "一条运河改写向海版图 广西从“一片海”走向“全域兴”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755125.shtml",
+      "title": "古巴国家主席：古巴不会投降 也不会措手不及",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-26T10:28:03+08:00",
-      "abstract": "中新网南宁12月26日电 (记者 黄艳梅)2026年的广西，向海图强的叙事发生了根本性转折。",
+      "published": "2026-12-27T09:29:07+08:00",
+      "abstract": "当地时间26日，古巴国家主席迪亚斯-卡内尔表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。",
       "tier": 1,
-      "also": []
+      "also": [
+        "界面新闻"
+      ]
     },
     {
-      "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml",
-      "source": "中新网·滚动",
-      "category": "要闻",
-      "published": "2026-12-26T10:27:00+08:00",
-      "abstract": "中新社北京12月26日电 据厄瓜多尔媒体当地时间25日报道，该国北部沿海埃斯梅拉达斯省近两日遭遇强降雨，引发山体滑坡、洪水等灾害，造成至少8人死亡。搜救工作仍在进行。",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-26T10:03:46+08:00",
-      "abstract": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "published": "2026-12-27T08:38:41+08:00",
+      "abstract": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "tier": 1,
       "also": [
         "Al Jazeera"
       ]
     },
     {
-      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-      "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
       "source": "纽约时报·国际",
       "category": "国际",
-      "published": "2026-12-26T07:55:27+08:00",
-      "abstract": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Da",
+      "published": "2026-12-27T08:02:46+08:00",
+      "abstract": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called o",
       "tier": 1,
       "also": [
         "Al Jazeera"
       ]
     },
     {
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "title": "King Charles wins Christmas Day TV ratings battle",
+      "link": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
       "source": "The Guardian·World",
       "category": "国际",
-      "published": "2026-12-26T05:54:32+08:00",
-      "abstract": "<p>First of three truces over holiday period largely holds but Moscow rejects calls for extension</p><p>A truce between Russia and Ukraine ended on Friday eveni",
+      "published": "2026-12-26T23:41:59+08:00",
+      "abstract": "<p>Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot</p><p>King Charles has narrowly won the Christmas Day ",
       "tier": 1,
       "also": [
-        "NPR World"
+        "纽约时报·国际"
       ]
     },
     {
-      "title": "中国证监会与央行等将谋划出台更多增量政策",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
-      "source": "中新网·国际",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "source": "France24",
       "category": "国际",
-      "published": "2026-12-25T22:10:20+08:00",
-      "abstract": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要负责人，就进一步完善资本市场稳市机制、持续深化资本市场投融资综合改革等进行了深入交流。下一步，各方将谋划出台更多增量政策。",
-      "tier": 1,
+      "published": "2026-12-27T05:11:33+08:00",
+      "abstract": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Tw",
+      "tier": 2,
       "also": [
-        "东方财富"
+        "The Guardian·World"
       ]
     },
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "财经",
-      "published": "2026-12-25T00:40:54+08:00",
-      "abstract": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "published": "2026-12-27T02:08:04+08:00",
+      "abstract": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
       "tier": 1,
+      "also": []
+    },
+    {
+      "title": "武宜高铁开通一周年 宜昌北站客流超200万",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-27T09:15:19+08:00",
+      "abstract": "中新网武汉12月27电(苏文睿 余哲)2025年12月26日，武宜高铁开通运营，宜昌北站同步投用。一年来，这条高铁不仅改变宜昌出行版图，也为沿线城市承接产业、汇聚人才、拓展文旅市场打开新空间。对宜昌车务段而言，武宜高铁既是运输线，更是服务地方发展的责任线。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-27T00:45:35+08:00",
+      "abstract": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+      "link": "https://www.solidot.org/story?sid=86264",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-26T21:41:55+08:00",
+      "abstract": "中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文",
+      "tier": 2,
       "also": [
-        "TechCrunch",
-        "The Verge"
+        "界面新闻"
       ]
     },
     {
-      "title": "雷鸟喊话“公关战”背后，AI眼镜能在2027年爆发吗？",
-      "link": "https://www.jiemian.com/article/15490928.html",
-      "source": "界面新闻",
-      "category": "财经",
-      "published": "2026-12-26T10:23:34+08:00",
-      "abstract": "AI眼镜进入低速增长期。",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-26T08:15:05+08:00",
+      "abstract": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "category": "科技",
+      "published": "2026-12-26T08:00:00+08:00",
+      "abstract": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an end",
       "tier": 2,
       "also": []
     },
     {
-      "title": "美拟签署《2026年出口管制现代化法案》 中方将坚决反制",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml",
-      "source": "中新网·财经",
-      "category": "财经",
-      "published": "2026-12-25T22:14:40+08:00",
-      "abstract": "中新社北京12月25日电 就美拟签署《2026年出口管制现代化法案》，中国商务部新闻发言人25日答记者问时表示，中方必将坚决反制，坚定维护国家主权、安全、发展利益。",
-      "tier": 1,
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-26T09:57:19+08:00",
+      "abstract": "Claude此前就被质疑故意搞砸AI研究",
+      "tier": 2,
       "also": [
         "东方财富"
       ]
     },
     {
-      "title": "Anthropic 新模型拒绝回答数学问题",
-      "link": "https://www.solidot.org/story?sid=86251",
-      "source": "Solidot 奇客",
-      "category": "科技",
-      "published": "2026-12-25T00:22:35+08:00",
-      "abstract": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处",
-      "tier": 2,
-      "also": [
-        "开源中国"
-      ]
-    },
-    {
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "source": "Ars Technica",
-      "category": "科技",
-      "published": "2026-12-25T19:00:28+08:00",
-      "abstract": "This holiday season, give the gift of repairability.",
-      "tier": 2,
-      "also": []
-    },
-    {
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "source": "MIT Tech Review",
-      "category": "科技",
-      "published": "2026-12-25T18:00:00+08:00",
-      "abstract": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up agai",
-      "tier": 2,
-      "also": []
-    },
-    {
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "link": "https://www.qbitai.com/2026/12/519501.html",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "link": "https://www.qbitai.com/2026/12/519664.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-25T15:33:54+08:00",
-      "abstract": "",
+      "published": "2026-12-26T14:31:51+08:00",
+      "abstract": "从精准归因到能力演进",
       "tier": 2,
       "also": []
     },
     {
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "link": "https://www.qbitai.com/2026/12/519486.html",
-      "source": "量子位",
-      "category": "AI",
-      "published": "2026-12-25T15:27:55+08:00",
-      "abstract": "Adam之父也差点丢饭碗",
-      "tier": 2,
-      "also": []
-    },
-    {
-      "title": "Wretched US weather prompts holiday travel chaos",
-      "link": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
+      "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+      "link": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
       "source": "Phys.org",
       "category": "科学",
-      "published": "2026-12-25T14:19:41+08:00",
-      "abstract": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions acr",
+      "published": "2026-12-26T23:52:43+08:00",
+      "abstract": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather",
       "tier": 2,
       "also": [
         "France24",
-        "NPR World"
+        "The Guardian·World"
       ]
     },
     {
-      "title": "IEEE Commemorates 150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "source": "IEEE Spectrum",
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "source": "ScienceDaily",
       "category": "科学",
-      "published": "2026-12-25T03:00:03+08:00",
-      "abstract": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150",
-      "tier": 2,
+      "published": "2026-12-26T20:47:54+08:00",
+      "abstract": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce ",
+      "tier": 3,
       "also": []
     },
     {
-      "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
+      "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-26T07:29:17+08:00",
-      "abstract": "12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。受爆炸波及，周边村镇出现了不同程度的玻璃震碎、天花板、墙体开裂等现象，部分村庄的供暖供电暂时还没有恢复。附近村民的转移安置情况如何？",
+      "published": "2026-12-26T23:12:17+08:00",
+      "abstract": "记者26日从安徽省铜陵市消防救援局等部门了解到，铜陵市“12·25”事故系检修时转炉喷爆致人员死亡。",
       "tier": 1,
-      "also": []
+      "also": [
+        "界面新闻"
+      ]
     },
     {
       "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
@@ -260,12 +263,12 @@
       "also": []
     },
     {
-      "title": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
+      "title": "CBA常规赛：山西队终结青岛队四连胜",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-26T06:03:38+08:00",
-      "abstract": "中新社沈阳12月26日电 (记者 李晛)2026—2027赛季中国男子冰球职业联赛(沈阳站)25日晚收官。",
+      "published": "2026-12-26T23:14:39+08:00",
+      "abstract": "中新社太原12月26日电 (记者 胡健)12月26日晚，在山西太原进行的2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮比赛中，山西汾酒队在主场以105比95战胜青岛崂山啤酒队，收获两连胜的同时终结对手四连胜。",
       "tier": 1,
       "also": []
     }
