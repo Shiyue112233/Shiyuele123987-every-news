@@ -1,0 +1,279 @@
+{
+  "generated_at": "2026-12-28T10:16:33.144141+08:00",
+  "count": 20,
+  "quote": {
+    "text": "一个能坚持的普通方案，胜过无数完美的计划。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "讯飞听见 / Whisper",
+    "price": "免费档",
+    "category": "语音转写",
+    "desc": "会议与访谈录音转文字，整理纪要省一半时间。",
+    "url": "https://openai.com/research/whisper"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 12条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 89条",
+    "创业邦 30条",
+    "Solidot 奇客 17条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 24条",
+    "BBC Business 50条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 53条",
+    "DW 中文 57条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)",
+    "Nature(HTTPError: HTTP Error 503: Backend is unhealthy)"
+  ],
+  "items": [
+    {
+      "title": "中国三峡集团原总经理助理柳地接受审查调查",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755797.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-28T10:11:23+08:00",
+      "abstract": "中新网12月28日电 据中央纪委国家监委驻中国三峡集团纪检监察组、湖北省纪委监委消息：中国三峡集团原总经理助理柳地涉嫌严重违纪违法，目前正接受中央纪委国家监委驻中国三峡集团纪检监察组纪律审查和湖北省荆门市监委监察调查。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "河南省科学院院长徐红星接受审查调查",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755794.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-28T10:11:17+08:00",
+      "abstract": "中新网12月28日电 据河南省纪委监委消息：河南省科学院院长徐红星涉嫌严重违纪违法，目前正接受武汉大学纪律检查委员会纪律审查和河南省监察委员会监察调查。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "海关总署推出支持北京（京津冀）国际科技创新中心建设15条举措",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755787.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-28T10:10:53+08:00",
+      "abstract": "中新网12月28日电 据海关总署网站消息，为落实党中央、国务院部署，海关总署聚焦便利要素流动、服务科技创新、助力科技创新和产业创新深度融合、提升监管服务保障能力等方面精准发力，推出15项具体举措，持续深化京津冀海关协同合作，支持北京(京津冀)国际科技创新中心打造世界级科技创新策源高地。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-28T05:55:31+08:00",
+      "abstract": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "tier": 1,
+      "also": [
+        "France24",
+        "The Guardian·World",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+      "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-28T06:33:48+08:00",
+      "abstract": "<p>Early results give student-backed chemistry professor almost 83% of vote in race boycotted by main ⁠opposition</p><p>Radomir Saičić, a chemistry professor an",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "BBC World",
+        "France24"
+      ]
+    },
+    {
+      "title": "与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755800.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-28T10:11:21+08:00",
+      "abstract": "中新网12月28日电 据日本广播协会(NHK)报道，当地时间28日，日本文部科学大臣关芳弘向首相高市早苗递交辞呈。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "AI黑客袭击中国逾50家支付机构",
+      "link": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "category": "国际",
+      "published": "2026-12-27T09:36:00+08:00",
+      "abstract": "中国财新网报道称，黑客借助人工智能工具入侵与50多家第三方支付机构相关的结算账户，至少一家企业损失数百万元人民币。中国金融监管部门已发出风险提示。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-28T06:57:46+08:00",
+      "abstract": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "tier": 1,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "中国商务部：将适时公布对美两起贸易壁垒调查结论",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-27T20:23:41+08:00",
+      "abstract": "中新社北京12月27日电 中国商务部新闻发言人27日就对美两起贸易壁垒调查有关情况答记者问时表示，商务部已依法得出最终调查结论，将适时公布。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-28T00:09:39+08:00",
+      "abstract": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "tier": 1,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-28T08:20:31+08:00",
+      "abstract": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+      "link": "https://www.solidot.org/story?sid=86270",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-27T21:06:12+08:00",
+      "abstract": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "category": "科技",
+      "published": "2026-12-28T06:15:00+08:00",
+      "abstract": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World ",
+      "tier": 2,
+      "also": [
+        "France24"
+      ]
+    },
+    {
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "link": "https://www.qbitai.com/2026/12/519794.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-27T12:35:02+08:00",
+      "abstract": "AI正式进入许愿创作时代",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "link": "https://www.qbitai.com/2026/12/519778.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-27T12:32:38+08:00",
+      "abstract": "神经网络只是通向AGI的「脚手架」吗？",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+      "link": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+      "source": "Phys.org",
+      "category": "科学",
+      "published": "2026-12-26T23:52:43+08:00",
+      "abstract": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather",
+      "tier": 2,
+      "also": [
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "link": "https://spectrum.ieee.org/analog-ai-chips",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-26T23:00:02+08:00",
+      "abstract": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models. AI accelerators and relat",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "鞋架柜子扎堆，家门口成“私人领地”？",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755793.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-28T10:02:22+08:00",
+      "abstract": "楼道堆物是社区治理难题，在五花八门的“占道物”中，鞋柜是常见的一类。有居民认为，楼道是业主花了钱的公摊面积，鞋柜占用的是自家门前的楼道空间，属于个人所有，只要不影响日常通行即可放置；也有居民表示，楼道摆放鞋柜，侵占的是公摊面积，一旦发生火灾等紧急情况，鞋柜可能影响逃生。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "AI会取代老师吗？",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-28/10755735.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-28T07:53:00+08:00",
+      "abstract": "智能辅导、智慧课堂、自适应学习……AI正在搭建各种场景渠道，与各个阶段的教育实践深度融合。一方面，AI给教育现代化带来了崭新气象；另一方面，“教师被取代”“学校消失论”等讨论不绝于耳，不免令人忧虑。浪潮之下，我们应该拥抱什么？又应该警惕什么？对此，中国科学院院士、北京大学计算机学院教授梅宏谈了他的看法。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "CBA一周综述：北京、浙江连胜 上海遇挑战",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-28/10755721.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-28T07:25:04+08:00",
+      "abstract": "中新社北京12月27日电 (记者 国璇)2026-2027赛季中国男子篮球职业联赛(CBA)本周展开了第16轮至第19轮的较量。北京队继续领跑积分榜，并刷新队史多项纪录；浙江队豪取11连胜，升至积分榜次席；卫冕冠军上海队不敌山东队，遭遇本赛季在主场的首次失利。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
