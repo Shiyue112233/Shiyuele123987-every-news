@@ -1,0 +1,278 @@
+{
+  "generated_at": "2026-12-30T10:53:06.768155+08:00",
+  "count": 20,
+  "quote": {
+    "text": "别急着反驳，先确认你们说的是不是同一件事。",
+    "author": "沟通原则"
+  },
+  "tool": {
+    "name": "Everything",
+    "price": "免费",
+    "category": "本地搜索",
+    "desc": "Windows 秒级全盘文件名搜索。装一次省一辈子找文件的时间。",
+    "url": "https://www.voidtools.com/zh-cn/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 8条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 94条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 28条",
+    "BBC Business 49条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 58条",
+    "DW 中文 53条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
+  ],
+  "items": [
+    {
+      "title": "巴西总统卢拉与古巴国家主席通电话，声援古巴人民",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757066.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-30T10:41:55+08:00",
+      "abstract": "中新网12月30日电 当地时间12月29日，巴西总统卢拉在社交媒体上发文称，他当天与古巴国家主席迪亚斯·卡内尔通电话，就美国近日对古巴发动袭击一事，向古巴人民表达声援。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "国家能源局：11月核发绿证4.75亿个，环比增加52%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757061.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-30T10:28:26+08:00",
+      "abstract": "中新网12月30日电 据“国家能源局”微信公众号消息，国家能源局发布2026年11月全国可再生能源绿色电力证书核发及交易数据。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "国台办：大陆在台湾岛以东海域专项执法是正义之举",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757059.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2026-12-30T10:20:21+08:00",
+      "abstract": "12月30日，国务院台办举行例行新闻发布会。有记者问，交通运输部近日在台湾以东海域启动第二次海上交通专项执法及海上人命安全救助演练。民进党当局称，“这是扩张主义”，大陆无权对台湾周边海域行使任何形式的控制权或管辖权。请问对此有何评论？",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2026-12-30T10:07:07+08:00",
+      "abstract": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "tier": 1,
+      "also": [
+        "NPR World"
+      ]
+    },
+    {
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2026-12-30T08:19:55+08:00",
+      "abstract": "<p><strong>This blog is now closed. See our full reports:</strong></p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-",
+      "tier": 1,
+      "also": [
+        "NPR World",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "2027年“国补”政策来了！买哪些消费品有补贴？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10756964.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2026-12-30T07:34:27+08:00",
+      "abstract": "12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，明确2027年“两新”政策的支持范围、补助标准、实施方式等。2027年“两新”政策突出精准化精细化要求，加快更新影响生产生活安全和质量的老旧设备产品，改善居民生活品质，加快绿色低碳转型，提升产业发展质效，提高安全保障",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "国际",
+      "published": "2026-12-30T10:30:36+08:00",
+      "abstract": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+      "tier": 2,
+      "also": [
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757090.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2026-12-30T10:51:31+08:00",
+      "abstract": "为认真贯彻落实党中央和国务院关于实施“两新”政策的决策部署，推动政策有效衔接和平稳有序实施，近日，国家发展改革委会同有关部门，下达2027年第一批超长期特别国债支持设备更新项目清单，共安排约490亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约2500个项目；下达2027年第一批400亿元超长期特",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-30T10:07:18+08:00",
+      "abstract": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "徐直军：华为2026年销售收入预计超过1万亿元人民币 创历史新高",
+      "link": "https://finance.eastmoney.com/news/1354,202612303967780732.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-30T10:10:57+08:00",
+      "abstract": "华为轮值董事长徐直军表示，2026年销售收入预计超过1万亿元人民币，创历史新高。 附全文：战略聚焦，激发活力，全力以赴抓住时代机遇——2027年新年致辞轮值董事长徐直军 迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026年销售收入预计超过1万亿元人民币，创历史新高！ 公司",
+      "tier": 2,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Claude 客户端包含类木马的功能",
+      "link": "https://www.solidot.org/story?sid=86271",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-28T14:24:26+08:00",
+      "abstract": "对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户",
+      "tier": 2,
+      "also": [
+        "少数派"
+      ]
+    },
+    {
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "source": "Ars Technica",
+      "category": "科技",
+      "published": "2026-12-29T21:00:18+08:00",
+      "abstract": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "tier": 2,
+      "also": [
+        "Nature"
+      ]
+    },
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "category": "科技",
+      "published": "2026-12-29T18:24:45+08:00",
+      "abstract": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US",
+      "tier": 2,
+      "also": [
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "link": "https://www.qbitai.com/2026/12/520025.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-29T14:47:36+08:00",
+      "abstract": "国产算力快速适配",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "link": "https://www.qbitai.com/2026/12/520014.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-29T12:56:02+08:00",
+      "abstract": "OpenAI又把编程门槛打下来了！",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Teen Mentors Open the Door to STEM Research",
+      "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2026-12-30T03:00:03+08:00",
+      "abstract": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration ",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "How white dwarf magnetism could power alien habitability",
+      "link": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
+      "source": "Phys.org",
+      "category": "科学",
+      "published": "2026-12-30T04:20:02+08:00",
+      "abstract": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit with",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "去墨脱奔赴“冬日暖阳”",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757055.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2026-12-30T10:50:29+08:00",
+      "abstract": "新华社拉萨12月28日电 题：去墨脱奔赴“冬日暖阳”",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "国家高等教育智慧教育平台2.0正式发布",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-30T07:26:22+08:00",
+      "abstract": "昨天(29日)，教育部正式发布国家高等教育智慧教育平台2.0，为高等教育人才培养模式改革提供有力数智支撑。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "搭建群众健身交流平台 陕西五百余名社会体育指导员同台竞技",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-29/10756746.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2026-12-29T17:45:05+08:00",
+      "abstract": "中新网陕西汉中12月29日电 (记者 张一辰)2026年陕西省社会体育指导员交流展示大赛29日在汉中勉县体育馆启幕，来自陕西全省的500余名社会体育指导员与健身爱好者齐聚一堂，在为期两天的赛程中同台竞技交流。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}

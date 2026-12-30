@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-29T12:19:10.896952+08:00",
+  "generated_at": "2026-12-30T10:53:06.768155+08:00",
   "count": 20,
   "quote": {
-    "text": "把问题写下来，答案往往就浮现了一半。",
-    "author": "工作手记"
+    "text": "别急着反驳，先确认你们说的是不是同一件事。",
+    "author": "沟通原则"
   },
   "tool": {
-    "name": "Ditto",
-    "price": "开源",
-    "category": "剪贴板",
-    "desc": "剪贴板历史管理，写报告时反复粘贴数据不用来回切换。",
-    "url": "https://ditto-cp.sourceforge.io/"
+    "name": "Everything",
+    "price": "免费",
+    "category": "本地搜索",
+    "desc": "Windows 秒级全盘文件名搜索。装一次省一辈子找文件的时间。",
+    "url": "https://www.voidtools.com/zh-cn/"
   },
   "sources_ok": [
     "中新网·滚动 30条",
     "中新网·国际 30条",
     "中新网·财经 30条",
     "中新网·社会 30条",
-    "中新网·教育 15条",
+    "中新网·教育 8条",
     "中新网·体育 30条",
     "界面新闻 30条",
-    "东方财富 96条",
+    "东方财富 94条",
     "创业邦 30条",
-    "Solidot 奇客 18条",
+    "Solidot 奇客 20条",
     "少数派 10条",
     "开源中国 50条",
     "ZOL 科技 100条",
     "量子位 10条",
-    "BBC World 23条",
-    "BBC Business 50条",
+    "BBC World 28条",
+    "BBC Business 49条",
     "BBC Tech 21条",
     "The Guardian·World 45条",
-    "纽约时报·国际 53条",
-    "DW 中文 56条",
+    "纽约时报·国际 58条",
+    "DW 中文 53条",
     "Al Jazeera 25条",
     "France24 24条",
     "NPR World 10条",
@@ -40,129 +40,130 @@
     "The Verge 10条",
     "TechCrunch 20条",
     "MIT Tech Review 10条",
+    "Nature 75条",
     "IEEE Spectrum 30条",
     "Phys.org 30条",
     "ScienceDaily 60条"
   ],
   "sources_failed": [
-    "极客公园(HTTPError: HTTP Error 403: Forbidden)",
-    "Nature(HTTPError: HTTP Error 503: Backend is unhealthy)"
+    "极客公园(HTTPError: HTTP Error 403: Forbidden)"
   ],
   "items": [
     {
-      "title": "中国贸促会：11月份累计签发各类证书同比增长9.35%",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756488.shtml",
+      "title": "巴西总统卢拉与古巴国家主席通电话，声援古巴人民",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757066.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-29T11:58:37+08:00",
-      "abstract": "在今天举行的中国贸促会月度发布会上，中国贸促会还对外公布了今年11月份全国贸促系统签发原产地证书、商事证明书等各类证书的情况。",
+      "published": "2026-12-30T10:41:55+08:00",
+      "abstract": "中新网12月30日电 当地时间12月29日，巴西总统卢拉在社交媒体上发文称，他当天与古巴国家主席迪亚斯·卡内尔通电话，就美国近日对古巴发动袭击一事，向古巴人民表达声援。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "天津积分落户新规发布 2027年1月1日起施行",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756485.shtml",
+      "title": "国家能源局：11月核发绿证4.75亿个，环比增加52%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757061.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-29T11:50:04+08:00",
-      "abstract": "近日，天津市人民政府印发《天津市积分落户管理办法》，明确积分落户申请条件、办理流程等事项。办法自2027年1月1日起施行，有效期5年。",
+      "published": "2026-12-30T10:28:26+08:00",
+      "abstract": "中新网12月30日电 据“国家能源局”微信公众号消息，国家能源局发布2026年11月全国可再生能源绿色电力证书核发及交易数据。",
       "tier": 1,
       "also": [
         "界面新闻"
       ]
     },
     {
-      "title": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
+      "title": "国台办：大陆在台湾岛以东海域专项执法是正义之举",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757059.shtml",
       "source": "中新网·滚动",
       "category": "要闻",
-      "published": "2026-12-29T12:11:24+08:00",
-      "abstract": "中新网陕西渭南12月29日电 (杨英琦 郭艳 任振东)渭南国际现代物流港项目27日在陕西省渭南市高新区开工。该项目总投资约63亿元人民币，是《西安铁路枢纽规划(2016—2030年)》货运系统布局的重要组成部分、西渭融合重点合作项目，也是中欧班列西安集结中心疏解承接载体。",
+      "published": "2026-12-30T10:20:21+08:00",
+      "abstract": "12月30日，国务院台办举行例行新闻发布会。有记者问，交通运输部近日在台湾以东海域启动第二次海上交通专项执法及海上人命安全救助演练。民进党当局称，“这是扩张主义”，大陆无权对台湾周边海域行使任何形式的控制权或管辖权。请问对此有何评论？",
       "tier": 1,
-      "also": []
+      "also": [
+        "界面新闻"
+      ]
     },
     {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "国际",
-      "published": "2026-12-28T11:10:33+08:00",
-      "abstract": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "published": "2026-12-30T10:07:07+08:00",
+      "abstract": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
       "tier": 1,
       "also": [
-        "The Guardian·World"
+        "NPR World"
       ]
     },
     {
-      "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "source": "纽约时报·国际",
-      "category": "国际",
-      "published": "2026-12-29T11:24:27+08:00",
-      "abstract": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it ",
-      "tier": 1,
-      "also": [
-        "France24",
-        "The Guardian·World"
-      ]
-    },
-    {
-      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "source": "The Guardian·World",
       "category": "国际",
-      "published": "2026-12-29T08:42:34+08:00",
-      "abstract": "<p>President refuses to rule out further action, signalling possible push to topple island’s government</p><ul><li><p><a href=\"https://www.theguardian.com/us-ne",
+      "published": "2026-12-30T08:19:55+08:00",
+      "abstract": "<p><strong>This blog is now closed. See our full reports:</strong></p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-",
       "tier": 1,
       "also": [
-        "Al Jazeera",
-        "France24",
         "NPR World",
         "纽约时报·国际"
       ]
     },
     {
-      "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
+      "title": "2027年“国补”政策来了！买哪些消费品有补贴？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10756964.shtml",
       "source": "中新网·国际",
       "category": "国际",
-      "published": "2026-12-29T11:40:06+08:00",
-      "abstract": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红；网络安全概念走强，通信设备、半导体大涨；锂电池、煤炭、房地产下跌",
+      "published": "2026-12-30T07:34:27+08:00",
+      "abstract": "12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，明确2027年“两新”政策的支持范围、补助标准、实施方式等。2027年“两新”政策突出精准化精细化要求，加快更新影响生产生活安全和质量的老旧设备产品，改善居民生活品质，加快绿色低碳转型，提升产业发展质效，提高安全保障",
       "tier": 1,
-      "also": []
-    },
-    {
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "财经",
-      "published": "2026-12-28T17:25:52+08:00",
-      "abstract": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "古巴宣布与美国断交 处于“全面战备状态”",
-      "link": "https://finance.eastmoney.com/news/1959,202612293966122810.html",
-      "source": "东方财富",
-      "category": "财经",
-      "published": "2026-12-29T06:30:07+08:00",
-      "abstract": "古巴外长罗德里格斯28日宣布，古巴与美国断绝外交关系，美国外交人员必须立即撤离古巴领土。当天早些时候，古巴国家主席迪亚斯-卡内尔说，古巴武装力量处于“全面战备状态”，美国政府为军事打击古巴使用的借口“完全是诽谤”。 罗德里格斯在新闻发布会上说：“鉴于美方发动的卑鄙军事侵略，我谨代表古巴政府宣布与美国断绝外交关系。我宣布",
-      "tier": 2,
       "also": [
-        "DW 中文"
+        "东方财富"
       ]
     },
     {
-      "title": "12月29日央行开展1030亿元隔夜逆回购操作",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756386.shtml",
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "国际",
+      "published": "2026-12-30T10:30:36+08:00",
+      "abstract": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+      "tier": 2,
+      "also": [
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757090.shtml",
       "source": "中新网·财经",
       "category": "财经",
-      "published": "2026-12-29T09:36:42+08:00",
-      "abstract": "中新网12月29日电 据中国人民银行网站消息，2026年12月29日中国人民银行以固定利率、数量招标方式开展了1030亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+      "published": "2026-12-30T10:51:31+08:00",
+      "abstract": "为认真贯彻落实党中央和国务院关于实施“两新”政策的决策部署，推动政策有效衔接和平稳有序实施，近日，国家发展改革委会同有关部门，下达2027年第一批超长期特别国债支持设备更新项目清单，共安排约490亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约2500个项目；下达2027年第一批400亿元超长期特",
       "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-30T10:07:18+08:00",
+      "abstract": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "徐直军：华为2026年销售收入预计超过1万亿元人民币 创历史新高",
+      "link": "https://finance.eastmoney.com/news/1354,202612303967780732.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2026-12-30T10:10:57+08:00",
+      "abstract": "华为轮值董事长徐直军表示，2026年销售收入预计超过1万亿元人民币，创历史新高。 附全文：战略聚焦，激发活力，全力以赴抓住时代机遇——2027年新年致辞轮值董事长徐直军 迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026年销售收入预计超过1万亿元人民币，创历史新高！ 公司",
+      "tier": 2,
       "also": [
         "界面新闻"
       ]
@@ -180,92 +181,96 @@
       ]
     },
     {
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Tech",
-      "category": "科技",
-      "published": "2026-12-29T09:44:59+08:00",
-      "abstract": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-      "tier": 1,
-      "also": []
-    },
-    {
-      "title": "Trump's attempts to prop up coal aren't working",
-      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
       "source": "Ars Technica",
       "category": "科技",
-      "published": "2026-12-29T05:06:04+08:00",
-      "abstract": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "published": "2026-12-29T21:00:18+08:00",
+      "abstract": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
       "tier": 2,
-      "also": []
+      "also": [
+        "Nature"
+      ]
     },
     {
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "link": "https://www.qbitai.com/2026/12/519945.html",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "category": "科技",
+      "published": "2026-12-29T18:24:45+08:00",
+      "abstract": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US",
+      "tier": 2,
+      "also": [
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "link": "https://www.qbitai.com/2026/12/520025.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-28T15:32:44+08:00",
-      "abstract": "巨头集体拉闸",
+      "published": "2026-12-29T14:47:36+08:00",
+      "abstract": "国产算力快速适配",
       "tier": 2,
       "also": []
     },
     {
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "link": "https://www.qbitai.com/2026/12/519915.html",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "link": "https://www.qbitai.com/2026/12/520014.html",
       "source": "量子位",
       "category": "AI",
-      "published": "2026-12-28T15:02:16+08:00",
-      "abstract": "成本节省率最高达66.5%",
+      "published": "2026-12-29T12:56:02+08:00",
+      "abstract": "OpenAI又把编程门槛打下来了！",
       "tier": 2,
       "also": []
     },
     {
-      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
-      "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "title": "Teen Mentors Open the Door to STEM Research",
+      "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
       "source": "IEEE Spectrum",
       "category": "科学",
-      "published": "2026-12-28T23:00:03+08:00",
-      "abstract": "Neuromorphic computers—which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in th",
+      "published": "2026-12-30T03:00:03+08:00",
+      "abstract": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration ",
       "tier": 2,
       "also": []
     },
     {
-      "title": "AI models boost early warning of grasshopper plagues",
-      "link": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "title": "How white dwarf magnetism could power alien habitability",
+      "link": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
       "source": "Phys.org",
       "category": "科学",
-      "published": "2026-12-29T05:20:01+08:00",
-      "abstract": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and p",
+      "published": "2026-12-30T04:20:02+08:00",
+      "abstract": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit with",
       "tier": 2,
       "also": []
     },
     {
-      "title": "一张供应网跨越南北 冬日鲜货如何做到不断档？",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756426.shtml",
+      "title": "去墨脱奔赴“冬日暖阳”",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757055.shtml",
       "source": "中新网·社会",
       "category": "社会",
-      "published": "2026-12-29T12:05:27+08:00",
-      "abstract": "这个冬天，多地气温接连探底。但寒冷挡不住流动的“鲜”，一张跨越南北的农产品供应网络依然奔流不息，为冬日餐桌带来丰富口味。冬季南北温差拉大，当北方气温降到零下，餐桌靠什么不断档？",
+      "published": "2026-12-30T10:50:29+08:00",
+      "abstract": "新华社拉萨12月28日电 题：去墨脱奔赴“冬日暖阳”",
       "tier": 1,
       "also": []
     },
     {
-      "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
+      "title": "国家高等教育智慧教育平台2.0正式发布",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
       "source": "中新网·教育",
       "category": "教育",
-      "published": "2026-12-28T15:37:08+08:00",
-      "abstract": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办学质量，推进义务教育优质均衡发展。",
+      "published": "2026-12-30T07:26:22+08:00",
+      "abstract": "昨天(29日)，教育部正式发布国家高等教育智慧教育平台2.0，为高等教育人才培养模式改革提供有力数智支撑。",
       "tier": 1,
       "also": []
     },
     {
-      "title": "大看台｜“城超”：“成”在何处，“超”向何方",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-29/10756420.shtml",
+      "title": "搭建群众健身交流平台 陕西五百余名社会体育指导员同台竞技",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-29/10756746.shtml",
       "source": "中新网·体育",
       "category": "体育",
-      "published": "2026-12-29T12:00:19+08:00",
-      "abstract": "新华社北京12月27日电(记者林德韧、黄浩然)2026年，一场名为“城超”的热潮席卷全国。",
+      "published": "2026-12-29T17:45:05+08:00",
+      "abstract": "中新网陕西汉中12月29日电 (记者 张一辰)2026年陕西省社会体育指导员交流展示大赛29日在汉中勉县体育馆启幕，来自陕西全省的500余名社会体育指导员与健身爱好者齐聚一堂，在为期两天的赛程中同台竞技交流。",
       "tier": 1,
       "also": []
     }
