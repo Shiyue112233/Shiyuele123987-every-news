@@ -1,0 +1,270 @@
+{
+  "generated_at": "2027-01-01T10:59:57.919595+08:00",
+  "count": 20,
+  "quote": {
+    "text": "学会向昨天借经验，向明天借勇气。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "Obsidian",
+    "price": "免费",
+    "category": "知识库",
+    "desc": "本地 Markdown 笔记库，双链把项目、专利、实验记录串成网。",
+    "url": "https://obsidian.md/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 10条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 90条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "极客公园 30条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 37条",
+    "BBC Business 49条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 55条",
+    "DW 中文 55条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [],
+  "items": [
+    {
+      "title": "我国2026年电影总票房超341亿元",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758352.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2027-01-01T10:12:48+08:00",
+      "abstract": "国家电影局1月1日发布数据，我国2026年电影总票房超341亿元。《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》位列票房榜前五位。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+      "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2027-01-01T10:48:04+08:00",
+      "abstract": "新华社快讯：习近平向瑞士新任联邦主席卡西斯致贺电。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "这一年，中国的航天答卷",
+      "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2027-01-01T10:40:31+08:00",
+      "abstract": "帧藏2026｜这一年，中国的航天答卷",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2027-01-01T10:52:11+08:00",
+      "abstract": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "tier": 1,
+      "also": [
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "New Year’s 2027: Celebrations Around the World",
+      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2027-01-01T08:56:34+08:00",
+      "abstract": "See how people across the globe ushered in the new year.",
+      "tier": 1,
+      "also": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "特朗普签署法案 中国汽车至少15年进不了美国",
+      "link": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-rdf",
+      "source": "DW 中文",
+      "category": "国际",
+      "published": "2026-12-31T11:05:00+08:00",
+      "abstract": "特朗普签署法案，禁止中国汽车进入美国市场，至少到2042年，商务部还可延长。支持者说，此举事关国家安全和汽车业就业；批评者说，美国消费者将买不到价廉质优的电动车。中国外交部表示“强烈不满、坚决反对”。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "国际",
+      "published": "2027-01-01T10:18:25+08:00",
+      "abstract": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "tier": 2,
+      "also": [
+        "The Guardian·World"
+      ]
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2026-12-31T15:20:23+08:00",
+      "abstract": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "tier": 1,
+      "also": [
+        "The Verge"
+      ]
+    },
+    {
+      "title": "投资人把脉2027：AI加速迈向物理世界 技术爆发与估值出清将同时发生",
+      "link": "https://stock.eastmoney.com/news/11134,202701013969815710.html",
+      "source": "东方财富",
+      "category": "财经",
+      "published": "2027-01-01T09:30:47+08:00",
+      "abstract": "对于刚刚过去的2026年，几乎所有投资人都达成共识，中国一级市场经历了一场剧烈的冰火两重天。 上半年，前沿科技与AI叙事继续吸引资金涌入，估值接连跳升；下半年，伴随二级市场承压与退出预期反转，投资情绪快速降温，市场回归寻找确定性。 其中，AI算力与半导体供应链自主可控、具身智能与物理AI、AI for Science、",
+      "tier": 2,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "中国机遇清单",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2027-01-01T10:40:15+08:00",
+      "abstract": "微视频丨中国机遇清单",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "glibc 发现有 26 年历史的无密码本地 root 提权漏洞",
+      "link": "https://www.solidot.org/story?sid=86294",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2026-12-30T15:00:55+08:00",
+      "abstract": "广泛使用的 GNU libc 库（glibc）被发现了一个有 26 年历史的、无需密码就能在本地获得 root 权限的漏洞。 问题的根源是 glibc 对环境变量 OUTPUT_CHARSET 的处理不当，组合其它缺陷，攻击者很容易就能获得 root 权限。使用 glibc 的发行版 Debian、Ubuntu、RHE",
+      "tier": 2,
+      "also": [
+        "开源中国"
+      ]
+    },
+    {
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge",
+      "category": "科技",
+      "published": "2026-12-31T14:24:54+08:00",
+      "abstract": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecast",
+      "tier": 2,
+      "also": [
+        "Phys.org"
+      ]
+    },
+    {
+      "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+      "link": "http://www.geekpark.net/news/376244",
+      "source": "极客公园",
+      "category": "科技",
+      "published": "2027-01-01T08:44:12+08:00",
+      "abstract": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "link": "https://www.qbitai.com/2026/12/520408.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-31T16:16:03+08:00",
+      "abstract": "模型能力用于新的行业作业任务",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "link": "https://www.qbitai.com/2026/12/520409.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-31T16:08:17+08:00",
+      "abstract": "「我们真是一群弱智。」",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "link": "https://spectrum.ieee.org/computer-science-board-game",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2027-01-01T03:00:02+08:00",
+      "abstract": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared. The family PC would allow only one person to play at a time, though, so Pinc",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+      "source": "ScienceDaily",
+      "category": "科学",
+      "published": "2026-12-31T20:11:49+08:00",
+      "abstract": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. ",
+      "tier": 3,
+      "also": []
+    },
+    {
+      "title": "沉浸式湖岛喜宴剧场《小乔初嫁了》在安徽舒城启幕",
+      "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758321.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2027-01-01T10:26:26+08:00",
+      "abstract": "中新网舒城1月1日电 (彭旭升 刘鸿鹤)沉浸式多维湖岛幻境喜宴剧场《小乔初嫁了》新闻发布会暨超前走读活动2026年12月31日在安徽舒城县万佛湖景区举行。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "郑庆华任北京理工大学党委书记",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-31/10757760.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2026-12-31T10:56:10+08:00",
+      "abstract": "中新网12月31日电 据“北京理工大学”微信公众号消息，日前，中央批准：郑庆华同志任北京理工大学党委书记，不再担任同济大学党委书记职务。12月31日，北京理工大学召开教师干部会议。受中央组织部领导同志委派，中央组织部有关干部局负责同志到会宣布中央决定并讲话，工业和信息化部党组成员、副部长谢远生同志，北京市委常委、组织部",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "共赴冰雪之约！长春大冬会火种分发仪式举行",
+      "link": "https://www.chinanews.com.cn/ty/2027/01-01/10758322.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2027-01-01T09:39:33+08:00",
+      "abstract": "火种盆中，火焰跃动，仿若心跳；冰面之上，表演者翩然滑行，划出银亮弧线；夜空中，无人机矩阵变换，主题烟花次第绽放，映亮观众面庞……",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
