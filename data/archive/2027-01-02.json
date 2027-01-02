@@ -1,0 +1,282 @@
+{
+  "generated_at": "2027-01-02T10:48:03.419014+08:00",
+  "count": 20,
+  "quote": {
+    "text": "看得远的人，容得下当下的慢。",
+    "author": "工作手记"
+  },
+  "tool": {
+    "name": "Snipaste",
+    "price": "免费",
+    "category": "截图贴图",
+    "desc": "截图后把图钉在屏幕上，对着图表写记录、核对数据极方便。",
+    "url": "https://www.snipaste.com/"
+  },
+  "sources_ok": [
+    "中新网·滚动 30条",
+    "中新网·国际 30条",
+    "中新网·财经 30条",
+    "中新网·社会 30条",
+    "中新网·教育 8条",
+    "中新网·体育 30条",
+    "界面新闻 30条",
+    "东方财富 90条",
+    "创业邦 30条",
+    "Solidot 奇客 20条",
+    "极客公园 30条",
+    "少数派 10条",
+    "开源中国 50条",
+    "ZOL 科技 100条",
+    "量子位 10条",
+    "BBC World 41条",
+    "BBC Business 51条",
+    "BBC Tech 21条",
+    "The Guardian·World 45条",
+    "纽约时报·国际 59条",
+    "DW 中文 61条",
+    "Al Jazeera 25条",
+    "France24 24条",
+    "NPR World 10条",
+    "Ars Technica 20条",
+    "The Verge 10条",
+    "TechCrunch 20条",
+    "MIT Tech Review 10条",
+    "Nature 75条",
+    "IEEE Spectrum 30条",
+    "Phys.org 30条",
+    "ScienceDaily 60条"
+  ],
+  "sources_failed": [],
+  "items": [
+    {
+      "title": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2027-01-02T10:28:25+08:00",
+      "abstract": "当地时间1月1日晚，美国总统特朗普在接受采访时表示，美国和以色列对伊朗发动的军事行动“远未结束”，并称此次军事行动将持续很长时间，“无论付出什么代价”。",
+      "tier": 1,
+      "also": [
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "特朗普：对伊朗的打击“十分成功”，将召开新闻发布会",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758872.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2027-01-02T10:21:55+08:00",
+      "abstract": "中新网1月2日电 美国总统特朗普1日在社交媒体上宣称，对伊朗的打击“十分成功”，将于美国东部时间2日早上9时在海湖庄园召开新闻发布会。",
+      "tier": 1,
+      "also": [
+        "东方财富",
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "以官员称以方正在评估伊朗最高领袖是否在袭击中死亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml",
+      "source": "中新网·滚动",
+      "category": "要闻",
+      "published": "2027-01-02T10:16:51+08:00",
+      "abstract": "美国《纽约时报》援引两名国防官员的话报道说，以色列正在评估伊朗最高领袖穆杰塔巴·哈梅内伊是否在美以首轮打击中死亡。",
+      "tier": 1,
+      "also": [
+        "东方财富",
+        "界面新闻"
+      ]
+    },
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "国际",
+      "published": "2027-01-02T07:42:46+08:00",
+      "abstract": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "tier": 1,
+      "also": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+      "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian·World",
+      "category": "国际",
+      "published": "2027-01-02T10:34:26+08:00",
+      "abstract": "<p>US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack</p><ul><li><p><a href=\"https://www.theguardian.com/world/2027",
+      "tier": 1,
+      "also": [
+        "Al Jazeera",
+        "BBC World",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+      "source": "纽约时报·国际",
+      "category": "国际",
+      "published": "2027-01-02T09:51:09+08:00",
+      "abstract": "",
+      "tier": 1,
+      "also": [
+        "NPR World"
+      ]
+    },
+    {
+      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758456.shtml",
+      "source": "中新网·国际",
+      "category": "国际",
+      "published": "2027-01-01T14:43:13+08:00",
+      "abstract": "中新网1月1日电 据中国汽车工业协会微信公众号消息，中国汽车工业协会1日发布声明表示，坚决反对美国《2026年网联汽车安全法案》签署成法，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，同时呼吁国际同仁深化沟通协作，共同维护全球汽车产业链供应链安全稳定。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "1月5日起国内航线燃油附加费将下调 买春运机票最多降低60元",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758824.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2027-01-02T09:09:08+08:00",
+      "abstract": "记者从多家航空公司了解到，从1月5日起销售的国内航线机票，燃油附加费将进行下调，旅客购买春运机票最多可以降低60元。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "财经",
+      "published": "2027-01-01T12:10:27+08:00",
+      "abstract": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "tier": 1,
+      "also": [
+        "France24",
+        "The Guardian·World",
+        "纽约时报·国际"
+      ]
+    },
+    {
+      "title": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758732.shtml",
+      "source": "中新网·财经",
+      "category": "财经",
+      "published": "2027-01-01T20:43:31+08:00",
+      "abstract": "12月30日，美方将《2026年网联汽车安全法案》签署成法。该法以“国家安全”为名，行产业保护之实，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒。中国机电产品进出口商会对此表示严重关切和坚决反对。",
+      "tier": 1,
+      "also": [
+        "东方财富"
+      ]
+    },
+    {
+      "title": "新疆 MERS 一患者家属抗体呈阳性",
+      "link": "https://www.solidot.org/story?sid=86314",
+      "source": "Solidot 奇客",
+      "category": "科技",
+      "published": "2027-01-01T22:17:46+08:00",
+      "abstract": "WHO 更新了报告，新疆 MERS 一确诊患者家属的抗体呈阳性，但无症状，也无动物接触史或外出旅行史。去年底，中国向 WHO 通报乌鲁木齐确诊三例 MERS 病例，三人都有基础病，其中一人已死亡。三名确诊病例在症状出现前 14 天内均无国际旅行史，也未离开过乌鲁木齐市，未接触过骆驼或相关产品。WHO 称，病例一为男性，",
+      "tier": 2,
+      "also": [
+        "DW 中文"
+      ]
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "category": "科技",
+      "published": "2026-12-31T15:20:23+08:00",
+      "abstract": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge",
+      "category": "科技",
+      "published": "2026-12-31T14:24:54+08:00",
+      "abstract": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecast",
+      "tier": 2,
+      "also": [
+        "Phys.org"
+      ]
+    },
+    {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "link": "https://www.qbitai.com/2026/12/520408.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-31T16:16:03+08:00",
+      "abstract": "模型能力用于新的行业作业任务",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "link": "https://www.qbitai.com/2026/12/520409.html",
+      "source": "量子位",
+      "category": "AI",
+      "published": "2026-12-31T16:08:17+08:00",
+      "abstract": "「我们真是一群弱智。」",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "link": "https://spectrum.ieee.org/computer-science-board-game",
+      "source": "IEEE Spectrum",
+      "category": "科学",
+      "published": "2027-01-01T03:00:02+08:00",
+      "abstract": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared. The family PC would allow only one person to play at a time, though, so Pinc",
+      "tier": 2,
+      "also": []
+    },
+    {
+      "title": "A natural molecule could help you lose weight without losing the joy of eating",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+      "source": "ScienceDaily",
+      "category": "科学",
+      "published": "2027-01-02T04:02:57+08:00",
+      "abstract": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy.",
+      "tier": 3,
+      "also": []
+    },
+    {
+      "title": "元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+      "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758876.shtml",
+      "source": "中新网·社会",
+      "category": "社会",
+      "published": "2027-01-02T10:37:50+08:00",
+      "abstract": "中新网南昌1月2日电 题：元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "多地联动共育技能人才 浙江永康“东迁西归”五年深耕记",
+      "link": "https://www.chinanews.com.cn/edu/2027/01-02/10758855.shtml",
+      "source": "中新网·教育",
+      "category": "教育",
+      "published": "2027-01-02T09:59:37+08:00",
+      "abstract": "中新网金华1月2日电(项菁)跨越山海，同心共进。自1996年启动实施以来，东西部协作走过三十载，在神州大地上奏响了一首首协同发展的动人乐章。",
+      "tier": 1,
+      "also": []
+    },
+    {
+      "title": "2026—2027赛季全国花样滑冰锦标赛在哈尔滨开幕",
+      "link": "https://www.chinanews.com.cn/ty/2027/01-02/10758843.shtml",
+      "source": "中新网·体育",
+      "category": "体育",
+      "published": "2027-01-02T09:48:03+08:00",
+      "abstract": "中新网哈尔滨1月2日电(记者 王妮娜)1月1日，2026—2027赛季全国花样滑冰锦标赛开幕式在哈尔滨举行，这是国内高水平花样滑冰盛会。",
+      "tier": 1,
+      "also": []
+    }
+  ]
+}
